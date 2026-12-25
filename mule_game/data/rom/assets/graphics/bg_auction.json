@@ -1,0 +1,16 @@
+{
+ "description": "background tiles of the auction/trading screen: the font, AUCTION, store, price lines, SURPLUS / SHORTAGE / DEPOSIT words, good icons. Run-length coded tile set; the pixels are bg_auction.png.",
+ "regions": [
+  {
+   "name": "bg_auction",
+   "bank": 3,
+   "address": "$B39E",
+   "size": 2528,
+   "rle_png": "bg_auction.png",
+   "length": 3600,
+   "tiles": 225,
+   "rle_ops": "r16 r5 l3 r5 l5 r6 l2 r6 l46 r3 l18 r5 l3 r5 l2 r3 l5 r3 l5 r3 l5 r3 l18 r4 l1 r7 l1 r8 l4 r4 l4 r3 l1 r7 l1 r9 l2 r6 l20 r5 l3 r5 l4 r4 l4 r4 l53 r3 l5 r3 l65 r3 l5 r3 l5 r3 l29 r3 l3 r5 l3 r3 l52 r3 l5 r3 l19 r3 l5 r3 l4 r5 l3 r5 l22 r3 l5 r3 l17 r3 l1 r3 l1 r3 l1 r3 l2 r5 l3 r5 l3 r4 l4 r4 l19 r6 l2 r6 l6 r3 l5 r3 l18 r5 l3 r5 l6 r3 l5 r3 l2 r3 l5 r3 l37 r6 l2 r6 l1 r6 l2 r6 l2 r5 l3 r5 l3 r3 l5 r3 l21 r3 l1 r3 l1 r3 l1 r3 l16 r9 l7 r9 l7 r9 l7 r9 l7 r9 l7 r9 l3 r4 r9 l1 r15 l7 r9 l1 r5 l1 r9 l1 r5 l1 r9 l2 r3 l2 r9 l7 r9 l4 r3 r9 l1 r5 l1 r9 l1 r6 r9 l7 r9 l7 r9 l7 r9 l1 r6 r9 l7 r9 l1 r6 r9 l1 r5 l1 r9 l7 r10 l5 r11 l10 r6 l1 r6 l2 r3 l5 r4 l2 r4 l4 r5 l81 r10 r8 r9 r7 r10 r6 r11 r5 r12 r4 r13 r3 r14 l2 r15 l1 r8 l7 r9 r6 l1 r9 l2 r3 l2 r9 l1 r5 l1 r9 l1 r5 l1 r9 l7 r10 l5 r9 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r3 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r4 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r8 l1 r7 l1 r7 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r6 l1 r7 l1 r7 l1 r6 l2 r6 l3 r5 l3 r5 l4 r4 l4 r4 l1 r3 l1 r3 l1 r3 l1 r3 l1 r4 l4 r4 l4 r5 l3 r5 l3 r6 l2 r6 l3 r5 l3 r5 l4 r4 l4 r4 l1 r3 l1 r3 l1 r3 l1 r3 l1 r4 l4 r4 l4 r5 l3 r5 l3 r6 l2 r6 l4 r4 l4 r4 l1 r3 l1 r3 l1 r3 l1 r3 l1 r4 l4 r4 l4 r5 l3 r5 l3 r6 l2 r6 l5 r3 l1 r3 l1 r3 l1 r4 l4 r4 l4 r5 l3 r5 l3 r6 l2 r6 l2 r3 l4 r4 l4 r5 l3 r5 l3 r6 l2 r6 l2 r4 l3 r5 l3 r6 l2 r6 l2 r5 l2 r6 l2 r14 l7 r9 l3 r4 r9 l7 r9 l1 r5 l1 r9 l1 r6 r12 l5 r11 l5 r11 l5 r11 l2 r3 r11 l5 r11 l5 r11 l5 r11 l5 r11 l5 r11 l5 r11 l1 r3 l1 r11 l5 r11 l1 r3 l1 r9 l7 r9 r3 l1 r3 r9 r7 r9 l2 r3 l2 r9 l2 r3 l2 r9 l1 r5 l1 r9 l7 r9 l2 r4 l1 r9 l2 r15 l6 r9 l7 r9 l7 r10 l3 r3 r9 l7 r9 l2 r3 l19 r6 l2 r6 l2 r6 l2 r6 l35 r5 l3 r5 l19 r5 l3 r5 l3 r3 l5 r3 l4 r6 l2 r6 l20 r3 l1 r3 l1 r3 l5 r5 l11 r5 l8 r4 l12 r4 l10 r4 l6 r3 l42 r3 l4 r4 l1 r3 l7 r3 l2 r3 l14 r4 l11 r7 l1 r8 l16 r8 l1 r4 l8 r3 l8 r7 r17 r6 l1 r9 l7 r9 l7 r9 l1 r3 l3 r9 l2 r3 l3",
+   "tail": []
+  }
+ ]
+}

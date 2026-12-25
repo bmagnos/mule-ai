@@ -1,0 +1,34 @@
+title = "Crystite market"
+description = "Crystite's price swings around an anchor, with booms and busts."
+version = "1.0"
+default = false
+
+[settings.anchor]
+type = "int"
+label = "ANCHOR"
+help = "CRYSTITE PRICE IT SWINGS AROUND (NES: $100)"
+default = 45
+min = 20
+max = 200
+step = 5
+format = "${}"
+
+[settings.swing]
+type = "int"
+label = "SWING"
+help = "RANDOM MOVE EACH ROUND, % OF THE ANCHOR"
+default = 70
+min = 0
+max = 100
+step = 5
+format = "{}%"
+
+[settings.shocks]
+type = "int"
+label = "BOOM/BUST"
+help = "CHANCE A ROUND OF A BOOM (X2) OR BUST (/2)"
+default = 25
+min = 0
+max = 50
+step = 5
+format = "{}%"

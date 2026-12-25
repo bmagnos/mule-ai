@@ -1,0 +1,12 @@
+title = "Uncapped prices"
+description = "Store prices lose their $250 cap: food and energy rise with demand."
+version = "1.0"
+default = false
+
+[settings.cap]
+type = "choice"
+label = "PRICE CAP"
+help = "SMITHORE STAYS AT MOST $255"
+choices = ["none", 500, 1000, 2000, 5000]
+default = "none"
+format = "${}"

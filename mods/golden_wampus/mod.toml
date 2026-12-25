@@ -1,0 +1,23 @@
+title = "Golden wampus"
+description = "Now and then the wampus hides in gold, and catching it pays far more."
+version = "1.0"
+default = false
+
+[settings.reward]
+type = "int"
+label = "REWARD"
+help = "MONEY FOR CATCHING THE GOLDEN WAMPUS"
+default = 1000
+min = 100
+max = 5000
+step = 100
+format = "${}"
+
+[settings.chance]
+type = "int"
+label = "CHANCE"
+help = "HOW OFTEN THE WAMPUS IS GOLDEN WHEN IT MOVES"
+default = 10
+min = 1
+max = 50
+format = "1 IN {}"

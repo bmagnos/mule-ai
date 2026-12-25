@@ -1,0 +1,11 @@
+# Highlands: two mountains in each range of each row, mostly the tall
+# three-peak picture (pictures 0-4 as in maps.py; 3 has three peaks), and
+# more crystite peaks (5 for every 45 plots).
+name = "MOUNTAINS"
+description = "TWICE THE MOUNTAINS, TALLER, AND MORE CRYSTITE UNDER THEM."
+order = 30
+columns = 13
+rows = 7
+mountains = 2
+peaks = 5
+pictures = [3, 3, 3, 0, 1, 4]

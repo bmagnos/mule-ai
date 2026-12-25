@@ -1,0 +1,58 @@
+title = "Cunning computers"
+description = "Computers bluff at land auctions, corner markets, squeeze shortages."
+version = "1.0"
+default = false
+# Shown on the mods screen as part of "Computer opponents" (ai_personalities,
+# which offers CUNNING among its personalities); still a mod of its own for
+# the tools, the tests and the command line (--mods smart_ai).
+hidden = true
+replaced_by = "ai_personalities"
+
+[settings.level]
+type = "choice"
+label = "LEVEL"
+help = "RUTHLESS ALSO BLUFFS HUMANS AND COLLUDES"
+choices = ["sharp", "ruthless"]
+default = "sharp"
+
+[settings.computers]
+type = "choice"
+label = "WHO"
+help = "WHICH COMPUTER PLAYERS ARE CUNNING"
+choices = ["all", "blue", "green", "magenta", "red", "yellow", "cyan", "orange", "purple"]
+default = "all"
+
+[settings.species]
+type = "choice"
+label = "SPECIES"
+help = "FLAPPERS START RICHER AND ARE LUCKY WHILE LEADING"
+choices = ["flapper", "original", "mechtron", "gollumer", "packer", "bonzoid", "spheroid", "leggite", "humanoid"]
+default = "flapper"
+
+[settings.land]
+type = "bool"
+label = "LAND TACTICS"
+help = "LAND GRANT PICKS, BIDS AND BLUFFS"
+default = true
+
+[settings.market]
+type = "bool"
+label = "MARKET TACTICS"
+help = "CORNERS, SQUEEZES, PATIENT TRADING"
+default = true
+
+[settings.development]
+type = "bool"
+label = "DEVELOPMENT"
+help = "WHERE TO PUT WHICH M.U.L.E."
+default = true
+
+[settings.temperament]
+type = "int"
+label = "TEMPERAMENT"
+help = "AUCTION WALKS DIFFER. 0: ALIKE"
+default = 50
+min = 0
+max = 100
+step = 10
+format = "{}%"

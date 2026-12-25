@@ -1,0 +1,12 @@
+title = "M.U.L.E. output"
+description = "Raise the most one M.U.L.E. can make in a round (the original: 8)."
+version = "1.0"
+default = false
+
+[settings.max_output]
+type = "int"
+label = "MOST UNITS"
+help = "MOST UNITS A M.U.L.E. MAKES IN A ROUND"
+default = 12
+min = 8
+max = 20

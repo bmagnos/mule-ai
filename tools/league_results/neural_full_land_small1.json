@@ -1,0 +1,4690 @@
+{
+ "summary": {
+  "net": "tools/neural_full/ckpt/small1.npz",
+  "games": 16,
+  "grant_decisions": 213,
+  "agree_adaptive": 0.765,
+  "agree_cunning": 0.704,
+  "regret_net": [
+   1954.9,
+   231.1,
+   213
+  ],
+  "regret_adaptive_pick": [
+   1928.9,
+   227.1,
+   213
+  ],
+  "regret_cunning_pick": [
+   1585.3,
+   207.0,
+   213
+  ],
+  "net_bonus%": 0.777,
+  "net_adj%": 0.856,
+  "adaptive_bonus%": 0.635,
+  "adaptive_adj%": 0.792,
+  "net_plots": 11.75,
+  "adaptive_plots": 11.12,
+  "net_margin": [
+   -2376.8,
+   2040.6,
+   16
+  ],
+  "adaptive_margin": [
+   -130.1,
+   2205.9,
+   16
+  ]
+ },
+ "games": [
+  {
+   "seed": 720000,
+   "table": [
+    "original",
+    "original",
+    "original"
+   ],
+   "seat": 0,
+   "net": {
+    "score": 19577,
+    "margin": 2752,
+    "rank": 1.0,
+    "rel": 3491.0,
+    "win": 1.0
+   },
+   "adaptive": {
+    "score": 18314,
+    "margin": -4537,
+    "rank": 4.0,
+    "rel": -2939.0,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 13,
+    "prod": 13,
+    "bonus": 11,
+    "adj": 13
+   },
+   "stats_adaptive": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 7,
+    "adj": 11
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": 2752,
+      "31": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      18
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": 2752,
+      "31": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 1,
+     "net": 40,
+     "top": [
+      40,
+      32,
+      38
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": 2752,
+      "32": -7867
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 2,
+     "net": 1,
+     "top": [
+      1,
+      21,
+      26
+     ],
+     "adaptive": 1,
+     "cunning": 1,
+     "margins": {
+      "1": 2752,
+      "21": 5216
+     },
+     "regret": 2464,
+     "regret_adaptive": 2464,
+     "regret_cunning": 2464
+    },
+    {
+     "call": 4,
+     "round": 3,
+     "net": 21,
+     "top": [
+      21,
+      23,
+      12
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "21": 2752,
+      "23": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 5,
+     "round": 3,
+     "net": 23,
+     "top": [
+      23,
+      29,
+      32
+     ],
+     "adaptive": 23,
+     "cunning": 23,
+     "margins": {
+      "29": -2992,
+      "23": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 4,
+     "net": 2,
+     "top": [
+      2,
+      0,
+      11
+     ],
+     "adaptive": 0,
+     "cunning": 0,
+     "margins": {
+      "0": 2332,
+      "2": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 420,
+     "regret_cunning": 420
+    },
+    {
+     "call": 7,
+     "round": 5,
+     "net": 24,
+     "top": [
+      24,
+      32,
+      0
+     ],
+     "adaptive": 24,
+     "cunning": 0,
+     "margins": {
+      "24": 2752,
+      "0": 2407,
+      "32": -868
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 345
+    },
+    {
+     "call": 8,
+     "round": 6,
+     "net": 3,
+     "top": [
+      3,
+      38,
+      33
+     ],
+     "adaptive": 3,
+     "cunning": 3,
+     "margins": {
+      "3": 2752,
+      "38": 5444
+     },
+     "regret": 2692,
+     "regret_adaptive": 2692,
+     "regret_cunning": 2692
+    },
+    {
+     "call": 9,
+     "round": 7,
+     "net": 38,
+     "top": [
+      38,
+      25,
+      9
+     ],
+     "adaptive": 38,
+     "cunning": 38,
+     "margins": {
+      "25": 2752,
+      "38": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 8,
+     "net": 0,
+     "top": [
+      0,
+      36,
+      9
+     ],
+     "adaptive": 0,
+     "cunning": 0,
+     "margins": {
+      "0": 2752,
+      "36": -1000
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 9,
+     "net": 17,
+     "top": [
+      17,
+      26,
+      35
+     ],
+     "adaptive": 17,
+     "cunning": 17,
+     "margins": {
+      "17": 2752,
+      "26": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 9,
+     "net": 42,
+     "top": [
+      42,
+      43,
+      44
+     ],
+     "adaptive": 42,
+     "cunning": 42,
+     "margins": {
+      "42": 2752,
+      "43": 2716
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 13,
+     "round": 12,
+     "net": 41,
+     "top": [
+      41
+     ],
+     "adaptive": 41,
+     "cunning": 41,
+     "margins": {
+      "41": 2752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720001,
+   "table": [
+    "p:adaptive",
+    "cunning",
+    "p:contender"
+   ],
+   "seat": 0,
+   "net": {
+    "score": 9748,
+    "margin": -14923,
+    "rank": 4.0,
+    "rel": -14032.666666666668,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 13060,
+    "margin": -22191,
+    "rank": 4.0,
+    "rel": -13256.0,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 10,
+    "prod": 10,
+    "bonus": 7,
+    "adj": 8
+   },
+   "stats_adaptive": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 5,
+    "adj": 8
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -14923,
+      "31": -14923
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      38
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": -14923,
+      "31": -14923
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 1,
+     "net": 40,
+     "top": [
+      40,
+      32,
+      38
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": -14923,
+      "32": -18655
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 1,
+     "net": 41,
+     "top": [
+      41,
+      43,
+      42
+     ],
+     "adaptive": 41,
+     "cunning": 41,
+     "margins": {
+      "41": -14923,
+      "43": -22648
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      32,
+      11
+     ],
+     "adaptive": 32,
+     "cunning": 32,
+     "margins": {
+      "32": -11791,
+      "21": -14923
+     },
+     "regret": 3132,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 5,
+     "round": 3,
+     "net": 20,
+     "top": [
+      20,
+      30,
+      12
+     ],
+     "adaptive": 20,
+     "cunning": 20,
+     "margins": {
+      "20": -14923,
+      "30": -7981
+     },
+     "regret": 6942,
+     "regret_adaptive": 6942,
+     "regret_cunning": 6942
+    },
+    {
+     "call": 6,
+     "round": 4,
+     "net": 29,
+     "top": [
+      29,
+      10,
+      19
+     ],
+     "adaptive": 14,
+     "cunning": 10,
+     "margins": {
+      "10": -5212,
+      "29": -14923,
+      "14": -20208
+     },
+     "regret": 9711,
+     "regret_adaptive": 14996,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 5,
+     "net": 15,
+     "top": [
+      15,
+      14,
+      10
+     ],
+     "adaptive": 14,
+     "cunning": 14,
+     "margins": {
+      "14": -16439,
+      "15": -14923
+     },
+     "regret": 0,
+     "regret_adaptive": 1516,
+     "regret_cunning": 1516
+    },
+    {
+     "call": 8,
+     "round": 6,
+     "net": 30,
+     "top": [
+      30,
+      32,
+      33
+     ],
+     "adaptive": 30,
+     "cunning": 38,
+     "margins": {
+      "32": -13195,
+      "38": -16107,
+      "30": -14923
+     },
+     "regret": 1728,
+     "regret_adaptive": 1728,
+     "regret_cunning": 2912
+    },
+    {
+     "call": 9,
+     "round": 7,
+     "net": 33,
+     "top": [
+      33,
+      1,
+      34
+     ],
+     "adaptive": 33,
+     "cunning": 33,
+     "margins": {
+      "33": -14923,
+      "1": -16041
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 8,
+     "net": 42,
+     "top": [
+      42,
+      0,
+      27
+     ],
+     "adaptive": 42,
+     "cunning": 42,
+     "margins": {
+      "0": -15943,
+      "42": -14923
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 9,
+     "net": 18,
+     "top": [
+      18,
+      27
+     ],
+     "adaptive": 18,
+     "cunning": 18,
+     "margins": {
+      "18": -14923,
+      "27": -26922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720003,
+   "table": [
+    "p:adaptive",
+    "p:champion",
+    "original"
+   ],
+   "seat": 0,
+   "net": {
+    "score": 23225,
+    "margin": 341,
+    "rank": 1.0,
+    "rel": 4840.666666666668,
+    "win": 1.0
+   },
+   "adaptive": {
+    "score": 17712,
+    "margin": -5974,
+    "rank": 3.0,
+    "rel": -502.3333333333321,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 10,
+    "prod": 10,
+    "bonus": 7,
+    "adj": 7
+   },
+   "stats_adaptive": {
+    "plots": 11,
+    "prod": 11,
+    "bonus": 6,
+    "adj": 9
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": 341,
+      "31": 341
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      20
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": 341,
+      "31": 341
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 1,
+     "net": 40,
+     "top": [
+      40,
+      32,
+      36
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": 341,
+      "32": -10874
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 2,
+     "net": 34,
+     "top": [
+      34,
+      8,
+      12
+     ],
+     "adaptive": 34,
+     "cunning": 34,
+     "margins": {
+      "8": -3644,
+      "34": 341
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 3,
+     "net": 9,
+     "top": [
+      9,
+      8,
+      33
+     ],
+     "adaptive": 8,
+     "cunning": 8,
+     "margins": {
+      "8": -7827,
+      "9": 341
+     },
+     "regret": 0,
+     "regret_adaptive": 8168,
+     "regret_cunning": 8168
+    },
+    {
+     "call": 5,
+     "round": 4,
+     "net": 33,
+     "top": [
+      33,
+      25,
+      7
+     ],
+     "adaptive": 7,
+     "cunning": 7,
+     "margins": {
+      "33": 341,
+      "25": -4929,
+      "7": -3072
+     },
+     "regret": 0,
+     "regret_adaptive": 3413,
+     "regret_cunning": 3413
+    },
+    {
+     "call": 6,
+     "round": 5,
+     "net": 43,
+     "top": [
+      43,
+      24,
+      32
+     ],
+     "adaptive": 43,
+     "cunning": 43,
+     "margins": {
+      "24": 884,
+      "43": 341
+     },
+     "regret": 543,
+     "regret_adaptive": 543,
+     "regret_cunning": 543
+    },
+    {
+     "call": 7,
+     "round": 6,
+     "net": 2,
+     "top": [
+      2,
+      23,
+      14
+     ],
+     "adaptive": 2,
+     "cunning": 2,
+     "margins": {
+      "2": 341,
+      "23": -1928
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 8,
+     "round": 7,
+     "net": 14,
+     "top": [
+      14,
+      23,
+      15
+     ],
+     "adaptive": 4,
+     "cunning": 14,
+     "margins": {
+      "4": 341,
+      "14": 341,
+      "23": -1746
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 8,
+     "net": 3,
+     "top": [
+      3,
+      23,
+      24
+     ],
+     "adaptive": 3,
+     "cunning": 0,
+     "margins": {
+      "0": 2204,
+      "3": 341,
+      "23": -3283
+     },
+     "regret": 1863,
+     "regret_adaptive": 1863,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 9,
+     "net": 24,
+     "top": [
+      24,
+      32,
+      42
+     ],
+     "adaptive": 15,
+     "cunning": 24,
+     "margins": {
+      "24": 341,
+      "32": 2185,
+      "15": -2588
+     },
+     "regret": 1844,
+     "regret_adaptive": 4773,
+     "regret_cunning": 1844
+    },
+    {
+     "call": 11,
+     "round": 10,
+     "net": 15,
+     "top": [
+      15,
+      5
+     ],
+     "adaptive": 15,
+     "cunning": 15,
+     "margins": {
+      "5": 341,
+      "15": 341
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720002,
+   "table": [
+    "cunning",
+    "cunning:ruthless",
+    "p:powerlord"
+   ],
+   "seat": 0,
+   "net": {
+    "score": 21527,
+    "margin": -871,
+    "rank": 2.0,
+    "rel": 5034.666666666668,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 13871,
+    "margin": -9224,
+    "rank": 2.0,
+    "rel": -2044.666666666666,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 13,
+    "prod": 13,
+    "bonus": 10,
+    "adj": 12
+   },
+   "stats_adaptive": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 8,
+    "adj": 9
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -871,
+      "31": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      28
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": -871,
+      "31": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 1,
+     "net": 40,
+     "top": [
+      40,
+      38,
+      37
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": -871,
+      "38": 2129
+     },
+     "regret": 3000,
+     "regret_adaptive": 3000,
+     "regret_cunning": 3000
+    },
+    {
+     "call": 3,
+     "round": 1,
+     "net": 41,
+     "top": [
+      41,
+      43,
+      42
+     ],
+     "adaptive": 41,
+     "cunning": 41,
+     "margins": {
+      "41": -871,
+      "43": -10752
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 2,
+     "net": 4,
+     "top": [
+      4,
+      33,
+      10
+     ],
+     "adaptive": 10,
+     "cunning": 33,
+     "margins": {
+      "33": 1625,
+      "10": -9526,
+      "4": -871
+     },
+     "regret": 2496,
+     "regret_adaptive": 11151,
+     "regret_cunning": 0
+    },
+    {
+     "call": 5,
+     "round": 3,
+     "net": 0,
+     "top": [
+      0,
+      32,
+      24
+     ],
+     "adaptive": 0,
+     "cunning": 0,
+     "margins": {
+      "0": -871,
+      "32": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 3,
+     "net": 32,
+     "top": [
+      32,
+      24,
+      42
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "32": -871,
+      "24": -1637,
+      "28": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 4,
+     "net": 27,
+     "top": [
+      27,
+      12,
+      24
+     ],
+     "adaptive": 27,
+     "cunning": 27,
+     "margins": {
+      "27": -871,
+      "12": 2702
+     },
+     "regret": 3573,
+     "regret_adaptive": 3573,
+     "regret_cunning": 3573
+    },
+    {
+     "call": 8,
+     "round": 4,
+     "net": 34,
+     "top": [
+      34,
+      30,
+      42
+     ],
+     "adaptive": 34,
+     "cunning": 34,
+     "margins": {
+      "34": -871,
+      "30": -576
+     },
+     "regret": 295,
+     "regret_adaptive": 295,
+     "regret_cunning": 295
+    },
+    {
+     "call": 9,
+     "round": 4,
+     "net": 42,
+     "top": [
+      42,
+      36,
+      43
+     ],
+     "adaptive": 36,
+     "cunning": 36,
+     "margins": {
+      "42": -871,
+      "36": -3548
+     },
+     "regret": 0,
+     "regret_adaptive": 2677,
+     "regret_cunning": 2677
+    },
+    {
+     "call": 10,
+     "round": 5,
+     "net": 18,
+     "top": [
+      18,
+      24,
+      43
+     ],
+     "adaptive": 18,
+     "cunning": 18,
+     "margins": {
+      "24": 4508,
+      "18": -871
+     },
+     "regret": 5379,
+     "regret_adaptive": 5379,
+     "regret_cunning": 5379
+    },
+    {
+     "call": 11,
+     "round": 6,
+     "net": 19,
+     "top": [
+      19,
+      12,
+      20
+     ],
+     "adaptive": 12,
+     "cunning": 19,
+     "margins": {
+      "19": -871,
+      "12": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 6,
+     "net": 20,
+     "top": [
+      20,
+      29,
+      25
+     ],
+     "adaptive": 20,
+     "cunning": 29,
+     "margins": {
+      "20": -871,
+      "29": 1878
+     },
+     "regret": 2749,
+     "regret_adaptive": 2749,
+     "regret_cunning": 0
+    },
+    {
+     "call": 13,
+     "round": 7,
+     "net": 14,
+     "top": [
+      14,
+      29,
+      16
+     ],
+     "adaptive": 14,
+     "cunning": 29,
+     "margins": {
+      "29": -871,
+      "14": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 14,
+     "round": 7,
+     "net": 29,
+     "top": [
+      29,
+      16,
+      37
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "16": -13145,
+      "29": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 15,
+     "round": 8,
+     "net": 16,
+     "top": [
+      16,
+      3,
+      5
+     ],
+     "adaptive": 16,
+     "cunning": 37,
+     "margins": {
+      "16": -871,
+      "3": -871,
+      "37": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 16,
+     "round": 8,
+     "net": 37,
+     "top": [
+      37,
+      38,
+      44
+     ],
+     "adaptive": 37,
+     "cunning": 37,
+     "margins": {
+      "37": -871,
+      "38": -3301
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 17,
+     "round": 9,
+     "net": 6,
+     "top": [
+      6,
+      8,
+      38
+     ],
+     "adaptive": 6,
+     "cunning": 6,
+     "margins": {
+      "8": -871,
+      "6": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 18,
+     "round": 9,
+     "net": 8,
+     "top": [
+      8,
+      38,
+      44
+     ],
+     "adaptive": 8,
+     "cunning": 8,
+     "margins": {
+      "8": -871,
+      "38": -871
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720004,
+   "table": [
+    "original",
+    "original",
+    "original"
+   ],
+   "seat": 1,
+   "net": {
+    "score": 22266,
+    "margin": 3922,
+    "rank": 1.0,
+    "rel": 7131.0,
+    "win": 1.0
+   },
+   "adaptive": {
+    "score": 26825,
+    "margin": 12375,
+    "rank": 1.0,
+    "rel": 13608.333333333334,
+    "win": 1.0
+   },
+   "stats_net": {
+    "plots": 11,
+    "prod": 11,
+    "bonus": 7,
+    "adj": 7
+   },
+   "stats_adaptive": {
+    "plots": 11,
+    "prod": 11,
+    "bonus": 7,
+    "adj": 8
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": 3922,
+      "31": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      19
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": 3922,
+      "31": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 1,
+     "net": 40,
+     "top": [
+      40,
+      36,
+      37
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": 3922,
+      "36": 13070
+     },
+     "regret": 9148,
+     "regret_adaptive": 9148,
+     "regret_cunning": 9148
+    },
+    {
+     "call": 3,
+     "round": 2,
+     "net": 20,
+     "top": [
+      20,
+      21,
+      44
+     ],
+     "adaptive": 20,
+     "cunning": 20,
+     "margins": {
+      "20": 3922,
+      "21": 8776
+     },
+     "regret": 4854,
+     "regret_adaptive": 4854,
+     "regret_cunning": 4854
+    },
+    {
+     "call": 4,
+     "round": 3,
+     "net": 21,
+     "top": [
+      21,
+      11,
+      29
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "11": 10075,
+      "21": 3922
+     },
+     "regret": 6153,
+     "regret_adaptive": 6153,
+     "regret_cunning": 6153
+    },
+    {
+     "call": 5,
+     "round": 3,
+     "net": 29,
+     "top": [
+      29,
+      44,
+      42
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "44": 6634,
+      "29": 3922
+     },
+     "regret": 2712,
+     "regret_adaptive": 2712,
+     "regret_cunning": 2712
+    },
+    {
+     "call": 6,
+     "round": 4,
+     "net": 11,
+     "top": [
+      11,
+      19,
+      14
+     ],
+     "adaptive": 11,
+     "cunning": 11,
+     "margins": {
+      "19": 3922,
+      "11": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 4,
+     "net": 19,
+     "top": [
+      19,
+      14,
+      23
+     ],
+     "adaptive": 19,
+     "cunning": 19,
+     "margins": {
+      "19": 3922,
+      "14": 9908
+     },
+     "regret": 5986,
+     "regret_adaptive": 5986,
+     "regret_cunning": 5986
+    },
+    {
+     "call": 8,
+     "round": 5,
+     "net": 4,
+     "top": [
+      4,
+      28,
+      14
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "4": 3922,
+      "28": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 5,
+     "net": 28,
+     "top": [
+      28,
+      14,
+      10
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "28": 3922,
+      "14": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 6,
+     "net": 10,
+     "top": [
+      10,
+      34,
+      24
+     ],
+     "adaptive": 34,
+     "cunning": 24,
+     "margins": {
+      "24": 12085,
+      "10": 3922,
+      "34": 12085
+     },
+     "regret": 8163,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 7,
+     "net": 17,
+     "top": [
+      17,
+      2,
+      34
+     ],
+     "adaptive": 2,
+     "cunning": 2,
+     "margins": {
+      "17": 3922,
+      "2": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 7,
+     "net": 34,
+     "top": [
+      34,
+      26,
+      42
+     ],
+     "adaptive": 34,
+     "cunning": 34,
+     "margins": {
+      "34": 3922,
+      "26": 6869
+     },
+     "regret": 2947,
+     "regret_adaptive": 2947,
+     "regret_cunning": 2947
+    },
+    {
+     "call": 13,
+     "round": 7,
+     "net": 42,
+     "top": [
+      42,
+      44,
+      35
+     ],
+     "adaptive": 35,
+     "cunning": 35,
+     "margins": {
+      "42": 3922,
+      "35": 8036,
+      "44": 6031
+     },
+     "regret": 4114,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 14,
+     "round": 8,
+     "net": 26,
+     "top": [
+      26,
+      44,
+      0
+     ],
+     "adaptive": 0,
+     "cunning": 0,
+     "margins": {
+      "0": 6615,
+      "26": 3922,
+      "44": 3922
+     },
+     "regret": 2693,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 15,
+     "round": 8,
+     "net": 44,
+     "top": [
+      44,
+      35
+     ],
+     "adaptive": 35,
+     "cunning": 35,
+     "margins": {
+      "35": 5325,
+      "44": 3922
+     },
+     "regret": 1403,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 16,
+     "round": 9,
+     "net": 35,
+     "top": [
+      35,
+      0
+     ],
+     "adaptive": 0,
+     "cunning": 0,
+     "margins": {
+      "0": 3922,
+      "35": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 17,
+     "round": 10,
+     "net": 44,
+     "top": [
+      44
+     ],
+     "adaptive": 44,
+     "cunning": 44,
+     "margins": {
+      "44": 3922
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720005,
+   "table": [
+    "p:adaptive",
+    "cunning",
+    "p:contender"
+   ],
+   "seat": 1,
+   "net": {
+    "score": 14926,
+    "margin": -4796,
+    "rank": 3.0,
+    "rel": -1101.0,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 16154,
+    "margin": -2410,
+    "rank": 3.0,
+    "rel": -216.66666666666606,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 8,
+    "adj": 10
+   },
+   "stats_adaptive": {
+    "plots": 11,
+    "prod": 11,
+    "bonus": 7,
+    "adj": 7
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -4796,
+      "31": -4796
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      28
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": -11791,
+      "31": -4796
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      23,
+      32
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "21": -4796,
+      "23": 2211
+     },
+     "regret": 7007,
+     "regret_adaptive": 7007,
+     "regret_cunning": 7007
+    },
+    {
+     "call": 3,
+     "round": 3,
+     "net": 30,
+     "top": [
+      30,
+      38,
+      12
+     ],
+     "adaptive": 30,
+     "cunning": 30,
+     "margins": {
+      "38": -2044,
+      "30": -4796
+     },
+     "regret": 2752,
+     "regret_adaptive": 2752,
+     "regret_cunning": 2752
+    },
+    {
+     "call": 4,
+     "round": 4,
+     "net": 29,
+     "top": [
+      29,
+      12,
+      20
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "12": -3600,
+      "29": -4796
+     },
+     "regret": 1196,
+     "regret_adaptive": 1196,
+     "regret_cunning": 1196
+    },
+    {
+     "call": 5,
+     "round": 5,
+     "net": 26,
+     "top": [
+      26,
+      20,
+      14
+     ],
+     "adaptive": 26,
+     "cunning": 26,
+     "margins": {
+      "26": -4796,
+      "20": -498
+     },
+     "regret": 4298,
+     "regret_adaptive": 4298,
+     "regret_cunning": 4298
+    },
+    {
+     "call": 6,
+     "round": 6,
+     "net": 28,
+     "top": [
+      28,
+      14,
+      24
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "28": -4796,
+      "14": -1686
+     },
+     "regret": 3110,
+     "regret_adaptive": 3110,
+     "regret_cunning": 3110
+    },
+    {
+     "call": 7,
+     "round": 7,
+     "net": 19,
+     "top": [
+      19,
+      17,
+      14
+     ],
+     "adaptive": 17,
+     "cunning": 17,
+     "margins": {
+      "17": -5227,
+      "19": -4796
+     },
+     "regret": 0,
+     "regret_adaptive": 431,
+     "regret_cunning": 431
+    },
+    {
+     "call": 8,
+     "round": 7,
+     "net": 27,
+     "top": [
+      27,
+      36
+     ],
+     "adaptive": 27,
+     "cunning": 27,
+     "margins": {
+      "27": -4796,
+      "36": -3299
+     },
+     "regret": 1497,
+     "regret_adaptive": 1497,
+     "regret_cunning": 1497
+    },
+    {
+     "call": 9,
+     "round": 8,
+     "net": 18,
+     "top": [
+      18,
+      36,
+      16
+     ],
+     "adaptive": 18,
+     "cunning": 18,
+     "margins": {
+      "18": -4796,
+      "36": -1834
+     },
+     "regret": 2962,
+     "regret_adaptive": 2962,
+     "regret_cunning": 2962
+    },
+    {
+     "call": 10,
+     "round": 9,
+     "net": 36,
+     "top": [
+      36,
+      9,
+      2
+     ],
+     "adaptive": 36,
+     "cunning": 4,
+     "margins": {
+      "9": -5673,
+      "36": -4796,
+      "4": -4796
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 10,
+     "net": 2,
+     "top": [
+      2,
+      0,
+      6
+     ],
+     "adaptive": 0,
+     "cunning": 0,
+     "margins": {
+      "0": -3431,
+      "2": -4796
+     },
+     "regret": 1365,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 10,
+     "net": 6,
+     "top": [
+      6,
+      7,
+      8
+     ],
+     "adaptive": 6,
+     "cunning": 6,
+     "margins": {
+      "6": -4796,
+      "7": -4796
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720006,
+   "table": [
+    "cunning",
+    "cunning:ruthless",
+    "p:powerlord"
+   ],
+   "seat": 1,
+   "net": {
+    "score": 19244,
+    "margin": -1326,
+    "rank": 2.0,
+    "rel": 1820.6666666666679,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 35440,
+    "margin": 15413,
+    "rank": 1.0,
+    "rel": 17659.333333333332,
+    "win": 1.0
+   },
+   "stats_net": {
+    "plots": 14,
+    "prod": 12,
+    "bonus": 7,
+    "adj": 10
+   },
+   "stats_adaptive": {
+    "plots": 13,
+    "prod": 13,
+    "bonus": 8,
+    "adj": 8
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -1326,
+      "31": -1326
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      27
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": -1326,
+      "31": -1326
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 1,
+     "net": 40,
+     "top": [
+      40,
+      36,
+      37
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": -1326,
+      "36": -3912
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      23,
+      12
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "21": -1326,
+      "23": -5870
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 3,
+     "net": 2,
+     "top": [
+      2,
+      23,
+      11
+     ],
+     "adaptive": 2,
+     "cunning": 2,
+     "margins": {
+      "2": -1326,
+      "23": -1290
+     },
+     "regret": 36,
+     "regret_adaptive": 36,
+     "regret_cunning": 36
+    },
+    {
+     "call": 5,
+     "round": 3,
+     "net": 11,
+     "top": [
+      11,
+      23,
+      20
+     ],
+     "adaptive": 23,
+     "cunning": 11,
+     "margins": {
+      "11": -1326,
+      "23": -1290
+     },
+     "regret": 36,
+     "regret_adaptive": 0,
+     "regret_cunning": 36
+    },
+    {
+     "call": 6,
+     "round": 4,
+     "net": 23,
+     "top": [
+      23,
+      20,
+      14
+     ],
+     "adaptive": 23,
+     "cunning": 1,
+     "margins": {
+      "1": -1326,
+      "20": 5425,
+      "23": -1326
+     },
+     "regret": 6751,
+     "regret_adaptive": 6751,
+     "regret_cunning": 6751
+    },
+    {
+     "call": 7,
+     "round": 5,
+     "net": 14,
+     "top": [
+      14,
+      24,
+      7
+     ],
+     "adaptive": 14,
+     "cunning": 14,
+     "margins": {
+      "24": -1326,
+      "14": -1326
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 8,
+     "round": 5,
+     "net": 24,
+     "top": [
+      24,
+      20,
+      16
+     ],
+     "adaptive": 24,
+     "cunning": 24,
+     "margins": {
+      "24": -1326,
+      "20": 1041
+     },
+     "regret": 2367,
+     "regret_adaptive": 2367,
+     "regret_cunning": 2367
+    },
+    {
+     "call": 9,
+     "round": 6,
+     "net": 33,
+     "top": [
+      33,
+      7,
+      20
+     ],
+     "adaptive": 7,
+     "cunning": 7,
+     "margins": {
+      "33": -1326,
+      "7": 1556
+     },
+     "regret": 2882,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 7,
+     "net": 34,
+     "top": [
+      34,
+      7,
+      10
+     ],
+     "adaptive": 7,
+     "cunning": 7,
+     "margins": {
+      "34": -1326,
+      "7": -1326
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 8,
+     "net": 10,
+     "top": [
+      10,
+      6,
+      9
+     ],
+     "adaptive": 10,
+     "cunning": 10,
+     "margins": {
+      "10": -1326,
+      "6": -1326
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 9,
+     "net": 9,
+     "top": [
+      9,
+      39,
+      0
+     ],
+     "adaptive": 9,
+     "cunning": 9,
+     "margins": {
+      "9": -1326,
+      "39": -2252
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720007,
+   "table": [
+    "p:adaptive",
+    "p:champion",
+    "original"
+   ],
+   "seat": 1,
+   "net": {
+    "score": 20212,
+    "margin": -4169,
+    "rank": 2.0,
+    "rel": 2137.666666666668,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 20217,
+    "margin": -5231,
+    "rank": 2.0,
+    "rel": 2622.333333333332,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 9,
+    "adj": 9
+   },
+   "stats_adaptive": {
+    "plots": 10,
+    "prod": 10,
+    "bonus": 4,
+    "adj": 6
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -4169,
+      "31": -4169
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      14
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": -4169,
+      "31": -4169
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 1,
+     "net": 40,
+     "top": [
+      40,
+      36,
+      37
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": -4169,
+      "36": -2819
+     },
+     "regret": 1350,
+     "regret_adaptive": 1350,
+     "regret_cunning": 1350
+    },
+    {
+     "call": 3,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      23,
+      11
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "21": -4169,
+      "23": -4848
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 3,
+     "net": 20,
+     "top": [
+      20,
+      15,
+      11
+     ],
+     "adaptive": 20,
+     "cunning": 20,
+     "margins": {
+      "20": -4169,
+      "15": 3108
+     },
+     "regret": 7277,
+     "regret_adaptive": 7277,
+     "regret_cunning": 7277
+    },
+    {
+     "call": 5,
+     "round": 3,
+     "net": 33,
+     "top": [
+      33,
+      29,
+      30
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "33": -4169,
+      "29": -2022
+     },
+     "regret": 2147,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 4,
+     "net": 32,
+     "top": [
+      32,
+      34,
+      30
+     ],
+     "adaptive": 32,
+     "cunning": 32,
+     "margins": {
+      "32": -4169,
+      "34": -4845
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 5,
+     "net": 4,
+     "top": [
+      4,
+      28,
+      30
+     ],
+     "adaptive": 4,
+     "cunning": 4,
+     "margins": {
+      "4": -4169,
+      "28": -2988
+     },
+     "regret": 1181,
+     "regret_adaptive": 1181,
+     "regret_cunning": 1181
+    },
+    {
+     "call": 8,
+     "round": 5,
+     "net": 40,
+     "top": [
+      40,
+      28,
+      30
+     ],
+     "adaptive": 40,
+     "cunning": 40,
+     "margins": {
+      "40": -4169,
+      "28": -2988
+     },
+     "regret": 1181,
+     "regret_adaptive": 1181,
+     "regret_cunning": 1181
+    },
+    {
+     "call": 9,
+     "round": 6,
+     "net": 28,
+     "top": [
+      28,
+      18,
+      34
+     ],
+     "adaptive": 5,
+     "cunning": 5,
+     "margins": {
+      "18": -7275,
+      "28": -4169,
+      "5": -10913
+     },
+     "regret": 0,
+     "regret_adaptive": 6744,
+     "regret_cunning": 6744
+    },
+    {
+     "call": 10,
+     "round": 7,
+     "net": 18,
+     "top": [
+      18,
+      36,
+      5
+     ],
+     "adaptive": 18,
+     "cunning": 5,
+     "margins": {
+      "18": -4169,
+      "36": -7605,
+      "5": -124
+     },
+     "regret": 4045,
+     "regret_adaptive": 4045,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 8,
+     "net": 36,
+     "top": [
+      36,
+      5,
+      6
+     ],
+     "adaptive": 36,
+     "cunning": 5,
+     "margins": {
+      "36": -4169,
+      "5": -2637
+     },
+     "regret": 1532,
+     "regret_adaptive": 1532,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 9,
+     "net": 5,
+     "top": [
+      5,
+      6,
+      35
+     ],
+     "adaptive": 5,
+     "cunning": 5,
+     "margins": {
+      "5": -4169,
+      "6": -7110
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 13,
+     "round": 10,
+     "net": 35,
+     "top": [
+      35
+     ],
+     "adaptive": 35,
+     "cunning": 35,
+     "margins": {
+      "35": -4169
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720008,
+   "table": [
+    "original",
+    "original",
+    "original"
+   ],
+   "seat": 2,
+   "net": {
+    "score": 39372,
+    "margin": 21333,
+    "rank": 1.0,
+    "rel": 24795.0,
+    "win": 1.0
+   },
+   "adaptive": {
+    "score": 25135,
+    "margin": 8988,
+    "rank": 1.0,
+    "rel": 10260.0,
+    "win": 1.0
+   },
+   "stats_net": {
+    "plots": 13,
+    "prod": 13,
+    "bonus": 12,
+    "adj": 13
+   },
+   "stats_adaptive": {
+    "plots": 9,
+    "prod": 9,
+    "bonus": 7,
+    "adj": 8
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": 21333,
+      "31": 21333
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      19
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": 7849,
+      "31": 21333
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 2,
+     "net": 2,
+     "top": [
+      2,
+      43,
+      11
+     ],
+     "adaptive": 2,
+     "cunning": 2,
+     "margins": {
+      "2": 21333,
+      "43": 14074
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 3,
+     "net": 11,
+     "top": [
+      11,
+      1,
+      23
+     ],
+     "adaptive": 11,
+     "cunning": 11,
+     "margins": {
+      "1": 5908,
+      "11": 21333
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 4,
+     "net": 32,
+     "top": [
+      32,
+      1,
+      12
+     ],
+     "adaptive": 15,
+     "cunning": 15,
+     "margins": {
+      "32": 21333,
+      "1": 15660,
+      "15": 21333
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 5,
+     "round": 5,
+     "net": 1,
+     "top": [
+      1,
+      33,
+      10
+     ],
+     "adaptive": 1,
+     "cunning": 1,
+     "margins": {
+      "1": 21333,
+      "33": 13493
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 6,
+     "net": 29,
+     "top": [
+      29,
+      10,
+      19
+     ],
+     "adaptive": 19,
+     "cunning": 19,
+     "margins": {
+      "10": 21588,
+      "19": 19933,
+      "29": 21333
+     },
+     "regret": 255,
+     "regret_adaptive": 1655,
+     "regret_cunning": 1655
+    },
+    {
+     "call": 7,
+     "round": 6,
+     "net": 33,
+     "top": [
+      33,
+      37,
+      43
+     ],
+     "adaptive": 37,
+     "cunning": 37,
+     "margins": {
+      "33": 21333,
+      "37": 15574
+     },
+     "regret": 0,
+     "regret_adaptive": 5759,
+     "regret_cunning": 5759
+    },
+    {
+     "call": 8,
+     "round": 7,
+     "net": 19,
+     "top": [
+      19,
+      37,
+      27
+     ],
+     "adaptive": 19,
+     "cunning": 19,
+     "margins": {
+      "19": 21333,
+      "37": 14877
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 8,
+     "net": 43,
+     "top": [
+      43,
+      18,
+      0
+     ],
+     "adaptive": 43,
+     "cunning": 43,
+     "margins": {
+      "18": 10912,
+      "43": 21333
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 9,
+     "net": 34,
+     "top": [
+      34,
+      18,
+      42
+     ],
+     "adaptive": 18,
+     "cunning": 18,
+     "margins": {
+      "34": 21333,
+      "18": 21333
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 9,
+     "net": 42,
+     "top": [
+      42,
+      35,
+      36
+     ],
+     "adaptive": 42,
+     "cunning": 42,
+     "margins": {
+      "42": 21333,
+      "35": 17857
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 10,
+     "net": 27,
+     "top": [
+      27,
+      26,
+      35
+     ],
+     "adaptive": 27,
+     "cunning": 27,
+     "margins": {
+      "26": 21333,
+      "27": 21333
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720009,
+   "table": [
+    "p:adaptive",
+    "cunning",
+    "p:contender"
+   ],
+   "seat": 2,
+   "net": {
+    "score": 9301,
+    "margin": -10659,
+    "rank": 4.0,
+    "rel": -7210.0,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 17213,
+    "margin": 1937,
+    "rank": 1.0,
+    "rel": 2404.666666666666,
+    "win": 1.0
+   },
+   "stats_net": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 9,
+    "adj": 12
+   },
+   "stats_adaptive": {
+    "plots": 9,
+    "prod": 9,
+    "bonus": 6,
+    "adj": 7
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -10659,
+      "31": 3013
+     },
+     "regret": 13672,
+     "regret_adaptive": 13672,
+     "regret_cunning": 13672
+    },
+    {
+     "call": 1,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      23,
+      14
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "21": -10659,
+      "23": 783
+     },
+     "regret": 11442,
+     "regret_adaptive": 11442,
+     "regret_cunning": 11442
+    },
+    {
+     "call": 2,
+     "round": 3,
+     "net": 15,
+     "top": [
+      15,
+      12,
+      20
+     ],
+     "adaptive": 15,
+     "cunning": 15,
+     "margins": {
+      "12": 2040,
+      "15": -10659
+     },
+     "regret": 12699,
+     "regret_adaptive": 12699,
+     "regret_cunning": 12699
+    },
+    {
+     "call": 3,
+     "round": 4,
+     "net": 14,
+     "top": [
+      14,
+      16,
+      20
+     ],
+     "adaptive": 14,
+     "cunning": 12,
+     "margins": {
+      "16": -10659,
+      "12": -10657,
+      "14": -10659
+     },
+     "regret": 2,
+     "regret_adaptive": 2,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 4,
+     "net": 16,
+     "top": [
+      16,
+      20,
+      33
+     ],
+     "adaptive": 16,
+     "cunning": 20,
+     "margins": {
+      "16": -10659,
+      "20": -2560
+     },
+     "regret": 8099,
+     "regret_adaptive": 8099,
+     "regret_cunning": 0
+    },
+    {
+     "call": 5,
+     "round": 5,
+     "net": 11,
+     "top": [
+      11,
+      25,
+      20
+     ],
+     "adaptive": 11,
+     "cunning": 25,
+     "margins": {
+      "25": -2589,
+      "11": -10659
+     },
+     "regret": 8070,
+     "regret_adaptive": 8070,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 5,
+     "net": 20,
+     "top": [
+      20,
+      25,
+      29
+     ],
+     "adaptive": 20,
+     "cunning": 25,
+     "margins": {
+      "25": -2589,
+      "20": -10659
+     },
+     "regret": 8070,
+     "regret_adaptive": 8070,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 6,
+     "net": 29,
+     "top": [
+      29,
+      10,
+      32
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "10": -8107,
+      "29": -10659
+     },
+     "regret": 2552,
+     "regret_adaptive": 2552,
+     "regret_cunning": 2552
+    },
+    {
+     "call": 8,
+     "round": 7,
+     "net": 17,
+     "top": [
+      17,
+      10,
+      19
+     ],
+     "adaptive": 17,
+     "cunning": 19,
+     "margins": {
+      "17": -10659,
+      "10": -10659,
+      "19": -9699
+     },
+     "regret": 960,
+     "regret_adaptive": 960,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 8,
+     "net": 3,
+     "top": [
+      3,
+      1,
+      0
+     ],
+     "adaptive": 3,
+     "cunning": 3,
+     "margins": {
+      "1": -5671,
+      "3": -10659
+     },
+     "regret": 4988,
+     "regret_adaptive": 4988,
+     "regret_cunning": 4988
+    },
+    {
+     "call": 10,
+     "round": 9,
+     "net": 8,
+     "top": [
+      8,
+      38,
+      1
+     ],
+     "adaptive": 8,
+     "cunning": 27,
+     "margins": {
+      "8": -10659,
+      "27": -10544,
+      "38": -10775
+     },
+     "regret": 115,
+     "regret_adaptive": 115,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 10,
+     "net": 9,
+     "top": [
+      9,
+      27
+     ],
+     "adaptive": 9,
+     "cunning": 9,
+     "margins": {
+      "9": -10659,
+      "27": -10457
+     },
+     "regret": 202,
+     "regret_adaptive": 202,
+     "regret_cunning": 202
+    }
+   ]
+  },
+  {
+   "seed": 720010,
+   "table": [
+    "cunning",
+    "cunning:ruthless",
+    "p:powerlord"
+   ],
+   "seat": 2,
+   "net": {
+    "score": 12318,
+    "margin": -8801,
+    "rank": 4.0,
+    "rel": -6940.0,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 20689,
+    "margin": 2502,
+    "rank": 1.0,
+    "rel": 3369.0,
+    "win": 1.0
+   },
+   "stats_net": {
+    "plots": 12,
+    "prod": 10,
+    "bonus": 8,
+    "adj": 10
+   },
+   "stats_adaptive": {
+    "plots": 10,
+    "prod": 10,
+    "bonus": 8,
+    "adj": 9
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -8801,
+      "31": -8801
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      18
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": -3203,
+      "31": -8801
+     },
+     "regret": 5598,
+     "regret_adaptive": 5598,
+     "regret_cunning": 5598
+    },
+    {
+     "call": 2,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      23,
+      20
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "21": -8801,
+      "23": -8801
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 2,
+     "net": 30,
+     "top": [
+      30,
+      32,
+      29
+     ],
+     "adaptive": 24,
+     "cunning": 24,
+     "margins": {
+      "32": 1197,
+      "24": -4251,
+      "30": -8801
+     },
+     "regret": 9998,
+     "regret_adaptive": 5448,
+     "regret_cunning": 5448
+    },
+    {
+     "call": 4,
+     "round": 3,
+     "net": 39,
+     "top": [
+      39,
+      29,
+      37
+     ],
+     "adaptive": 39,
+     "cunning": 39,
+     "margins": {
+      "29": -164,
+      "39": -8801
+     },
+     "regret": 8637,
+     "regret_adaptive": 8637,
+     "regret_cunning": 8637
+    },
+    {
+     "call": 5,
+     "round": 3,
+     "net": 44,
+     "top": [
+      44,
+      42,
+      43
+     ],
+     "adaptive": 42,
+     "cunning": 42,
+     "margins": {
+      "42": -2271,
+      "44": -8801
+     },
+     "regret": 6530,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 4,
+     "net": 17,
+     "top": [
+      17,
+      29,
+      32
+     ],
+     "adaptive": 17,
+     "cunning": 17,
+     "margins": {
+      "17": -8801,
+      "29": -8801
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 4,
+     "net": 29,
+     "top": [
+      29,
+      38,
+      32
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "29": -8801,
+      "38": -6961
+     },
+     "regret": 1840,
+     "regret_adaptive": 1840,
+     "regret_cunning": 1840
+    },
+    {
+     "call": 8,
+     "round": 5,
+     "net": 14,
+     "top": [
+      14,
+      32,
+      15
+     ],
+     "adaptive": 14,
+     "cunning": 2,
+     "margins": {
+      "32": -32,
+      "2": -4366,
+      "14": -8801
+     },
+     "regret": 8769,
+     "regret_adaptive": 8769,
+     "regret_cunning": 4334
+    },
+    {
+     "call": 9,
+     "round": 6,
+     "net": 15,
+     "top": [
+      15,
+      24,
+      32
+     ],
+     "adaptive": 15,
+     "cunning": 15,
+     "margins": {
+      "24": -4212,
+      "15": -8801
+     },
+     "regret": 4589,
+     "regret_adaptive": 4589,
+     "regret_cunning": 4589
+    },
+    {
+     "call": 10,
+     "round": 7,
+     "net": 27,
+     "top": [
+      27,
+      33,
+      32
+     ],
+     "adaptive": 27,
+     "cunning": 27,
+     "margins": {
+      "33": -8377,
+      "27": -8801
+     },
+     "regret": 424,
+     "regret_adaptive": 424,
+     "regret_cunning": 424
+    },
+    {
+     "call": 11,
+     "round": 8,
+     "net": 28,
+     "top": [
+      28,
+      19,
+      25
+     ],
+     "adaptive": 19,
+     "cunning": 19,
+     "margins": {
+      "19": -7492,
+      "28": -8801
+     },
+     "regret": 1309,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 9,
+     "net": 6,
+     "top": [
+      6,
+      9,
+      8
+     ],
+     "adaptive": 6,
+     "cunning": 6,
+     "margins": {
+      "9": -10758,
+      "6": -8801
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720011,
+   "table": [
+    "p:adaptive",
+    "p:champion",
+    "original"
+   ],
+   "seat": 2,
+   "net": {
+    "score": 18104,
+    "margin": -5837,
+    "rank": 3.0,
+    "rel": -1782.3333333333321,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 14140,
+    "margin": -3852,
+    "rank": 3.0,
+    "rel": -1166.333333333334,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 7,
+    "adj": 9
+   },
+   "stats_adaptive": {
+    "plots": 10,
+    "prod": 10,
+    "bonus": 7,
+    "adj": 10
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -5837,
+      "31": -5837
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 1,
+     "net": 31,
+     "top": [
+      31,
+      40,
+      38
+     ],
+     "adaptive": 31,
+     "cunning": 31,
+     "margins": {
+      "40": -413,
+      "31": -5837
+     },
+     "regret": 5424,
+     "regret_adaptive": 5424,
+     "regret_cunning": 5424
+    },
+    {
+     "call": 2,
+     "round": 2,
+     "net": 10,
+     "top": [
+      10,
+      2,
+      1
+     ],
+     "adaptive": 1,
+     "cunning": 1,
+     "margins": {
+      "1": -5837,
+      "10": -5837,
+      "2": -5837
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 3,
+     "net": 19,
+     "top": [
+      19,
+      9,
+      20
+     ],
+     "adaptive": 19,
+     "cunning": 19,
+     "margins": {
+      "9": -8134,
+      "19": -5837
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 4,
+     "net": 20,
+     "top": [
+      20,
+      9,
+      24
+     ],
+     "adaptive": 20,
+     "cunning": 20,
+     "margins": {
+      "9": -12255,
+      "20": -5837
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 5,
+     "round": 4,
+     "net": 24,
+     "top": [
+      24,
+      32,
+      42
+     ],
+     "adaptive": 24,
+     "cunning": 24,
+     "margins": {
+      "24": -5837,
+      "32": -1934
+     },
+     "regret": 3903,
+     "regret_adaptive": 3903,
+     "regret_cunning": 3903
+    },
+    {
+     "call": 6,
+     "round": 5,
+     "net": 29,
+     "top": [
+      29,
+      33,
+      30
+     ],
+     "adaptive": 29,
+     "cunning": 33,
+     "margins": {
+      "33": -5837,
+      "29": -5837
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 5,
+     "net": 33,
+     "top": [
+      33,
+      30,
+      34
+     ],
+     "adaptive": 30,
+     "cunning": 33,
+     "margins": {
+      "33": -5837,
+      "30": 3741
+     },
+     "regret": 9578,
+     "regret_adaptive": 0,
+     "regret_cunning": 9578
+    },
+    {
+     "call": 8,
+     "round": 6,
+     "net": 28,
+     "top": [
+      28,
+      25,
+      18
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "25": -5837,
+      "28": -5837
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 7,
+     "net": 18,
+     "top": [
+      18,
+      36,
+      37
+     ],
+     "adaptive": 18,
+     "cunning": 9,
+     "margins": {
+      "9": 2308,
+      "18": -5837,
+      "36": -10899
+     },
+     "regret": 8145,
+     "regret_adaptive": 8145,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 8,
+     "net": 37,
+     "top": [
+      37,
+      36,
+      4
+     ],
+     "adaptive": 9,
+     "cunning": 9,
+     "margins": {
+      "9": -5837,
+      "36": -2576,
+      "37": -5837
+     },
+     "regret": 3261,
+     "regret_adaptive": 3261,
+     "regret_cunning": 3261
+    },
+    {
+     "call": 11,
+     "round": 9,
+     "net": 36,
+     "top": [
+      36,
+      0
+     ],
+     "adaptive": 36,
+     "cunning": 36,
+     "margins": {
+      "0": -5837,
+      "36": -5837
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720012,
+   "table": [
+    "original",
+    "original",
+    "original"
+   ],
+   "seat": 3,
+   "net": {
+    "score": 23884,
+    "margin": 5125,
+    "rank": 1.0,
+    "rel": 8057.333333333334,
+    "win": 1.0
+   },
+   "adaptive": {
+    "score": 20554,
+    "margin": 3539,
+    "rank": 1.0,
+    "rel": 5931.0,
+    "win": 1.0
+   },
+   "stats_net": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 11,
+    "adj": 11
+   },
+   "stats_adaptive": {
+    "plots": 14,
+    "prod": 14,
+    "bonus": 12,
+    "adj": 13
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": 5125,
+      "31": 2180
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 1,
+     "round": 2,
+     "net": 6,
+     "top": [
+      6,
+      21,
+      23
+     ],
+     "adaptive": 6,
+     "cunning": 6,
+     "margins": {
+      "21": 257,
+      "6": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 3,
+     "net": 15,
+     "top": [
+      15,
+      19,
+      5
+     ],
+     "adaptive": 19,
+     "cunning": 19,
+     "margins": {
+      "19": 7056,
+      "15": 5125
+     },
+     "regret": 1931,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 4,
+     "net": 19,
+     "top": [
+      19,
+      11,
+      14
+     ],
+     "adaptive": 23,
+     "cunning": 23,
+     "margins": {
+      "11": 505,
+      "19": 5125,
+      "23": 851
+     },
+     "regret": 0,
+     "regret_adaptive": 4274,
+     "regret_cunning": 4274
+    },
+    {
+     "call": 4,
+     "round": 5,
+     "net": 11,
+     "top": [
+      11,
+      5,
+      0
+     ],
+     "adaptive": 11,
+     "cunning": 5,
+     "margins": {
+      "11": 5125,
+      "5": 3675
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 1450
+    },
+    {
+     "call": 5,
+     "round": 5,
+     "net": 20,
+     "top": [
+      20,
+      29,
+      16
+     ],
+     "adaptive": 20,
+     "cunning": 20,
+     "margins": {
+      "20": 5125,
+      "29": -3782
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 6,
+     "net": 5,
+     "top": [
+      5,
+      7,
+      16
+     ],
+     "adaptive": 5,
+     "cunning": 5,
+     "margins": {
+      "5": 5125,
+      "7": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 7,
+     "round": 6,
+     "net": 7,
+     "top": [
+      7,
+      16,
+      10
+     ],
+     "adaptive": 7,
+     "cunning": 7,
+     "margins": {
+      "16": 4934,
+      "7": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 8,
+     "round": 7,
+     "net": 0,
+     "top": [
+      0,
+      10,
+      28
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "0": 5125,
+      "10": 5125,
+      "28": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 7,
+     "net": 10,
+     "top": [
+      10,
+      28,
+      18
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "10": 5125,
+      "28": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 7,
+     "net": 28,
+     "top": [
+      28,
+      18,
+      17
+     ],
+     "adaptive": 28,
+     "cunning": 28,
+     "margins": {
+      "18": 9788,
+      "28": 5125
+     },
+     "regret": 4663,
+     "regret_adaptive": 4663,
+     "regret_cunning": 4663
+    },
+    {
+     "call": 11,
+     "round": 8,
+     "net": 8,
+     "top": [
+      8,
+      18,
+      17
+     ],
+     "adaptive": 8,
+     "cunning": 8,
+     "margins": {
+      "8": 5125,
+      "18": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 12,
+     "round": 8,
+     "net": 18,
+     "top": [
+      18,
+      17,
+      27
+     ],
+     "adaptive": 17,
+     "cunning": 17,
+     "margins": {
+      "17": 2295,
+      "18": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 2830,
+     "regret_cunning": 2830
+    },
+    {
+     "call": 13,
+     "round": 9,
+     "net": 17,
+     "top": [
+      17,
+      44,
+      43
+     ],
+     "adaptive": 44,
+     "cunning": 17,
+     "margins": {
+      "17": 5125,
+      "44": 5125
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720013,
+   "table": [
+    "p:adaptive",
+    "cunning",
+    "p:contender"
+   ],
+   "seat": 3,
+   "net": {
+    "score": 12087,
+    "margin": -9642,
+    "rank": 3.0,
+    "rel": -4190.333333333334,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 25817,
+    "margin": 8219,
+    "rank": 1.0,
+    "rel": 11218.0,
+    "win": 1.0
+   },
+   "stats_net": {
+    "plots": 11,
+    "prod": 11,
+    "bonus": 9,
+    "adj": 9
+   },
+   "stats_adaptive": {
+    "plots": 10,
+    "prod": 10,
+    "bonus": 6,
+    "adj": 8
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -9642,
+      "31": 9553
+     },
+     "regret": 19195,
+     "regret_adaptive": 19195,
+     "regret_cunning": 19195
+    },
+    {
+     "call": 1,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      8,
+      4
+     ],
+     "adaptive": 21,
+     "cunning": 21,
+     "margins": {
+      "8": -6072,
+      "21": -9642
+     },
+     "regret": 3570,
+     "regret_adaptive": 3570,
+     "regret_cunning": 3570
+    },
+    {
+     "call": 2,
+     "round": 3,
+     "net": 20,
+     "top": [
+      20,
+      12,
+      8
+     ],
+     "adaptive": 8,
+     "cunning": 8,
+     "margins": {
+      "8": -9642,
+      "20": -9642,
+      "12": 507
+     },
+     "regret": 10149,
+     "regret_adaptive": 10149,
+     "regret_cunning": 10149
+    },
+    {
+     "call": 3,
+     "round": 4,
+     "net": 12,
+     "top": [
+      12,
+      29,
+      10
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "12": -9642,
+      "29": -9642
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 4,
+     "net": 29,
+     "top": [
+      29,
+      15,
+      19
+     ],
+     "adaptive": 29,
+     "cunning": 29,
+     "margins": {
+      "29": -9642,
+      "15": -4595
+     },
+     "regret": 5047,
+     "regret_adaptive": 5047,
+     "regret_cunning": 5047
+    },
+    {
+     "call": 5,
+     "round": 4,
+     "net": 33,
+     "top": [
+      33,
+      32,
+      34
+     ],
+     "adaptive": 33,
+     "cunning": 33,
+     "margins": {
+      "32": -9642,
+      "33": -9642
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 5,
+     "net": 24,
+     "top": [
+      24,
+      15,
+      10
+     ],
+     "adaptive": 15,
+     "cunning": 15,
+     "margins": {
+      "24": -9642,
+      "15": -13701
+     },
+     "regret": 0,
+     "regret_adaptive": 4059,
+     "regret_cunning": 4059
+    },
+    {
+     "call": 7,
+     "round": 6,
+     "net": 16,
+     "top": [
+      16,
+      25,
+      34
+     ],
+     "adaptive": 16,
+     "cunning": 16,
+     "margins": {
+      "16": -9642,
+      "25": -11103
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 8,
+     "round": 7,
+     "net": 25,
+     "top": [
+      25,
+      2,
+      0
+     ],
+     "adaptive": 25,
+     "cunning": 25,
+     "margins": {
+      "25": -9642,
+      "2": -10302
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 8,
+     "net": 34,
+     "top": [
+      34,
+      17,
+      3
+     ],
+     "adaptive": 34,
+     "cunning": 34,
+     "margins": {
+      "17": -6144,
+      "34": -9642
+     },
+     "regret": 3498,
+     "regret_adaptive": 3498,
+     "regret_cunning": 3498
+    },
+    {
+     "call": 10,
+     "round": 9,
+     "net": 17,
+     "top": [
+      17,
+      43
+     ],
+     "adaptive": 17,
+     "cunning": 17,
+     "margins": {
+      "17": -9642,
+      "43": -9642
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 9,
+     "net": 43,
+     "top": [
+      43
+     ],
+     "adaptive": 43,
+     "cunning": 43,
+     "margins": {
+      "43": -9642
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  },
+  {
+   "seed": 720014,
+   "table": [
+    "cunning",
+    "cunning:ruthless",
+    "p:powerlord"
+   ],
+   "seat": 3,
+   "net": {
+    "score": 15742,
+    "margin": -7825,
+    "rank": 4.0,
+    "rel": -3091.666666666668,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 21622,
+    "margin": -44,
+    "rank": 2.0,
+    "rel": 3660.333333333332,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 11,
+    "prod": 11,
+    "bonus": 11,
+    "adj": 11
+   },
+   "stats_adaptive": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 8,
+    "adj": 9
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -7825,
+      "31": 4931
+     },
+     "regret": 12756,
+     "regret_adaptive": 12756,
+     "regret_cunning": 12756
+    },
+    {
+     "call": 1,
+     "round": 2,
+     "net": 21,
+     "top": [
+      21,
+      30,
+      23
+     ],
+     "adaptive": 4,
+     "cunning": 30,
+     "margins": {
+      "4": 8108,
+      "21": -7825,
+      "30": 8652
+     },
+     "regret": 16477,
+     "regret_adaptive": 544,
+     "regret_cunning": 0
+    },
+    {
+     "call": 2,
+     "round": 3,
+     "net": 12,
+     "top": [
+      12,
+      23,
+      20
+     ],
+     "adaptive": 12,
+     "cunning": 12,
+     "margins": {
+      "12": -7825,
+      "23": -15818
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 3,
+     "round": 4,
+     "net": 11,
+     "top": [
+      11,
+      20,
+      15
+     ],
+     "adaptive": 11,
+     "cunning": 11,
+     "margins": {
+      "11": -7825,
+      "20": -5742
+     },
+     "regret": 2083,
+     "regret_adaptive": 2083,
+     "regret_cunning": 2083
+    },
+    {
+     "call": 4,
+     "round": 5,
+     "net": 15,
+     "top": [
+      15,
+      10,
+      24
+     ],
+     "adaptive": 15,
+     "cunning": 15,
+     "margins": {
+      "10": -9455,
+      "15": -7825
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 5,
+     "round": 6,
+     "net": 10,
+     "top": [
+      10,
+      33,
+      16
+     ],
+     "adaptive": 33,
+     "cunning": 10,
+     "margins": {
+      "33": -12270,
+      "10": -7825
+     },
+     "regret": 0,
+     "regret_adaptive": 4445,
+     "regret_cunning": 0
+    },
+    {
+     "call": 6,
+     "round": 7,
+     "net": 3,
+     "top": [
+      3,
+      16,
+      19
+     ],
+     "adaptive": 3,
+     "cunning": 3,
+     "margins": {
+      "16": -6989,
+      "3": -7825
+     },
+     "regret": 836,
+     "regret_adaptive": 836,
+     "regret_cunning": 836
+    },
+    {
+     "call": 7,
+     "round": 8,
+     "net": 2,
+     "top": [
+      2,
+      1,
+      9
+     ],
+     "adaptive": 1,
+     "cunning": 1,
+     "margins": {
+      "1": -7071,
+      "2": -7825
+     },
+     "regret": 754,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 8,
+     "round": 9,
+     "net": 1,
+     "top": [
+      1,
+      9,
+      0
+     ],
+     "adaptive": 1,
+     "cunning": 1,
+     "margins": {
+      "1": -7825,
+      "9": -9251
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 10,
+     "net": 9,
+     "top": [
+      9,
+      17,
+      26
+     ],
+     "adaptive": 9,
+     "cunning": 9,
+     "margins": {
+      "9": -7825,
+      "17": -5303
+     },
+     "regret": 2522,
+     "regret_adaptive": 2522,
+     "regret_cunning": 2522
+    }
+   ]
+  },
+  {
+   "seed": 720015,
+   "table": [
+    "p:adaptive",
+    "p:champion",
+    "original"
+   ],
+   "seat": 3,
+   "net": {
+    "score": 24024,
+    "margin": -2652,
+    "rank": 2.0,
+    "rel": 699.3333333333321,
+    "win": 0.0
+   },
+   "adaptive": {
+    "score": 20832,
+    "margin": -1591,
+    "rank": 2.0,
+    "rel": 3560.0,
+    "win": 0.0
+   },
+   "stats_net": {
+    "plots": 10,
+    "prod": 10,
+    "bonus": 10,
+    "adj": 10
+   },
+   "stats_adaptive": {
+    "plots": 12,
+    "prod": 12,
+    "bonus": 7,
+    "adj": 11
+   },
+   "picks": [
+    {
+     "call": 0,
+     "round": 1,
+     "net": 13,
+     "top": [
+      13,
+      31,
+      4
+     ],
+     "adaptive": 13,
+     "cunning": 13,
+     "margins": {
+      "13": -2652,
+      "31": 2086
+     },
+     "regret": 4738,
+     "regret_adaptive": 4738,
+     "regret_cunning": 4738
+    },
+    {
+     "call": 1,
+     "round": 2,
+     "net": 33,
+     "top": [
+      33,
+      1,
+      21
+     ],
+     "adaptive": 33,
+     "cunning": 33,
+     "margins": {
+      "33": -2652,
+      "1": 7541
+     },
+     "regret": 10193,
+     "regret_adaptive": 10193,
+     "regret_cunning": 10193
+    },
+    {
+     "call": 2,
+     "round": 3,
+     "net": 24,
+     "top": [
+      24,
+      34,
+      42
+     ],
+     "adaptive": 24,
+     "cunning": 24,
+     "margins": {
+      "24": -2652,
+      "34": -2328
+     },
+     "regret": 324,
+     "regret_adaptive": 324,
+     "regret_cunning": 324
+    },
+    {
+     "call": 3,
+     "round": 4,
+     "net": 15,
+     "top": [
+      15,
+      34,
+      42
+     ],
+     "adaptive": 15,
+     "cunning": 15,
+     "margins": {
+      "34": -2652,
+      "15": -2652
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 4,
+     "round": 4,
+     "net": 34,
+     "top": [
+      34,
+      42,
+      18
+     ],
+     "adaptive": 34,
+     "cunning": 34,
+     "margins": {
+      "34": -2652,
+      "42": -1199
+     },
+     "regret": 1453,
+     "regret_adaptive": 1453,
+     "regret_cunning": 1453
+    },
+    {
+     "call": 5,
+     "round": 5,
+     "net": 1,
+     "top": [
+      1,
+      9,
+      11
+     ],
+     "adaptive": 1,
+     "cunning": 1,
+     "margins": {
+      "1": -2652,
+      "9": 482
+     },
+     "regret": 3134,
+     "regret_adaptive": 3134,
+     "regret_cunning": 3134
+    },
+    {
+     "call": 6,
+     "round": 6,
+     "net": 42,
+     "top": [
+      42,
+      25,
+      14
+     ],
+     "adaptive": 14,
+     "cunning": 42,
+     "margins": {
+      "25": 4073,
+      "42": -2652,
+      "14": -2652
+     },
+     "regret": 6725,
+     "regret_adaptive": 6725,
+     "regret_cunning": 6725
+    },
+    {
+     "call": 7,
+     "round": 7,
+     "net": 4,
+     "top": [
+      4,
+      25,
+      10
+     ],
+     "adaptive": 4,
+     "cunning": 25,
+     "margins": {
+      "25": 992,
+      "4": -2652
+     },
+     "regret": 3644,
+     "regret_adaptive": 3644,
+     "regret_cunning": 0
+    },
+    {
+     "call": 8,
+     "round": 8,
+     "net": 25,
+     "top": [
+      25,
+      2,
+      9
+     ],
+     "adaptive": 25,
+     "cunning": 25,
+     "margins": {
+      "25": -2652,
+      "2": -2652
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 9,
+     "round": 9,
+     "net": 9,
+     "top": [
+      9,
+      43,
+      35
+     ],
+     "adaptive": 9,
+     "cunning": 9,
+     "margins": {
+      "9": -2652,
+      "43": -2652
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 10,
+     "round": 9,
+     "net": 43,
+     "top": [
+      43,
+      35,
+      36
+     ],
+     "adaptive": 35,
+     "cunning": 35,
+     "margins": {
+      "35": -643,
+      "43": -2652
+     },
+     "regret": 2009,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    },
+    {
+     "call": 11,
+     "round": 10,
+     "net": 36,
+     "top": [
+      36
+     ],
+     "adaptive": 36,
+     "cunning": 36,
+     "margins": {
+      "36": -2652
+     },
+     "regret": 0,
+     "regret_adaptive": 0,
+     "regret_cunning": 0
+    }
+   ]
+  }
+ ]
+}

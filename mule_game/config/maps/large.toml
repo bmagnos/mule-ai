@@ -1,0 +1,6 @@
+# The original's generator on a bigger planet (format: mule_game/world/maps.py).
+name = "LARGE"
+description = "THE ORIGINAL PLANET, BIGGER: ROOM FOR 6 TO 8 COLONISTS."
+order = 10
+columns = 13
+rows = 7

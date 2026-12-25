@@ -1,0 +1,4 @@
+title = "Ness"
+description = "A ninth playable character, drawn in full colour."
+version = "1.0"
+default = false

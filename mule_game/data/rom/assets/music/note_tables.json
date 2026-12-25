@@ -1,0 +1,44 @@
+{
+ "description": "Note tables for the music: note_periods (APU timer periods) and note_lengths (frames), and the per-song stream pointers.",
+ "regions": [
+  {
+   "name": "note_periods",
+   "bank": 7,
+   "address": "$E52E",
+   "size": 146,
+   "bytes": [
+    "00 00 AE 06 4E 06 F4 05 9E 05 4D 05 01 05 B9 04",
+    "75 04 35 04 F9 03 C0 03 8A 03 57 03 27 03 FA 02",
+    "CF 02 A7 02 81 02 5D 02 3B 02 1B 02 FC 01 E0 01",
+    "C5 01 AC 01 94 01 7D 01 68 01 53 01 40 01 2E 01",
+    "1D 01 0D 01 FE 00 F0 00 E2 00 D6 00 CA 00 BE 00",
+    "B4 00 AA 00 A0 00 97 00 8F 00 87 00 7F 00 78 00",
+    "71 00 6B 00 65 00 5F 00 5A 00 55 00 50 00 4C 00",
+    "47 00 43 00 40 00 3C 00 39 00 35 00 32 00 30 00",
+    "2D 00 2A 00 28 00 26 00 24 00 22 00 20 00 1E 00",
+    "1C 00"
+   ],
+   "used_by": [
+    "music_sq1_task",
+    "music_sq2_task",
+    "music_tri_task"
+   ]
+  },
+  {
+   "name": "note_lengths",
+   "bank": 7,
+   "address": "$E5C0",
+   "size": 32,
+   "bytes": [
+    "05 7E 0A 01 14 02 28 03 50 04 1E 05 07 06 0D 07",
+    "06 08 0C 09 18 0A 30 0B 60 0C 24 0D 09 0E 12 0F"
+   ],
+   "used_by": [
+    "music_noise_task",
+    "music_sq1_task",
+    "music_sq2_task",
+    "music_tri_task"
+   ]
+  }
+ ]
+}

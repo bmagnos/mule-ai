@@ -1,0 +1,42 @@
+title = "Fast game"
+description = "Faster walking, land grant, auctions, events and computer turns."
+version = "1.0"
+default = false
+
+[settings.speed]
+type = "choice"
+label = "SPEED"
+help = "LAND GRANT, AUCTIONS AND WALKING"
+choices = [2, 3, 4]
+default = 2
+format = "{}X"
+
+[settings.turn_time]
+type = "int"
+label = "TURN TIME"
+help = "A TURN LASTS THIS MUCH OF THE ORIGINAL TIME"
+min = 40
+max = 100
+step = 5
+default = 60
+format = "{} PCT"
+
+[settings.events]
+type = "choice"
+label = "EVENTS"
+help = "THE ROUND'S EVENTS AND THE SHIP"
+choices = [2, 4, 8]
+default = 4
+format = "{}X"
+
+[settings.production]
+type = "bool"
+label = "PRODUCTION"
+help = "ON: THE PRODUCTION MARKS ALL APPEAR AT ONCE"
+default = true
+
+[settings.computers]
+type = "bool"
+label = "QUICK AI"
+help = "ON: THE COMPUTER TURNS GO BY AT ONCE"
+default = true

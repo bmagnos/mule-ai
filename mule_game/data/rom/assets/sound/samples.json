@@ -1,0 +1,233 @@
+{
+ "description": "Digitized samples played by play_sample(n) through the DMC's raw level ($4011), 4 bits per sample at about 5 kHz. Each region's bytes are its WAV file (8-bit, value = nibble * 17) packed two nibbles a byte, plus the 00 that ends it.",
+ "regions": [
+  {
+   "name": "speech_00_title_intro",
+   "bank": 0,
+   "address": "$804B",
+   "size": 960,
+   "wav": "speech_00_title_intro.wav",
+   "index": 0,
+   "used_by": [
+    "pick_color_species"
+   ]
+  },
+  {
+   "name": "speech_color_blue",
+   "bank": 0,
+   "address": "$840B",
+   "size": 749,
+   "wav": "speech_color_blue.wav",
+   "index": 1,
+   "used_by": []
+  },
+  {
+   "name": "speech_color_magenta",
+   "bank": 0,
+   "address": "$86F8",
+   "size": 934,
+   "wav": "speech_color_magenta.wav",
+   "index": 2,
+   "used_by": []
+  },
+  {
+   "name": "speech_color_green",
+   "bank": 0,
+   "address": "$8A9E",
+   "size": 871,
+   "wav": "speech_color_green.wav",
+   "index": 3,
+   "used_by": []
+  },
+  {
+   "name": "speech_color_red",
+   "bank": 0,
+   "address": "$8E05",
+   "size": 957,
+   "wav": "speech_color_red.wav",
+   "index": 4,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_mechtron",
+   "bank": 0,
+   "address": "$91C2",
+   "size": 1852,
+   "wav": "speech_species_mechtron.wav",
+   "index": 5,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_gollumer",
+   "bank": 0,
+   "address": "$98FE",
+   "size": 1339,
+   "wav": "speech_species_gollumer.wav",
+   "index": 6,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_packer",
+   "bank": 0,
+   "address": "$9E39",
+   "size": 1130,
+   "wav": "speech_species_packer.wav",
+   "index": 7,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_bonzoid",
+   "bank": 0,
+   "address": "$A2A3",
+   "size": 1605,
+   "wav": "speech_species_bonzoid.wav",
+   "index": 8,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_spheroid",
+   "bank": 0,
+   "address": "$A8E8",
+   "size": 1187,
+   "wav": "speech_species_spheroid.wav",
+   "index": 9,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_flapper",
+   "bank": 0,
+   "address": "$AD8B",
+   "size": 1081,
+   "wav": "speech_species_flapper.wav",
+   "index": 10,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_leggite",
+   "bank": 0,
+   "address": "$B1C4",
+   "size": 1203,
+   "wav": "speech_species_leggite.wav",
+   "index": 11,
+   "used_by": []
+  },
+  {
+   "name": "speech_species_humanoid",
+   "bank": 0,
+   "address": "$B677",
+   "size": 1432,
+   "wav": "speech_species_humanoid.wav",
+   "index": 12,
+   "used_by": []
+  },
+  {
+   "name": "sound_13_auction_and_outfit",
+   "bank": 0,
+   "address": "$BC0F",
+   "size": 1619,
+   "wav": "sound_13_auction_and_outfit.wav",
+   "index": 13,
+   "used_by": [
+    "auction_main",
+    "obj_y_to_row",
+    "outfit_menu"
+   ]
+  },
+  {
+   "name": "sound_14_auction_and_shop_door",
+   "bank": 1,
+   "address": "$8262",
+   "size": 2338,
+   "wav": "sound_14_auction_and_shop_door.wav",
+   "index": 14,
+   "used_by": [
+    "obj_y_to_row",
+    "shop_door_close"
+   ]
+  },
+  {
+   "name": "sound_15_sunspot",
+   "bank": 1,
+   "address": "$8B84",
+   "size": 1778,
+   "wav": "sound_15_sunspot.wav",
+   "index": 15,
+   "used_by": [
+    "event_sunspot"
+   ]
+  },
+  {
+   "name": "sound_16_planetquake_and_pests",
+   "bank": 1,
+   "address": "$9276",
+   "size": 2023,
+   "wav": "sound_16_planetquake_and_pests.wav",
+   "index": 16,
+   "used_by": [
+    "event_quake",
+    "pest_attack_task"
+   ]
+  },
+  {
+   "name": "sound_17_ship_takeoff_and_shop_door_open",
+   "bank": 1,
+   "address": "$9A5D",
+   "size": 1496,
+   "wav": "sound_17_ship_takeoff_and_shop_door_open.wav",
+   "index": 17,
+   "used_by": [
+    "pirate_ship_leave_task",
+    "ship_leaving_task",
+    "shop_door_open"
+   ]
+  },
+  {
+   "name": "sound_18_ship_landing_and_shop_door_close",
+   "bank": 1,
+   "address": "$A035",
+   "size": 2075,
+   "wav": "sound_18_ship_landing_and_shop_door_close.wav",
+   "index": 18,
+   "used_by": [
+    "pirate_ship_arrive_task",
+    "ship_landing_task",
+    "shop_door_close"
+   ]
+  },
+  {
+   "name": "sound_19_meteorite",
+   "bank": 1,
+   "address": "$A850",
+   "size": 3484,
+   "wav": "sound_19_meteorite.wav",
+   "index": 19,
+   "used_by": [
+    "meteorite_task"
+   ]
+  },
+  {
+   "name": "sound_20_acid_rain_and_store_fire",
+   "bank": 1,
+   "address": "$B5EC",
+   "size": 2299,
+   "wav": "sound_20_acid_rain_and_store_fire.wav",
+   "index": 20,
+   "used_by": [
+    "event_acid_rain",
+    "event_store_fire"
+   ]
+  },
+  {
+   "name": "sound_21_radiation",
+   "bank": 1,
+   "address": "$BEE7",
+   "size": 2192,
+   "wav": "sound_21_radiation.wav",
+   "index": 21,
+   "used_by": [
+    "bank4_8456",
+    "event_radiation"
+   ]
+  }
+ ]
+}

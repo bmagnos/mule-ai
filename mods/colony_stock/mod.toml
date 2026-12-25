@@ -1,0 +1,85 @@
+title = "Colony Stock"
+description = "Shares auctioned each round; a bank in town. The price follows the colony."
+version = "2.0"
+default = false
+
+[settings.volatility]
+type = "choice"
+label = "VOLATILITY"
+help = "HOW WILDLY THE PRICE MOVES"
+choices = ["low", "normal", "wild"]
+default = "normal"
+
+[settings.crash]
+type = "choice"
+label = "CRASH CHANCE"
+help = "GAMES WITH A STOCK MARKET CRASH"
+choices = [0, 25, 50, 75, 100]
+default = 50
+format = "{}%"
+
+[settings.fee]
+type = "choice"
+label = "FEE"
+help = "THE EXCHANGE'S FEE ON EACH SHARE TRADED"
+choices = [0, 1, 2, 5]
+default = 0
+format = "{}%"
+
+[settings.max_shares]
+type = "int"
+label = "MOST SHARES"
+help = "THE MOST SHARES ONE PLAYER MAY HOLD"
+default = 40
+min = 10
+max = 100
+step = 10
+
+[settings.computers]
+type = "choice"
+label = "COMPUTERS"
+help = "WHO TRADES: AI MODS ONLY, OR ALL COMPUTERS"
+choices = ["off", "ai", "all"]
+default = "ai"
+
+[settings.loans]
+type = "bool"
+label = "BANK"
+help = "A BANK IN TOWN: LOANS OVER 2-6 ROUNDS"
+default = true
+
+[settings.rates]
+type = "choice"
+label = "LOAN RATES"
+help = "THE BANK'S RATES: 3, 5 OR 8% A ROUND, THEN THEY MOVE"
+choices = ["low", "normal", "high"]
+default = "normal"
+
+[settings.funds]
+type = "choice"
+label = "BANK FUNDS"
+help = "MONEY TO LEND: MORE IN A STRONG MARKET"
+choices = ["low", "normal", "high"]
+default = "normal"
+
+[settings.credit]
+type = "choice"
+label = "CREDIT LIMIT"
+help = "THE MOST DEBT: A SHARE OF THE PLAYER'S TOTAL"
+choices = [25, 50, 100]
+default = 50
+format = "{}%"
+
+[settings.overdraft]
+type = "bool"
+label = "OVERDRAFT"
+help = "HUMANS MAY SPEND BELOW $0, UP TO THE CREDIT LIMIT"
+default = true
+
+[settings.overdraft_rate]
+type = "choice"
+label = "OVERDRAFT RATE"
+help = "INTEREST ON MONEY BELOW $0 EACH ROUND"
+choices = [5, 10, 20]
+default = 10
+format = "{}%"

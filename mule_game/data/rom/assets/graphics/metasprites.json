@@ -1,0 +1,471 @@
+{
+ "description": "Object (sprite) graphics, as the original stores them: for each frame its width and height in pixels, then a (tile, attribute) pair per 8x8 cell row by row. Read with mule_game.assets.metasprite(name); the frames are counted from 0. Which frames the characters show is in mule_game/config/animation.toml.",
+ "regions": [
+  {
+   "name": "gfx_bonzoid_town",
+   "bank": 7,
+   "address": "$EBF8",
+   "size": 182,
+   "bytes": [
+    "10 18 00 00 01 00 02 00 03 00 04 00 05 00 10 16",
+    "06 00 07 00 08 00 09 00 0A 00 0B 00 0E 18 0C 00",
+    "0D 00 0E 00 0F 00 10 00 11 00 0F 17 12 00 13 00",
+    "14 00 15 00 16 00 17 00 0F 17 12 00 13 00 14 00",
+    "15 00 16 00 17 00 10 18 18 00 19 00 1A 00 1B 00",
+    "1C 00 1D 00 10 16 1E 00 1F 00 20 00 21 00 22 00",
+    "23 00 10 17 24 00 25 00 26 00 27 00 28 00 29 00",
+    "10 17 2A 00 2B 00 2C 00 2D 00 2E 00 2F 00 10 17",
+    "30 00 31 00 32 00 33 00 34 00 35 00 10 17 30 00",
+    "31 00 36 00 33 00 37 00 38 00 10 17 39 00 3A 00",
+    "3B 00 3C 00 3D 00 3E 00 10 17 39 00 3A 00 3F 00",
+    "40 00 41 00 42 00"
+   ],
+   "used_by": [
+    "town_anim"
+   ],
+   "note": "The Bonzoid's walking frames in town (frame 4 is unused). Its first 9 bytes are also the end of pic_status_marks; the original lists them as part of a data block at $EC01."
+  },
+  {
+   "name": "gfx_title_cursor",
+   "bank": 7,
+   "address": "$ECAE",
+   "size": 20,
+   "bytes": [
+    "18 18 43 00 43 00 43 00 43 00 43 00 43 00 43 00",
+    "43 00 43 00"
+   ],
+   "used_by": [
+    "pick_color_species"
+   ]
+  },
+  {
+   "name": "gfx_title_screen",
+   "bank": 7,
+   "address": "$ECC2",
+   "size": 2060,
+   "bytes": [
+    "0E 0B 00 10 44 01 45 01 46 01 10 18 47 00 47 40",
+    "48 00 49 00 4A 00 4B 00 10 18 47 00 4C 00 4D 00",
+    "4E 00 4F 00 50 00 10 18 4C 40 47 40 51 00 4D 40",
+    "52 00 53 00 0C 18 54 00 55 00 56 00 57 00 58 00",
+    "59 00 0C 19 5A 00 5B 00 5C 00 5D 00 5E 00 5F 00",
+    "60 00 61 00 0C 18 54 00 55 00 62 00 57 00 63 00",
+    "59 00 10 18 64 00 65 00 66 00 67 00 68 00 69 00",
+    "10 18 64 00 6A 00 6B 00 6C 00 6D 00 6E 00 10 18",
+    "6A 40 64 40 6C 40 6B 40 6E 40 6D 40 10 19 6F 00",
+    "6F 40 70 00 71 00 72 00 73 00 74 00 75 00 10 19",
+    "6F 00 6F 40 71 40 70 40 76 00 77 00 78 00 79 00",
+    "0C 19 5A 00 5B 00 7A 00 7B 00 7C 00 7D 00 7E 00",
+    "7F 00 0C 19 5A 00 5B 00 80 00 81 00 82 00 7D 00",
+    "83 00 7F 00 10 19 6F 00 6F 40 84 00 85 00 86 00",
+    "87 00 88 00 89 00 10 19 6F 00 6F 40 85 40 84 40",
+    "87 40 86 40 8A 00 8B 00 10 17 8C 00 8C 40 8D 00",
+    "8E 00 8F 00 90 00 10 18 91 00 91 40 92 00 93 00",
+    "94 00 95 00 10 18 91 00 91 40 96 00 97 00 98 00",
+    "99 00 0E 17 9A 00 9B 00 9C 00 9D 00 9E 00 9F 00",
+    "0E 18 A0 00 A1 00 A2 00 A3 00 A4 00 A5 00 0E 18",
+    "A0 00 A1 00 A6 00 A7 00 A8 00 A9 00 10 17 AA 00",
+    "AB 00 AC 00 AD 00 AE 00 AF 00 10 18 B0 00 B1 00",
+    "B2 00 B3 00 B4 00 B5 00 10 18 B0 00 B0 40 B3 40",
+    "B2 40 B5 40 B4 40 10 18 91 00 91 40 92 00 B6 00",
+    "94 00 B7 00 10 18 91 00 91 40 B8 00 97 00 B7 40",
+    "B9 00 0E 18 A0 00 A1 00 A2 00 BA 00 BB 00 BC 00",
+    "0E 18 A0 00 A1 00 BD 00 A7 00 BE 00 A9 00 10 18",
+    "BF 00 BF 40 C0 00 C1 00 C2 00 C3 00 10 18 BF 00",
+    "BF 40 C1 40 C0 40 C4 00 C5 00 0D 1D C6 00 C7 00",
+    "C8 00 C9 00 CA 00 CB 00 CC 00 CD 00 0D 1E CE 00",
+    "CF 00 D0 00 D1 00 D2 00 D3 00 D4 00 D5 00 0D 1E",
+    "CE 00 CF 00 D6 00 D7 00 D8 00 D9 00 DA 00 DB 00",
+    "0E 1D DC 00 DD 00 DE 00 DF 00 E0 00 E1 00 E2 00",
+    "E3 00 10 1F E4 00 E5 00 E6 00 E7 00 E8 00 E9 00",
+    "EA 00 EB 00 10 1F E4 00 E5 00 E6 00 EC 00 ED 00",
+    "EE 00 EF 00 F0 00 0D 1D F1 00 C7 00 F2 00 F3 00",
+    "F4 00 CB 00 F5 00 F6 00 0D 1E F7 00 CF 00 F8 00",
+    "D1 00 F9 00 FA 00 FB 00 FC 00 0D 1E F7 00 CF 00",
+    "FD 00 FE 00 FF 00 00 04 01 04 02 04 0D 1D C6 00",
+    "C7 00 03 04 04 04 05 04 CB 00 06 04 07 04 0D 1D",
+    "C6 00 C7 00 08 04 09 04 0A 04 0B 04 0C 04 0D 04",
+    "10 1E 0E 04 0F 04 10 04 11 04 12 04 13 04 14 04",
+    "15 04 10 1E 0E 04 0F 04 16 04 17 04 18 04 19 04",
+    "1A 04 1B 04 0D 1D F1 00 C7 00 1C 04 04 04 1D 04",
+    "1E 04 1F 04 20 04 0D 1D F1 00 C7 00 21 04 09 04",
+    "22 04 23 04 24 04 CD 00 10 17 25 04 25 44 26 04",
+    "27 04 28 04 29 04 10 19 2A 04 2A 44 2B 04 2C 04",
+    "2D 04 2E 04 2F 04 30 04 10 19 2A 04 2A 44 31 04",
+    "32 04 33 04 34 04 35 04 36 04 0F 17 37 04 38 04",
+    "39 04 3A 04 3B 04 3C 04 0F 19 3D 04 5B 00 3E 04",
+    "3F 04 40 04 41 04 42 04 3C 04 0F 19 3D 04 5B 00",
+    "3E 04 3F 04 43 04 41 04 44 04 45 04 10 17 46 04",
+    "46 44 47 04 48 04 28 04 30 04 10 19 2A 04 2A 44",
+    "49 04 4A 04 4B 04 2E 04 4C 04 30 04 10 19 2A 04",
+    "2A 44 4D 04 4E 04 33 04 4F 04 35 04 36 04 10 18",
+    "50 04 50 44 51 04 52 04 53 04 30 04 10 18 50 04",
+    "50 44 54 04 55 04 28 04 56 04 0F 18 57 04 58 04",
+    "59 04 5A 04 5B 04 5C 04 0F 18 57 04 58 04 5D 04",
+    "5A 04 5E 04 5F 04 10 18 60 04 60 44 61 04 62 04",
+    "53 04 30 04 10 18 60 04 60 44 63 04 64 04 35 04",
+    "56 04 0F 18 65 04 66 04 67 04 68 04 69 04 6A 04",
+    "0F 1A 6B 04 6C 04 6D 04 6E 04 6F 04 70 04 71 04",
+    "72 04 0F 1A 73 04 74 04 75 04 76 04 77 04 78 04",
+    "79 04 7A 04 0E 18 7B 04 7C 04 7D 04 7E 04 7F 04",
+    "80 04 0E 19 00 10 81 04 82 04 83 04 84 04 85 04",
+    "86 04 87 04 0E 1A 88 04 00 10 89 04 8A 04 8B 04",
+    "8C 04 8D 04 8E 04 0F 18 8F 04 90 04 91 04 92 04",
+    "69 04 6A 04 0F 1A 6B 04 6C 04 93 04 94 04 95 04",
+    "96 04 71 04 72 04 0F 1A 73 04 74 04 93 04 94 04",
+    "97 04 98 04 99 04 9A 04 0F 19 9B 04 9C 04 9D 04",
+    "9E 04 9F 04 A0 04 A1 04 A2 04 0F 19 9B 44 9B 04",
+    "A3 04 A4 04 9F 04 A5 04 A6 04 A7 04 0E 19 5B 40",
+    "5B 00 82 04 83 04 A8 04 85 04 A9 04 87 04 0E 19",
+    "AA 04 00 10 AB 04 8A 04 A8 04 85 04 AC 04 AD 04",
+    "0F 19 AE 04 9C 04 AF 04 B0 04 B1 04 B2 04 B3 04",
+    "B4 04 0F 19 9B 44 B5 04 B6 04 B7 04 B1 04 B8 04",
+    "B9 04 BA 04 11 27 BB 05 BC 05 00 10 BD 05 BE 05",
+    "00 10 BF 05 C0 05 00 10 C1 05 C2 05 00 10 C3 05",
+    "C4 05 9F 80 11 28 C5 05 C6 05 00 10 C7 05 C8 05",
+    "00 10 C9 05 CA 05 00 10 CB 05 CC 05 00 10 CD 05",
+    "CE 05 9F 80 11 28 CF 05 D0 05 00 10 C7 05 C8 05",
+    "00 10 D1 05 D2 05 00 10 D3 05 D4 05 00 10 D5 05",
+    "D6 05 D7 04 2E 28 D8 05 D9 05 DA 05 00 10 00 10",
+    "00 10 DB 05 DC 05 2A 44 5B 40 6F 40 00 10 DD 05",
+    "DE 05 DF 05 E0 05 E1 05 E2 05 00 10 E3 05 E4 05",
+    "E5 05 E6 05 E7 05 00 10 E8 05 E9 05 EA 05 EB 05",
+    "00 10 2E 27 EC 05 ED 05 EE 05 00 10 00 10 00 10",
+    "EF 05 F0 05 00 10 00 10 00 10 00 10 F1 05 F2 05",
+    "F3 05 F4 05 F5 05 F6 05 00 10 F7 05 F8 05 F9 05",
+    "FA 05 FB 05 00 10 FC 05 FD 05 FE 05 FF 05 00 08",
+    "2E 27 EC 05 ED 05 EE 05 00 10 00 10 00 10 EF 05",
+    "F0 05 00 10 00 10 00 10 00 10 F1 05 F2 05 F3 05",
+    "F4 05 F5 05 F6 05 00 10 01 09 02 09 03 09 04 09",
+    "05 09 00 10 06 09 07 09 08 09 09 09 E8 45 11 27",
+    "0A 09 BC 05 00 10 0B 09 0C 09 00 10 0D 09 0E 09",
+    "00 10 0F 09 10 09 00 10 C3 05 C4 05 9F 80 11 28",
+    "11 09 12 09 00 10 13 09 14 09 00 10 15 09 16 09",
+    "00 10 17 09 18 09 00 10 19 09 1A 09 D7 04 11 28",
+    "1B 09 1C 09 00 10 13 09 14 09 00 10 1D 09 1E 09",
+    "00 10 1F 09 20 09 00 10 21 09 22 09 9F 80 10 10",
+    "23 08 23 48 24 08 25 08 10 12 26 08 26 48 27 08",
+    "28 08 29 08 2A 08 10 12 26 08 26 48 28 48 27 48",
+    "2A 48 29 48 10 10 2B 08 2C 08 2D 08 2E 08 10 12",
+    "81 44 2F 08 30 08 31 08 32 08 33 08 10 12 81 44",
+    "2F 08 34 08 31 08 35 08 36 08 10 10 37 08 37 48",
+    "38 08 38 48 10 12 26 08 26 48 39 08 39 48 3A 08",
+    "3B 08 10 12 26 08 26 48 39 08 39 48 3B 48 3A 48",
+    "10 11 5B 40 5B 00 3C 08 3C 48 3D 08 3E 08 10 11",
+    "5B 40 5B 00 3C 08 3C 48 3E 48 3D 48 10 11 00 10",
+    "AA 44 3F 08 40 08 41 08 42 08 10 11 00 10 AA 44",
+    "43 08 44 08 45 08 46 08 11 11 5B 40 5B 00 00 10",
+    "47 08 47 48 00 10 48 08 49 08 00 08 11 11 00 10",
+    "81 04 00 10 4A 08 4B 08 4C 08 4D 08 4E 08 9F 80",
+    "10 16 4F 08 50 08 51 08 52 08 53 08 54 08 10 18",
+    "55 08 56 08 57 08 58 08 59 08 5A 08 10 18 5B 08",
+    "5C 08 5D 08 5E 08 5F 08 60 08 10 15 61 08 62 08",
+    "63 08 64 08 65 08 66 08 10 18 67 08 68 08 69 08",
+    "6A 08 6B 08 6C 08 10 18 6D 08 6E 08 6F 08 70 08",
+    "71 08 72 08 10 16 73 08 74 08 75 08 76 08 77 08",
+    "78 08 10 18 79 08 7A 08 7B 08 7C 08 7D 08 7E 08",
+    "10 18 7F 08 80 08 81 08 82 08 5F 08 60 08 10 17",
+    "83 08 84 08 85 08 86 08 87 08 88 08 0F 17 89 08",
+    "8A 08 8B 08 8C 08 8D 08 8E 08 10 17 8F 08 90 08",
+    "91 08 92 08 93 08 94 08 10 16 95 08 96 08 97 08",
+    "98 08 99 08 9A 08 10 17 9B 08 9C 08 9D 08 9E 08",
+    "9F 08 A0 08 0F 17 A1 08 A2 08 A3 08 A4 08 78 48",
+    "A5 08 10 10 A6 0B A7 0B A8 0B A9 0B 10 10 AA 0B",
+    "AB 0B AC 0B AD 0B 10 10 AE 0A AF 0A B0 0A B1 0A",
+    "10 10 B2 0A B3 0A B4 0A B5 0A 40 08"
+   ],
+   "used_by": [
+    "bank4_83A9",
+    "title_screen"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in title_screen"
+  },
+  {
+   "name": "gfx_status_bar",
+   "bank": 7,
+   "address": "$F4DE",
+   "size": 8,
+   "bytes": [
+    "10 02 BD 08 BE 08 40 08"
+   ],
+   "used_by": [
+    "status_bar_task"
+   ]
+  },
+  {
+   "name": "gfx_acid_rain",
+   "bank": 7,
+   "address": "$F4F6",
+   "size": 32,
+   "bytes": [
+    "28 18 16 01 17 01 18 01 19 01 00 10 1A 01 1B 01",
+    "1C 01 1D 01 1E 01 00 10 1F 01 20 01 21 01 22 01"
+   ],
+   "used_by": [
+    "acid_rain_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in acid_rain_task"
+  },
+  {
+   "name": "gfx_acid_rain_2",
+   "bank": 7,
+   "address": "$F516",
+   "size": 32,
+   "bytes": [
+    "28 18 23 01 24 01 25 01 26 01 00 10 27 01 28 01",
+    "29 01 2A 01 2B 01 00 10 2C 01 2D 01 2E 01 2F 01"
+   ],
+   "used_by": [
+    "acid_rain_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in acid_rain_task"
+  },
+  {
+   "name": "gfx_grant_cursor",
+   "bank": 7,
+   "address": "$F536",
+   "size": 60,
+   "bytes": [
+    "18 20 30 00 31 00 30 40 32 00 00 10 32 40 32 00",
+    "00 10 32 40 30 80 31 80 33 00 0F 10 34 00 35 00",
+    "36 00 37 00 0F 12 00 10 38 00 39 00 3A 00 3B 00",
+    "3C 00 0F 10 3D 00 3E 00 3F 00 40 00"
+   ],
+   "used_by": [
+    "press_all_buttons",
+    "print_msg_n_tail"
+   ]
+  },
+  {
+   "name": "gfx_claim_flag",
+   "bank": 7,
+   "address": "$F572",
+   "size": 26,
+   "bytes": [
+    "18 20 41 03 10 83 41 43 42 03 00 10 42 43 42 03",
+    "00 10 42 43 41 83 10 03 43 03"
+   ],
+   "used_by": [
+    "place_flag",
+    "press_all_buttons"
+   ]
+  },
+  {
+   "name": "gfx_meteorite_4",
+   "bank": 7,
+   "address": "$F58C",
+   "size": 14,
+   "bytes": [
+    "0A 0A 44 00 00 10 45 00 46 00 08 08 00 00"
+   ],
+   "used_by": [
+    "meteorite_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in meteorite_task"
+  },
+  {
+   "name": "gfx_meteorite",
+   "bank": 7,
+   "address": "$F59A",
+   "size": 32,
+   "bytes": [
+    "21 16 47 03 48 03 49 03 4A 03 00 10 4B 03 4C 03",
+    "4D 03 4E 03 00 10 4F 03 50 03 51 03 52 03 53 00"
+   ],
+   "used_by": [
+    "meteorite_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in meteorite_task"
+  },
+  {
+   "name": "gfx_meteorite_2",
+   "bank": 7,
+   "address": "$F5BA",
+   "size": 14,
+   "bytes": [
+    "14 0E 54 03 55 03 00 10 56 03 57 03 58 03"
+   ],
+   "used_by": [
+    "meteorite_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in meteorite_task"
+  },
+  {
+   "name": "gfx_meteorite_3",
+   "bank": 7,
+   "address": "$F5C8",
+   "size": 10,
+   "bytes": [
+    "0C 09 59 00 00 10 5A 03 5B 03"
+   ],
+   "used_by": [
+    "meteorite_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in meteorite_task"
+  },
+  {
+   "name": "gfx_ship_landing",
+   "bank": 7,
+   "address": "$F5D2",
+   "size": 130,
+   "bytes": [
+    "2E 10 5C 03 5D 03 5E 03 5F 03 60 03 61 00 62 00",
+    "63 00 5E 83 5F 83 60 83 61 80 25 10 5C 03 64 03",
+    "65 03 66 03 67 00 62 00 68 00 65 83 66 83 67 80",
+    "1E 10 5C 03 69 03 6A 03 6B 03 62 00 69 83 6A 83",
+    "6B 83 18 10 6C 03 6D 03 6E 03 62 00 6D 83 6E 83",
+    "14 10 6F 03 70 03 71 03 72 00 70 83 71 83 10 10",
+    "73 03 74 03 75 00 74 83 0D 10 76 03 77 03 78 03",
+    "77 83 09 10 79 03 7A 00 7B 03 7A 80 08 10 7C 03",
+    "7D 03"
+   ],
+   "used_by": [
+    "ship_landing_task",
+    "ship_leaving_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in ship_landing_task"
+  },
+  {
+   "name": "gfx_ship_leaving_2",
+   "bank": 7,
+   "address": "$F654",
+   "size": 6,
+   "bytes": [
+    "06 0D 7E 03 7F 03"
+   ],
+   "used_by": [
+    "ship_leaving_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in ship_leaving_task"
+  },
+  {
+   "name": "gfx_ship_leaving",
+   "bank": 7,
+   "address": "$F65A",
+   "size": 58,
+   "bytes": [
+    "05 04 80 03 18 14 81 00 82 00 00 10 83 00 84 00",
+    "85 00 86 00 87 00 88 00 17 13 89 00 8A 00 8B 00",
+    "8C 00 8D 00 8E 00 8F 00 90 00 91 00 18 10 92 00",
+    "93 00 94 00 95 00 96 00 97 00"
+   ],
+   "used_by": [
+    "ship_leaving_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in ship_leaving_task"
+  },
+  {
+   "name": "gfx_pirate_ship_arrive",
+   "bank": 7,
+   "address": "$F694",
+   "size": 104,
+   "bytes": [
+    "2E 10 98 03 99 03 9A 00 9B 03 9C 03 61 00 62 00",
+    "63 00 9A 80 9D 03 9E 03 61 80 25 10 98 03 9F 03",
+    "A0 03 A1 03 67 00 62 00 68 00 A2 03 A3 03 67 80",
+    "1E 10 A4 03 A5 00 A6 03 A7 03 62 00 A5 80 A8 03",
+    "A9 03 18 10 A4 03 AA 03 AB 03 62 00 AC 03 AD 03",
+    "14 10 AE 03 AF 03 B0 03 72 00 B1 03 B0 83 10 10",
+    "B2 03 B3 03 75 00 B4 03"
+   ],
+   "used_by": [
+    "pirate_ship_arrive_task",
+    "pirate_ship_leave_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in pirate_ship_arrive_task"
+  },
+  {
+   "name": "gfx_pirate_ship_leave",
+   "bank": 7,
+   "address": "$F6FC",
+   "size": 10,
+   "bytes": [
+    "0D 10 B5 03 B6 03 B7 00 B8 03"
+   ],
+   "used_by": [
+    "pirate_ship_leave_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in pirate_ship_leave_task"
+  },
+  {
+   "name": "gfx_radiation",
+   "bank": 7,
+   "address": "$F706",
+   "size": 164,
+   "bytes": [
+    "08 08 B9 00 05 06 BA 00 05 06 BB 00 05 06 BC 00",
+    "04 06 BD 00 06 06 BE 00 05 06 BF 00 08 08 04 00",
+    "08 08 02 00 05 06 C0 00 05 07 C1 00 05 07 C2 00",
+    "05 06 C3 00 05 06 C4 00 05 06 C5 00 08 08 01 00",
+    "05 07 C6 00 05 07 C7 00 05 07 C8 00 03 07 C9 00",
+    "05 07 CA 00 05 07 C7 00 04 06 CB 00 04 06 CC 00",
+    "04 06 CD 00 03 06 CE 00 04 06 CF 00 03 06 D0 00",
+    "05 06 D1 00 05 06 D2 00 05 06 D3 00 04 06 D4 00",
+    "05 06 D5 00 05 06 D6 00 05 07 D7 00 05 07 D8 00",
+    "05 07 D9 00 04 07 DA 00 05 07 DB 00 05 07 DC 00",
+    "08 08 03 00"
+   ],
+   "used_by": [
+    "radiation_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in radiation_task"
+  },
+  {
+   "name": "gfx_map_walk",
+   "bank": 7,
+   "address": "$F7AA",
+   "size": 34,
+   "bytes": [
+    "0C 08 05 00 06 00 0C 08 05 00 07 00 0C 08 08 00",
+    "09 00 0C 08 0A 00 0B 00 0C 08 0C 00 0D 00 06 07",
+    "DD 00"
+   ],
+   "used_by": [
+    "mule_task",
+    "mule_walk"
+   ]
+  },
+  {
+   "name": "gfx_map_walk_b",
+   "bank": 7,
+   "address": "$F7CC",
+   "size": 52,
+   "bytes": [
+    "06 08 DE 00 06 08 DF 00 05 05 E0 00 06 05 E1 00",
+    "06 05 E2 00 05 05 E3 00 05 05 E4 00 05 05 E5 00",
+    "04 06 E6 00 04 06 E7 00 04 06 E8 00 04 06 E9 00",
+    "04 06 EA 00"
+   ],
+   "used_by": [
+    "mule_walk"
+   ]
+  },
+  {
+   "name": "gfx_sunspot",
+   "bank": 7,
+   "address": "$F800",
+   "size": 20,
+   "bytes": [
+    "17 17 EB 00 EC 00 ED 00 EE 00 0E 00 EF 00 F0 00",
+    "F1 00 F2 00"
+   ],
+   "used_by": [
+    "sunspot_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in sunspot_task"
+  },
+  {
+   "name": "gfx_wampus",
+   "bank": 7,
+   "address": "$F814",
+   "size": 4,
+   "bytes": [
+    "07 04 F3 00"
+   ],
+   "used_by": [
+    "wampus_task"
+   ],
+   "note": "sprite object graphics set by obj_set_gfx_inline in wampus_task"
+  }
+ ]
+}

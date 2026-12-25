@@ -1,0 +1,18 @@
+{
+ "description": "background tiles for the menus and the status/summary screen: the font, the title cursor, words SUMMARY, Money, Land, Goods, TOTAL, COLONY. Run-length coded tile set; the pixels are bg_font_and_summary.png.",
+ "regions": [
+  {
+   "name": "bg_font_and_summary",
+   "bank": 3,
+   "address": "$800E",
+   "size": 1229,
+   "rle_png": "bg_font_and_summary.png",
+   "length": 1584,
+   "tiles": 99,
+   "rle_ops": "r16 r5 l3 r5 l5 r6 l2 r6 l46 r3 l18 r5 l3 r5 l2 r3 l5 r3 l5 r3 l5 r3 l18 r4 l1 r7 l1 r8 l4 r4 l4 r3 l1 r7 l1 r9 l2 r6 l20 r5 l1 r9 l2 r4 l1 r9 l7 r9 l7 r9 l7 r9 l3 r3 l1 r9 l7 r9 l7 r9 l7 r9 l7 r11 l5 r3 l5 r3 l29 r3 l3 r5 l3 r3 l52 r3 l5 r3 l19 r3 l5 r3 l4 r5 l3 r5 l22 r3 l5 r3 l17 r3 l1 r3 l1 r3 l1 r3 l2 r5 l3 r5 l3 r4 l4 r4 l19 r6 l2 r6 l6 r3 l5 r3 l18 r5 l3 r5 l6 r3 l5 r3 l2 r3 l5 r3 l37 r6 l2 r6 l1 r6 l2 r6 l2 r5 l3 r5 l3 r3 l5 r3 l21 r3 l1 r3 l1 r3 l1 r3 l18 r6 l2 r6 l18 r6 l2 r6 l2 r5 l3 r5 l50 r6 l2 r6 l6 r3 l5 r3 l5 r3 l5 r3 l20 r4 l4 r4 l7 r3 l5 r3 l5 r3 l5 r10 l4 r3 r11 l1 r3 l1 r11 l1 r3 l1 r11 l6 r10 r3 l3 r8 r6 l1 r11 l5 r11 l1 r3 l1 r9 l3 r3 l1 r9 l7 r11 l1 r3 l1 r11 l1 r3 l1 r9 l7 r11 l5 r10 l1 r6 r9 l1 r5 l1 r9 l1 r6 r9 l7 r9 l2 r4 l1 r15 l4 r3 l5 r3 l4 r5 l3 r5 l2 r6 l2 r6 l21 r4 l4 r4 l2 r7 l1 r5 l2",
+   "tail": [
+    "88"
+   ]
+  }
+ ]
+}

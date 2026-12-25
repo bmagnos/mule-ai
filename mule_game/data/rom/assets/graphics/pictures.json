@@ -1,0 +1,2294 @@
+{
+ "description": "Pictures drawn by draw_picture / draw_picture_inline: width and height in pixels, a palette attribute, then the tile numbers row by row. The previews in pictures/ are drawn with the tile set named in each view.",
+ "regions": [
+  {
+   "name": "pic_shop_door_frame_0",
+   "bank": 4,
+   "address": "$8C0F",
+   "size": 33,
+   "bytes": [
+    "28 30 00 3B 3B 3C 3B 3B 3B 3B 3C 3B 3B 3B 3B 3C",
+    "3B 3B 3B 3B 3C 3B 3B 3B 3B 3C 3B 3B 3B 3B 3C 3B",
+    "3B"
+   ],
+   "view": {
+    "preview": "pictures/pic_shop_door_frame_0.png",
+    "width_px": 40,
+    "height_px": 48,
+    "attribute": 0,
+    "tile_rows": [
+     "3B 3B 3C 3B 3B",
+     "3B 3B 3C 3B 3B",
+     "3B 3B 3C 3B 3B",
+     "3B 3B 3C 3B 3B",
+     "3B 3B 3C 3B 3B",
+     "3B 3B 3C 3B 3B"
+    ],
+    "tile_set": "bg_town_and_store"
+   }
+  },
+  {
+   "name": "pic_shop_door_frame_1",
+   "bank": 4,
+   "address": "$8C30",
+   "size": 33,
+   "bytes": [
+    "28 30 00 3B 3B 00 3B 3B 3B 3B 00 3B 3B 3B 3B 00",
+    "3B 3B 3B 3B 00 3B 3B 3B 3B 00 3B 3B 3B 3B 00 3B",
+    "3B"
+   ],
+   "view": {
+    "preview": "pictures/pic_shop_door_frame_1.png",
+    "width_px": 40,
+    "height_px": 48,
+    "attribute": 0,
+    "tile_rows": [
+     "3B 3B 00 3B 3B",
+     "3B 3B 00 3B 3B",
+     "3B 3B 00 3B 3B",
+     "3B 3B 00 3B 3B",
+     "3B 3B 00 3B 3B",
+     "3B 3B 00 3B 3B"
+    ],
+    "tile_set": "bg_town_and_store"
+   }
+  },
+  {
+   "name": "pic_shop_door_frame_2",
+   "bank": 4,
+   "address": "$8C51",
+   "size": 33,
+   "bytes": [
+    "28 30 00 3B 00 00 00 3B 3B 00 00 00 3B 3B 00 00",
+    "00 3B 3B 00 00 00 3B 3B 00 00 00 3B 3B 00 00 00",
+    "3B"
+   ],
+   "view": {
+    "preview": "pictures/pic_shop_door_frame_2.png",
+    "width_px": 40,
+    "height_px": 48,
+    "attribute": 0,
+    "tile_rows": [
+     "3B 00 00 00 3B",
+     "3B 00 00 00 3B",
+     "3B 00 00 00 3B",
+     "3B 00 00 00 3B",
+     "3B 00 00 00 3B",
+     "3B 00 00 00 3B"
+    ],
+    "tile_set": "bg_town_and_store"
+   }
+  },
+  {
+   "name": "pic_shop_door_frame_3",
+   "bank": 4,
+   "address": "$8C72",
+   "size": 33,
+   "bytes": [
+    "28 30 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "00"
+   ],
+   "view": {
+    "preview": "pictures/pic_shop_door_frame_3.png",
+    "width_px": 40,
+    "height_px": 48,
+    "attribute": 0,
+    "tile_rows": [
+     "00 00 00 00 00",
+     "00 00 00 00 00",
+     "00 00 00 00 00",
+     "00 00 00 00 00",
+     "00 00 00 00 00",
+     "00 00 00 00 00"
+    ],
+    "tile_set": "bg_town_and_store"
+   }
+  },
+  {
+   "name": "pic_mule_standing",
+   "bank": 4,
+   "address": "$8C93",
+   "size": 18,
+   "bytes": [
+    "11 27 00 3D 3E 00 3F 40 00 41 42 00 43 44 00 45",
+    "46 47"
+   ],
+   "view": {
+    "preview": "pictures/pic_mule_standing.png",
+    "width_px": 17,
+    "height_px": 39,
+    "attribute": 0,
+    "tile_rows": [
+     "3D 3E 00",
+     "3F 40 00",
+     "41 42 00",
+     "43 44 00",
+     "45 46 47"
+    ],
+    "tile_set": "bg_town_and_store"
+   }
+  },
+  {
+   "name": "pic_text_colony",
+   "bank": 7,
+   "address": "$EBEE",
+   "size": 10,
+   "disassembly_label": "pic_town_bottom",
+   "bytes": [
+    "31 07 00 5D 5E 5F 5E 60 61 62"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_colony.png",
+    "width_px": 49,
+    "height_px": 7,
+    "attribute": 0,
+    "tile_rows": [
+     "5D 5E 5F 5E 60 61 62"
+    ],
+    "tile_set": "bg_font_and_summary"
+   }
+  },
+  {
+   "name": "pic_plot_owner_blank",
+   "bank": 7,
+   "address": "$F818",
+   "size": 15,
+   "disassembly_label": "pic_plot_owner",
+   "bytes": [
+    "18 20 01 3B 3C 3D 3E 00 3F 3E 00 3F 40 41 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_plot_owner_blank.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "3B 3C 3D",
+     "3E 00 3F",
+     "3E 00 3F",
+     "40 41 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   }
+  },
+  {
+   "name": "pic_map_town",
+   "bank": 7,
+   "address": "$F839",
+   "size": 15,
+   "disassembly_label": "pic_map_town",
+   "bytes": [
+    "18 20 01 3B 3C 3D 43 44 45 3B 3C 3D 40 41 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_town.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "3B 3C 3D",
+     "43 44 45",
+     "3B 3C 3D",
+     "40 41 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   }
+  },
+  {
+   "name": "pic_map_river_piece_1",
+   "bank": 7,
+   "address": "$F848",
+   "size": 15,
+   "bytes": [
+    "18 20 02 46 47 00 48 49 00 4A 4B 00 4C 4D 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_piece_1.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "46 47 00",
+     "48 49 00",
+     "4A 4B 00",
+     "4C 4D 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F848"
+  },
+  {
+   "name": "pic_map_river_piece_2",
+   "bank": 7,
+   "address": "$F857",
+   "size": 15,
+   "bytes": [
+    "18 20 02 4E 00 00 4E 00 00 46 47 00 48 49 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_piece_2.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "4E 00 00",
+     "4E 00 00",
+     "46 47 00",
+     "48 49 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F857"
+  },
+  {
+   "name": "pic_map_river_piece_3",
+   "bank": 7,
+   "address": "$F866",
+   "size": 15,
+   "bytes": [
+    "18 20 02 00 4F 00 00 4F 00 50 51 00 52 00 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_piece_3.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "00 4F 00",
+     "00 4F 00",
+     "50 51 00",
+     "52 00 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F866"
+  },
+  {
+   "name": "pic_map_river_piece_4",
+   "bank": 7,
+   "address": "$F875",
+   "size": 15,
+   "bytes": [
+    "18 20 02 00 4F 00 4A 4B 00 53 54 00 4C 4D 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_piece_4.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "00 4F 00",
+     "4A 4B 00",
+     "53 54 00",
+     "4C 4D 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F875"
+  },
+  {
+   "name": "pic_map_river_straight",
+   "bank": 7,
+   "address": "$F884",
+   "size": 15,
+   "bytes": [
+    "18 20 02 00 4F 00 00 4F 00 00 4F 00 00 4F 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_straight.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "00 4F 00",
+     "00 4F 00",
+     "00 4F 00",
+     "00 4F 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F884"
+  },
+  {
+   "name": "pic_map_river_owned_piece_1",
+   "bank": 7,
+   "address": "$F8A2",
+   "size": 15,
+   "bytes": [
+    "18 20 02 5E 3C 3D 5F 00 3F 60 47 3F 61 62 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_owned_piece_1.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "5E 3C 3D",
+     "5F 00 3F",
+     "60 47 3F",
+     "61 62 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F8A2"
+  },
+  {
+   "name": "pic_map_river_owned_piece_2",
+   "bank": 7,
+   "address": "$F8B1",
+   "size": 15,
+   "bytes": [
+    "18 20 02 63 64 3D 65 49 3F 66 4B 3F 67 68 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_owned_piece_2.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "63 64 3D",
+     "65 49 3F",
+     "66 4B 3F",
+     "67 68 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F8B1"
+  },
+  {
+   "name": "pic_map_river_owned_straight",
+   "bank": 7,
+   "address": "$F8C0",
+   "size": 15,
+   "bytes": [
+    "18 20 02 3B 69 3D 3E 4F 3F 3E 4F 3F 40 6A 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_owned_straight.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "3B 69 3D",
+     "3E 4F 3F",
+     "3E 4F 3F",
+     "40 6A 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F8C0"
+  },
+  {
+   "name": "pic_map_river_owned_piece_3",
+   "bank": 7,
+   "address": "$F8CF",
+   "size": 15,
+   "bytes": [
+    "18 20 02 3B 69 3D 3E 4F 3F 6B 51 3F 6C 41 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_owned_piece_3.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "3B 69 3D",
+     "3E 4F 3F",
+     "6B 51 3F",
+     "6C 41 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F8CF"
+  },
+  {
+   "name": "pic_plot_marks_blank",
+   "bank": 7,
+   "address": "$F8DE",
+   "size": 15,
+   "disassembly_label": "pic_plot_marks",
+   "bytes": [
+    "18 20 01 00 00 00 00 00 00 00 00 00 00 00 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_plot_marks_blank.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "00 00 00",
+     "00 00 00",
+     "00 00 00",
+     "00 00 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   }
+  },
+  {
+   "name": "pic_map_mountain_1",
+   "bank": 7,
+   "address": "$F8ED",
+   "size": 15,
+   "bytes": [
+    "18 20 01 6D 6E 6F 70 71 72 00 00 00 00 00 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_1.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "6D 6E 6F",
+     "70 71 72",
+     "00 00 00",
+     "00 00 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F8ED"
+  },
+  {
+   "name": "pic_map_mountain_2",
+   "bank": 7,
+   "address": "$F8FC",
+   "size": 15,
+   "bytes": [
+    "18 20 01 73 74 75 00 00 00 00 00 00 76 77 78"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_2.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "73 74 75",
+     "00 00 00",
+     "00 00 00",
+     "76 77 78"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F8FC"
+  },
+  {
+   "name": "pic_map_mountain_3",
+   "bank": 7,
+   "address": "$F90B",
+   "size": 15,
+   "bytes": [
+    "18 20 01 00 00 00 79 7A 7B 00 00 00 00 00 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_3.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "00 00 00",
+     "79 7A 7B",
+     "00 00 00",
+     "00 00 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F90B"
+  },
+  {
+   "name": "pic_map_mountain_4",
+   "bank": 7,
+   "address": "$F91A",
+   "size": 15,
+   "bytes": [
+    "18 20 01 70 71 72 00 00 00 70 71 72 73 74 75"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_4.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "70 71 72",
+     "00 00 00",
+     "70 71 72",
+     "73 74 75"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F91A"
+  },
+  {
+   "name": "pic_map_mountain_5",
+   "bank": 7,
+   "address": "$F929",
+   "size": 15,
+   "bytes": [
+    "18 20 01 00 00 00 7C 7D 7E 7F 80 81 00 00 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_5.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "00 00 00",
+     "7C 7D 7E",
+     "7F 80 81",
+     "00 00 00"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F929"
+  },
+  {
+   "name": "pic_map_mountain_owned_1",
+   "bank": 7,
+   "address": "$F938",
+   "size": 15,
+   "bytes": [
+    "18 20 01 82 83 84 85 71 86 3E 00 3F 40 41 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_owned_1.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "82 83 84",
+     "85 71 86",
+     "3E 00 3F",
+     "40 41 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F938"
+  },
+  {
+   "name": "pic_map_mountain_owned_2",
+   "bank": 7,
+   "address": "$F947",
+   "size": 15,
+   "bytes": [
+    "18 20 01 87 88 89 3E 00 3F 3E 00 3F 8A 8B 8C"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_owned_2.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "87 88 89",
+     "3E 00 3F",
+     "3E 00 3F",
+     "8A 8B 8C"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F947"
+  },
+  {
+   "name": "pic_map_mountain_owned_3",
+   "bank": 7,
+   "address": "$F956",
+   "size": 15,
+   "bytes": [
+    "18 20 01 3B 3C 3D 8D 7A 8E 3E 00 3F 40 41 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_owned_3.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "3B 3C 3D",
+     "8D 7A 8E",
+     "3E 00 3F",
+     "40 41 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F956"
+  },
+  {
+   "name": "pic_map_mountain_owned_4",
+   "bank": 7,
+   "address": "$F965",
+   "size": 15,
+   "bytes": [
+    "18 20 01 8F 90 91 3E 00 3F 85 71 86 92 93 94"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_owned_4.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "8F 90 91",
+     "3E 00 3F",
+     "85 71 86",
+     "92 93 94"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F965"
+  },
+  {
+   "name": "pic_map_mountain_owned_5",
+   "bank": 7,
+   "address": "$F974",
+   "size": 15,
+   "bytes": [
+    "18 20 01 3B 3C 3D 95 7D 96 97 80 98 40 41 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_mountain_owned_5.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 1,
+    "tile_rows": [
+     "3B 3C 3D",
+     "95 7D 96",
+     "97 80 98",
+     "40 41 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_F974"
+  },
+  {
+   "name": "pic_map_river_owned_piece_4",
+   "bank": 7,
+   "address": "$FA19",
+   "size": 15,
+   "bytes": [
+    "18 20 02 3B 69 3D 66 4B 3F BF 54 3F 67 68 42"
+   ],
+   "view": {
+    "preview": "pictures/pic_map_river_owned_piece_4.png",
+    "width_px": 24,
+    "height_px": 32,
+    "attribute": 2,
+    "tile_rows": [
+     "3B 69 3D",
+     "66 4B 3F",
+     "BF 54 3F",
+     "67 68 42"
+    ],
+    "tile_set": "bg_map_terrain"
+   },
+   "old_name": "pic_map_plot_FA19"
+  },
+  {
+   "name": "pic_text_energy",
+   "bank": 7,
+   "address": "$FA40",
+   "size": 10,
+   "bytes": [
+    "31 08 00 3B 3C 3D 3E 3F 40 41"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_energy.png",
+    "width_px": 49,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "3B 3C 3D 3E 3F 40 41"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_food",
+   "bank": 7,
+   "address": "$FA4A",
+   "size": 7,
+   "bytes": [
+    "1E 08 00 42 43 44 45"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_food.png",
+    "width_px": 30,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "42 43 44 45"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_smithore",
+   "bank": 7,
+   "address": "$FA51",
+   "size": 11,
+   "bytes": [
+    "3E 08 00 46 47 48 49 4A 44 4B 4C"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_smithore.png",
+    "width_px": 62,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "46 47 48 49 4A 44 4B 4C"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_status_number",
+   "bank": 7,
+   "address": "$FA5C",
+   "size": 11,
+   "disassembly_label": "pic_auction_head",
+   "bytes": [
+    "3D 08 00 46 4D 4E 4F 50 51 52 53"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_status_number.png",
+    "width_px": 61,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "46 4D 4E 4F 50 51 52 53"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_good_icon_food",
+   "bank": 7,
+   "address": "$FA67",
+   "size": 7,
+   "bytes": [
+    "10 10 02 54 55 56 57"
+   ],
+   "view": {
+    "preview": "pictures/pic_good_icon_food.png",
+    "width_px": 16,
+    "height_px": 16,
+    "attribute": 2,
+    "tile_rows": [
+     "54 55",
+     "56 57"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_good_icon_FA67"
+  },
+  {
+   "name": "pic_good_icon_smithore",
+   "bank": 7,
+   "address": "$FA6E",
+   "size": 7,
+   "bytes": [
+    "10 10 02 58 59 5A 5B"
+   ],
+   "view": {
+    "preview": "pictures/pic_good_icon_smithore.png",
+    "width_px": 16,
+    "height_px": 16,
+    "attribute": 2,
+    "tile_rows": [
+     "58 59",
+     "5A 5B"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_good_icon_FA6E"
+  },
+  {
+   "name": "pic_auction_bar_8px",
+   "bank": 7,
+   "address": "$FA75",
+   "size": 5,
+   "bytes": [
+    "10 08 00 5C 5C"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_8px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "5C 5C"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA75"
+  },
+  {
+   "name": "pic_auction_bar_7px",
+   "bank": 7,
+   "address": "$FA7A",
+   "size": 5,
+   "bytes": [
+    "10 08 00 5D 5D"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_7px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "5D 5D"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA7A"
+  },
+  {
+   "name": "pic_auction_bar_6px",
+   "bank": 7,
+   "address": "$FA7F",
+   "size": 5,
+   "bytes": [
+    "10 08 00 5E 5E"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_6px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "5E 5E"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA7F"
+  },
+  {
+   "name": "pic_auction_bar_5px",
+   "bank": 7,
+   "address": "$FA84",
+   "size": 5,
+   "bytes": [
+    "10 08 00 5F 5F"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_5px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "5F 5F"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA84"
+  },
+  {
+   "name": "pic_auction_bar_4px",
+   "bank": 7,
+   "address": "$FA89",
+   "size": 5,
+   "bytes": [
+    "10 08 00 60 60"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_4px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "60 60"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA89"
+  },
+  {
+   "name": "pic_auction_bar_3px",
+   "bank": 7,
+   "address": "$FA8E",
+   "size": 5,
+   "bytes": [
+    "10 08 00 61 61"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_3px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "61 61"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA8E"
+  },
+  {
+   "name": "pic_auction_bar_2px",
+   "bank": 7,
+   "address": "$FA93",
+   "size": 5,
+   "bytes": [
+    "10 08 00 62 62"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_2px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "62 62"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA93"
+  },
+  {
+   "name": "pic_auction_bar_1px",
+   "bank": 7,
+   "address": "$FA98",
+   "size": 5,
+   "bytes": [
+    "10 08 00 63 63"
+   ],
+   "view": {
+    "preview": "pictures/pic_auction_bar_1px.png",
+    "width_px": 16,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "63 63"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_bar_FA98"
+  },
+  {
+   "name": "pic_text_auction_number",
+   "bank": 7,
+   "address": "$FA9D",
+   "size": 11,
+   "disassembly_label": "pic_auction_store",
+   "bytes": [
+    "3F 08 00 64 65 66 4D 67 68 69 6A"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_auction_number.png",
+    "width_px": 63,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "64 65 66 4D 67 68 69 6A"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_price_line_bid_row7",
+   "bank": 7,
+   "address": "$FAA8",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B",
+    "6B 6B 6B 6B 6B 6B 6B"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row7.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B 6B"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FAA8"
+  },
+  {
+   "name": "pic_price_line_bid_row6",
+   "bank": 7,
+   "address": "$FABF",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C",
+    "6C 6C 6C 6C 6C 6C 6C"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row6.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C 6C"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FABF"
+  },
+  {
+   "name": "pic_price_line_bid_row5",
+   "bank": 7,
+   "address": "$FAD6",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D",
+    "6D 6D 6D 6D 6D 6D 6D"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row5.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D 6D"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FAD6"
+  },
+  {
+   "name": "pic_price_line_bid_row4",
+   "bank": 7,
+   "address": "$FAED",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E",
+    "6E 6E 6E 6E 6E 6E 6E"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row4.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E 6E"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FAED"
+  },
+  {
+   "name": "pic_price_line_bid_row0",
+   "bank": 7,
+   "address": "$FB04",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F",
+    "6F 6F 6F 6F 6F 6F 6F"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F 6F"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FB04"
+  },
+  {
+   "name": "pic_price_line_bid_row1",
+   "bank": 7,
+   "address": "$FB1B",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 70 70 70 70 70 70 70 70 70 70 70 70 70",
+    "70 70 70 70 70 70 70"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FB1B"
+  },
+  {
+   "name": "pic_price_line_bid_row2",
+   "bank": 7,
+   "address": "$FB32",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 71 71 71 71 71 71 71 71 71 71 71 71 71",
+    "71 71 71 71 71 71 71"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "71 71 71 71 71 71 71 71 71 71 71 71 71 71 71 71 71 71 71 71"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FB32"
+  },
+  {
+   "name": "pic_price_line_bid_row3",
+   "bank": 7,
+   "address": "$FB49",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 72 72 72 72 72 72 72 72 72 72 72 72 72",
+    "72 72 72 72 72 72 72"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_bid_row3.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "72 72 72 72 72 72 72 72 72 72 72 72 72 72 72 72 72 72 72 72"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FB49"
+  },
+  {
+   "name": "pic_price_line_ask_row0",
+   "bank": 7,
+   "address": "$FB60",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 73 73 73 73 73 73 73 73 73 73 73 73 73",
+    "73 73 73 73 73 73 73"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "73 73 73 73 73 73 73 73 73 73 73 73 73 73 73 73 73 73 73 73"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FB60"
+  },
+  {
+   "name": "pic_price_line_ask_row1",
+   "bank": 7,
+   "address": "$FB77",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 74 74 74 74 74 74 74 74 74 74 74 74 74",
+    "74 74 74 74 74 74 74"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FB77"
+  },
+  {
+   "name": "pic_price_line_ask_row2",
+   "bank": 7,
+   "address": "$FB8E",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 75 75 75 75 75 75 75 75 75 75 75 75 75",
+    "75 75 75 75 75 75 75"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "75 75 75 75 75 75 75 75 75 75 75 75 75 75 75 75 75 75 75 75"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FB8E"
+  },
+  {
+   "name": "pic_price_line_ask_row3",
+   "bank": 7,
+   "address": "$FBA5",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 76 76 76 76 76 76 76 76 76 76 76 76 76",
+    "76 76 76 76 76 76 76"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row3.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FBA5"
+  },
+  {
+   "name": "pic_price_line_ask_row4",
+   "bank": 7,
+   "address": "$FBBC",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 77 77 77 77 77 77 77 77 77 77 77 77 77",
+    "77 77 77 77 77 77 77"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row4.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FBBC"
+  },
+  {
+   "name": "pic_price_line_ask_row5",
+   "bank": 7,
+   "address": "$FBD3",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 78 78 78 78 78 78 78 78 78 78 78 78 78",
+    "78 78 78 78 78 78 78"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row5.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "78 78 78 78 78 78 78 78 78 78 78 78 78 78 78 78 78 78 78 78"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FBD3"
+  },
+  {
+   "name": "pic_price_line_ask_row6",
+   "bank": 7,
+   "address": "$FBEA",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 79 79 79 79 79 79 79 79 79 79 79 79 79",
+    "79 79 79 79 79 79 79"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row6.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FBEA"
+  },
+  {
+   "name": "pic_price_line_ask_row7",
+   "bank": 7,
+   "address": "$FC01",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A",
+    "7A 7A 7A 7A 7A 7A 7A"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_line_ask_row7.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A 7A"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FC01"
+  },
+  {
+   "name": "pic_price_lines_together_row7",
+   "bank": 7,
+   "address": "$FC18",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B",
+    "7B 7B 7B 7B 7B 7B 7B"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row7.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B 7B"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FC18"
+  },
+  {
+   "name": "pic_price_lines_together_row6",
+   "bank": 7,
+   "address": "$FC2F",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C",
+    "7C 7C 7C 7C 7C 7C 7C"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row6.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C 7C"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FC2F"
+  },
+  {
+   "name": "pic_price_lines_together_row5",
+   "bank": 7,
+   "address": "$FC46",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D",
+    "7D 7D 7D 7D 7D 7D 7D"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row5.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D 7D"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FC46"
+  },
+  {
+   "name": "pic_price_lines_together_row4",
+   "bank": 7,
+   "address": "$FC5D",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E",
+    "7E 7E 7E 7E 7E 7E 7E"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row4.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E 7E"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FC5D"
+  },
+  {
+   "name": "pic_price_lines_together_row3",
+   "bank": 7,
+   "address": "$FC74",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F",
+    "7F 7F 7F 7F 7F 7F 7F"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row3.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F 7F"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FC74"
+  },
+  {
+   "name": "pic_price_lines_together_row2",
+   "bank": 7,
+   "address": "$FC8B",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 80 80 80 80 80 80 80 80 80 80 80 80 80",
+    "80 80 80 80 80 80 80"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FC8B"
+  },
+  {
+   "name": "pic_price_lines_together_row1",
+   "bank": 7,
+   "address": "$FCA2",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 81 81 81 81 81 81 81 81 81 81 81 81 81",
+    "81 81 81 81 81 81 81"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "81 81 81 81 81 81 81 81 81 81 81 81 81 81 81 81 81 81 81 81"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FCA2"
+  },
+  {
+   "name": "pic_price_lines_together_row0",
+   "bank": 7,
+   "address": "$FCB9",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 82 82 82 82 82 82 82 82 82 82 82 82 82",
+    "82 82 82 82 82 82 82"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_together_row0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FCB9"
+  },
+  {
+   "name": "pic_price_lines_lower7_upper0",
+   "bank": 7,
+   "address": "$FCD0",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 83 83 83 83 83 83 83 83 83 83 83 83 83",
+    "83 83 83 83 83 83 83"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower7_upper0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "83 83 83 83 83 83 83 83 83 83 83 83 83 83 83 83 83 83 83 83"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FCD0"
+  },
+  {
+   "name": "pic_price_lines_lower7_upper1",
+   "bank": 7,
+   "address": "$FCE7",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 84 84 84 84 84 84 84 84 84 84 84 84 84",
+    "84 84 84 84 84 84 84"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower7_upper1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "84 84 84 84 84 84 84 84 84 84 84 84 84 84 84 84 84 84 84 84"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FCE7"
+  },
+  {
+   "name": "pic_price_lines_lower7_upper2",
+   "bank": 7,
+   "address": "$FCFE",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 85 85 85 85 85 85 85 85 85 85 85 85 85",
+    "85 85 85 85 85 85 85"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower7_upper2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "85 85 85 85 85 85 85 85 85 85 85 85 85 85 85 85 85 85 85 85"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FCFE"
+  },
+  {
+   "name": "pic_price_lines_lower7_upper3",
+   "bank": 7,
+   "address": "$FD15",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 86 86 86 86 86 86 86 86 86 86 86 86 86",
+    "86 86 86 86 86 86 86"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower7_upper3.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "86 86 86 86 86 86 86 86 86 86 86 86 86 86 86 86 86 86 86 86"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FD15"
+  },
+  {
+   "name": "pic_price_lines_lower7_upper4",
+   "bank": 7,
+   "address": "$FD2C",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 87 87 87 87 87 87 87 87 87 87 87 87 87",
+    "87 87 87 87 87 87 87"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower7_upper4.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "87 87 87 87 87 87 87 87 87 87 87 87 87 87 87 87 87 87 87 87"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FD2C"
+  },
+  {
+   "name": "pic_price_lines_lower7_upper5",
+   "bank": 7,
+   "address": "$FD43",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 88 88 88 88 88 88 88 88 88 88 88 88 88",
+    "88 88 88 88 88 88 88"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower7_upper5.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FD43"
+  },
+  {
+   "name": "pic_price_lines_lower7_upper6",
+   "bank": 7,
+   "address": "$FD5A",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 89 89 89 89 89 89 89 89 89 89 89 89 89",
+    "89 89 89 89 89 89 89"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower7_upper6.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "89 89 89 89 89 89 89 89 89 89 89 89 89 89 89 89 89 89 89 89"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FD5A"
+  },
+  {
+   "name": "pic_price_lines_lower6_upper0",
+   "bank": 7,
+   "address": "$FD71",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A",
+    "8A 8A 8A 8A 8A 8A 8A"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower6_upper0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A 8A"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FD71"
+  },
+  {
+   "name": "pic_price_lines_lower6_upper1",
+   "bank": 7,
+   "address": "$FD88",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B",
+    "8B 8B 8B 8B 8B 8B 8B"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower6_upper1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B 8B"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FD88"
+  },
+  {
+   "name": "pic_price_lines_lower6_upper2",
+   "bank": 7,
+   "address": "$FD9F",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C",
+    "8C 8C 8C 8C 8C 8C 8C"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower6_upper2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C 8C"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FD9F"
+  },
+  {
+   "name": "pic_price_lines_lower6_upper3",
+   "bank": 7,
+   "address": "$FDB6",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D",
+    "8D 8D 8D 8D 8D 8D 8D"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower6_upper3.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D 8D"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FDB6"
+  },
+  {
+   "name": "pic_price_lines_lower6_upper4",
+   "bank": 7,
+   "address": "$FDCD",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E",
+    "8E 8E 8E 8E 8E 8E 8E"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower6_upper4.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E 8E"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FDCD"
+  },
+  {
+   "name": "pic_price_lines_lower6_upper5",
+   "bank": 7,
+   "address": "$FDE4",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F",
+    "8F 8F 8F 8F 8F 8F 8F"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower6_upper5.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F 8F"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FDE4"
+  },
+  {
+   "name": "pic_price_lines_lower5_upper0",
+   "bank": 7,
+   "address": "$FDFB",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 90 90 90 90 90 90 90 90 90 90 90 90 90",
+    "90 90 90 90 90 90 90"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower5_upper0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FDFB"
+  },
+  {
+   "name": "pic_price_lines_lower5_upper1",
+   "bank": 7,
+   "address": "$FE12",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 91 91 91 91 91 91 91 91 91 91 91 91 91",
+    "91 91 91 91 91 91 91"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower5_upper1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "91 91 91 91 91 91 91 91 91 91 91 91 91 91 91 91 91 91 91 91"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FE12"
+  },
+  {
+   "name": "pic_price_lines_lower5_upper2",
+   "bank": 7,
+   "address": "$FE29",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 92 92 92 92 92 92 92 92 92 92 92 92 92",
+    "92 92 92 92 92 92 92"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower5_upper2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "92 92 92 92 92 92 92 92 92 92 92 92 92 92 92 92 92 92 92 92"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FE29"
+  },
+  {
+   "name": "pic_price_lines_lower5_upper3",
+   "bank": 7,
+   "address": "$FE40",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 93 93 93 93 93 93 93 93 93 93 93 93 93",
+    "93 93 93 93 93 93 93"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower5_upper3.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "93 93 93 93 93 93 93 93 93 93 93 93 93 93 93 93 93 93 93 93"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FE40"
+  },
+  {
+   "name": "pic_price_lines_lower5_upper4",
+   "bank": 7,
+   "address": "$FE57",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 94 94 94 94 94 94 94 94 94 94 94 94 94",
+    "94 94 94 94 94 94 94"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower5_upper4.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FE57"
+  },
+  {
+   "name": "pic_price_lines_lower4_upper0",
+   "bank": 7,
+   "address": "$FE6E",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 95 95 95 95 95 95 95 95 95 95 95 95 95",
+    "95 95 95 95 95 95 95"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower4_upper0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "95 95 95 95 95 95 95 95 95 95 95 95 95 95 95 95 95 95 95 95"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FE6E"
+  },
+  {
+   "name": "pic_price_lines_lower4_upper1",
+   "bank": 7,
+   "address": "$FE85",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 96 96 96 96 96 96 96 96 96 96 96 96 96",
+    "96 96 96 96 96 96 96"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower4_upper1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FE85"
+  },
+  {
+   "name": "pic_price_lines_lower4_upper2",
+   "bank": 7,
+   "address": "$FE9C",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 97 97 97 97 97 97 97 97 97 97 97 97 97",
+    "97 97 97 97 97 97 97"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower4_upper2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "97 97 97 97 97 97 97 97 97 97 97 97 97 97 97 97 97 97 97 97"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FE9C"
+  },
+  {
+   "name": "pic_price_lines_lower4_upper3",
+   "bank": 7,
+   "address": "$FEB3",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 98 98 98 98 98 98 98 98 98 98 98 98 98",
+    "98 98 98 98 98 98 98"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower4_upper3.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "98 98 98 98 98 98 98 98 98 98 98 98 98 98 98 98 98 98 98 98"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FEB3"
+  },
+  {
+   "name": "pic_price_lines_lower3_upper0",
+   "bank": 7,
+   "address": "$FECA",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 99 99 99 99 99 99 99 99 99 99 99 99 99",
+    "99 99 99 99 99 99 99"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower3_upper0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FECA"
+  },
+  {
+   "name": "pic_price_lines_lower3_upper1",
+   "bank": 7,
+   "address": "$FEE1",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A",
+    "9A 9A 9A 9A 9A 9A 9A"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower3_upper1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A 9A"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FEE1"
+  },
+  {
+   "name": "pic_price_lines_lower3_upper2",
+   "bank": 7,
+   "address": "$FEF8",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B",
+    "9B 9B 9B 9B 9B 9B 9B"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower3_upper2.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B 9B"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FEF8"
+  },
+  {
+   "name": "pic_price_lines_lower2_upper0",
+   "bank": 7,
+   "address": "$FF0F",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C",
+    "9C 9C 9C 9C 9C 9C 9C"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower2_upper0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C 9C"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FF0F"
+  },
+  {
+   "name": "pic_price_lines_lower2_upper1",
+   "bank": 7,
+   "address": "$FF26",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D",
+    "9D 9D 9D 9D 9D 9D 9D"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower2_upper1.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D 9D"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FF26"
+  },
+  {
+   "name": "pic_price_lines_lower1_upper0",
+   "bank": 7,
+   "address": "$FF3D",
+   "size": 23,
+   "bytes": [
+    "A0 08 01 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E",
+    "9E 9E 9E 9E 9E 9E 9E"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_lines_lower1_upper0.png",
+    "width_px": 160,
+    "height_px": 8,
+    "attribute": 1,
+    "tile_rows": [
+     "9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E 9E"
+    ],
+    "tile_set": "bg_auction"
+   },
+   "old_name": "pic_auction_price_line_FF3D"
+  },
+  {
+   "name": "pic_text_crystite",
+   "bank": 7,
+   "address": "$FF54",
+   "size": 11,
+   "bytes": [
+    "3F 08 00 66 9F A0 A1 4F A2 A3 3B"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_crystite.png",
+    "width_px": 63,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "66 9F A0 A1 4F A2 A3 3B"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_money",
+   "bank": 7,
+   "address": "$FF5F",
+   "size": 7,
+   "disassembly_label": "pic_auction_r18",
+   "bytes": [
+    "1C 05 00 A4 A5 A6 A7"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_money.png",
+    "width_px": 28,
+    "height_px": 5,
+    "attribute": 0,
+    "tile_rows": [
+     "A4 A5 A6 A7"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_units",
+   "bank": 7,
+   "address": "$FF66",
+   "size": 7,
+   "disassembly_label": "pic_auction_r19",
+   "bytes": [
+    "1B 05 00 A8 A9 AA AB"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_units.png",
+    "width_px": 27,
+    "height_px": 5,
+    "attribute": 0,
+    "tile_rows": [
+     "A8 A9 AA AB"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_traded",
+   "bank": 7,
+   "address": "$FF6D",
+   "size": 8,
+   "disassembly_label": "pic_auction_r1a",
+   "bytes": [
+    "22 05 00 AC AD AE AF B0"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_traded.png",
+    "width_px": 34,
+    "height_px": 5,
+    "attribute": 0,
+    "tile_rows": [
+     "AC AD AE AF B0"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_shortage",
+   "bank": 7,
+   "address": "$FF75",
+   "size": 21,
+   "bytes": [
+    "8C 07 03 B1 00 B2 B3 B4 B5 B6 B7 00 B8 B9 BA BB",
+    "00 BC BD BE BF"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_shortage.png",
+    "width_px": 140,
+    "height_px": 7,
+    "attribute": 3,
+    "tile_rows": [
+     "B1 00 B2 B3 B4 B5 B6 B7 00 B8 B9 BA BB 00 BC BD BE BF"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_surplus",
+   "bank": 7,
+   "address": "$FF8A",
+   "size": 18,
+   "bytes": [
+    "71 07 03 C0 00 C1 C2 C3 C4 C5 C6 C7 C8 00 C9 00",
+    "CA CB"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_surplus.png",
+    "width_px": 113,
+    "height_px": 7,
+    "attribute": 3,
+    "tile_rows": [
+     "C0 00 C1 C2 C3 C4 C5 C6 C7 C8 00 C9 00 CA CB"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_price_marker_blank",
+   "bank": 7,
+   "address": "$FF9C",
+   "size": 11,
+   "disassembly_label": "pic_price_marker",
+   "bytes": [
+    "20 10 00 00 00 00 00 00 00 00 00"
+   ],
+   "view": {
+    "preview": "pictures/pic_price_marker_blank.png",
+    "width_px": 32,
+    "height_px": 16,
+    "attribute": 0,
+    "tile_rows": [
+     "00 00 00 00",
+     "00 00 00 00"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_good_icon_crystite",
+   "bank": 7,
+   "address": "$FFA7",
+   "size": 7,
+   "bytes": [
+    "10 10 01 CC CD CE CF"
+   ],
+   "view": {
+    "preview": "pictures/pic_good_icon_crystite.png",
+    "width_px": 16,
+    "height_px": 16,
+    "attribute": 1,
+    "tile_rows": [
+     "CC CD",
+     "CE CF"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_good_icon_energy",
+   "bank": 7,
+   "address": "$FFAE",
+   "size": 7,
+   "bytes": [
+    "10 10 01 D0 D1 D2 D3"
+   ],
+   "view": {
+    "preview": "pictures/pic_good_icon_energy.png",
+    "width_px": 16,
+    "height_px": 16,
+    "attribute": 1,
+    "tile_rows": [
+     "D0 D1",
+     "D2 D3"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_store_crates",
+   "bank": 7,
+   "address": "$FFB5",
+   "size": 11,
+   "disassembly_label": "pic_auction_rule",
+   "bytes": [
+    "19 10 02 D4 D5 D6 D7 D8 D9 DA DB"
+   ],
+   "view": {
+    "preview": "pictures/pic_store_crates.png",
+    "width_px": 25,
+    "height_px": 16,
+    "attribute": 2,
+    "tile_rows": [
+     "D4 D5 D6 D7",
+     "D8 D9 DA DB"
+    ],
+    "tile_set": "bg_auction"
+   }
+  },
+  {
+   "name": "pic_text_land_auction_number",
+   "bank": 7,
+   "address": "$FFC0",
+   "size": 16,
+   "disassembly_label": "pic_auction_top",
+   "bytes": [
+    "67 08 00 DC DD DE DF E0 64 65 66 4D 67 68 69 6A"
+   ],
+   "view": {
+    "preview": "pictures/pic_text_land_auction_number.png",
+    "width_px": 103,
+    "height_px": 8,
+    "attribute": 0,
+    "tile_rows": [
+     "DC DD DE DF E0 64 65 66 4D 67 68 69 6A"
+    ],
+    "tile_set": "bg_auction"
+   }
+  }
+ ]
+}

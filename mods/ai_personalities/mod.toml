@@ -1,0 +1,84 @@
+title = "Opponents"
+description = "The computers: the Neural Champion, the Adaptive Champion, cunning..."
+version = "2.0"
+default = false
+
+# What plays a computer seat is chosen on the opponent screen before the game
+# (scenes/opponents.py, for every seat); this is where each starts.
+[settings.computers]
+type = "choice"
+label = "COMPUTERS"
+help = "WHAT EVERY COMPUTER STARTS AS"
+choices = ["random", "original", "cunning", "neural", "adaptive", "spoiler", "helper", "colony", "director"]
+default = "random"
+detail = "opponents"
+
+[settings.level]
+type = "choice"
+label = "CUNNING"
+help = "RUTHLESS ALSO BLUFFS HUMANS AND COLLUDES"
+choices = ["sharp", "ruthless"]
+default = "sharp"
+
+[settings.variability]
+type = "int"
+label = "VARIABILITY"
+help = "RANDOMNESS IN THEIR PLAY. 0: EXACTLY BY THEIR GENOME"
+default = 10
+min = 0
+max = 60
+step = 10
+format = "{}%"
+
+[settings.temperament]
+type = "int"
+label = "TEMPERAMENT"
+help = "AUCTION WALKS DIFFER. 0: ALIKE"
+default = 50
+min = 0
+max = 100
+step = 10
+format = "{}%"
+
+[settings.wampus]
+type = "bool"
+label = "WAMPUS HUNT"
+help = "COMPUTERS MAY HUNT THE WAMPUS. OFF: NEVER"
+default = false
+
+# Each seat's own (by colour; "others": seats 5-8), not on the mods screen:
+# for the tools, the tests and the command line. "default": ``computers``.
+[settings.blue]
+type = "choice"
+label = "BLUE"
+choices = ["default", "original", "random", "neural", "adaptive", "spoiler", "helper", "colony", "director", "cunning"]
+default = "default"
+hidden = true
+
+[settings.green]
+type = "choice"
+label = "GREEN"
+choices = ["default", "original", "random", "neural", "adaptive", "spoiler", "helper", "colony", "director", "cunning"]
+default = "default"
+hidden = true
+
+[settings.magenta]
+type = "choice"
+label = "MAGENTA"
+choices = ["default", "original", "random", "neural", "adaptive", "spoiler", "helper", "colony", "director", "cunning"]
+default = "default"
+hidden = true
+
+[settings.red]
+type = "choice"
+label = "RED"
+choices = ["default", "original", "random", "neural", "adaptive", "spoiler", "helper", "colony", "director", "cunning"]
+default = "default"
+hidden = true
+
+[settings.others]
+type = "choice"
+label = "SEATS 5-8"
+choices = ["default", "original", "random", "neural", "adaptive", "spoiler", "helper", "colony", "director", "cunning"]
+default = "default"
+hidden = true

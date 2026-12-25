@@ -1,0 +1,15 @@
+{
+  "name": "Colony Director",
+  "description": "Plays every Director seat as one: a single controller sees all its players' goods and money and plans their land bids, trades and sales together for the colony's total, not a win. It keeps the store short of smithore so its price climbs to $250, trades food and energy inside the colony at the top of the market and lifts their last price, and lets only one of its players bid for land; smithore that would spoil is made into energy instead. Land grants and M.U.L.E.s are its network's: the Colony Builder's, trained further by self-play under the Director's market. Four Directors: colony total about 141,000 on Standard and 139,000 on Tournament (300 fresh games) against about 78,000 and 105,000 for four Colony Builders; on Beginner, where the store gets new M.U.L.E.s every round, they tie.",
+  "strategy": "central",
+  "weights": "director.npz",
+  "options": {
+    "squeeze": 3,
+    "pump_end": 1,
+    "convert": 3
+  },
+  "origin": "mods/ai_personalities/strategies/central.py: the Colony Director's hand-written planner; network tools/central/rl_central.py dir2 update 50 (from the Colony Builder, PPO with four Director seats, reward the colony total, KL 0.05 to the start; 150 fresh paired games against the planner over colony.npz: +4.8k +- 1.3k, Beginner +112, Standard +3.8k, Tournament +10.4k)..",
+  "genes": {
+    "species": 5
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "description": "sprite tiles of the 8 species, the M.U.L.E., the store clerk and other characters: the first 4K is copied to $0000 by load_sprite_chr, the rest is uploaded 4 tiles at a time by upload_tiles as animations need it. Uncompressed tile set; the pixels are sprites_characters.png.",
+ "regions": [
+  {
+   "name": "sprites_characters",
+   "bank": 4,
+   "address": "$9400",
+   "size": 11264,
+   "chr_png": "sprites_characters.png",
+   "tiles": 704
+  }
+ ]
+}

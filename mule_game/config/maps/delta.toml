@@ -1,0 +1,18 @@
+# A hand-made planet (format: mule_game/world/maps.py): three rivers, the
+# town on the middle one. Letters: . plains, R river, T the town, 1-5 a
+# mountain picture (3 one peak, 4 three peaks, the others two). Rivers run
+# down even columns (0, 2, 4, ...).
+name = "DELTA"
+description = "THREE RIVERS: RICH FARMLAND, FEW MOUNTAINS."
+order = 60
+town = [6, 3]
+terrain = [
+    "1.R.4.R..2R..",
+    "..R...R.3.R.5",
+    ".1R...R...R..",
+    "..R.2.T...R3.",
+    "..R...R.4.R..",
+    "3.R...R...R.1",
+    "..R5..R..1R..",
+]
+# No crystite rows: the original's random peaks (3 for every 45 plots).

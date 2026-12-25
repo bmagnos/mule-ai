@@ -1,0 +1,17 @@
+title = "Species abilities"
+description = "Each species gets a skill: more of one good, cheaper M.U.L.E.s or luck."
+version = "1.0"
+default = false
+
+[settings.strength]
+type = "choice"
+label = "STRENGTH"
+help = "LOW: 1 UNIT OR 50% MORE, HIGH: 2 UNITS OR 100% MORE"
+choices = ["low", "high"]
+default = "low"
+
+[settings.computers]
+type = "bool"
+label = "COMPUTERS TOO"
+help = "COMPUTER PLAYERS USE THEIR SKILLS TOO"
+default = true

@@ -1,0 +1,26 @@
+title = "Terrain matters"
+description = "Mountains make more smithore: the more peaks, the more."
+version = "1.0"
+default = false
+
+[settings.smithore_min]
+type = "int"
+label = "1 PEAK"
+help = "SMITHORE FROM A 1-PEAK MOUNTAIN (NES: 1)"
+default = 2
+min = 1
+max = 8
+
+[settings.smithore_max]
+type = "int"
+label = "3 PEAKS"
+help = "SMITHORE FROM A 3-PEAK MOUNTAIN; 2 PEAKS: HALFWAY"
+default = 4
+min = 1
+max = 8
+
+[settings.computer_yields]
+type = "bool"
+label = "COMPUTER LAND"
+help = "MOUNTAINS FOOD 1 ENERGY 1, RIVER NO SMITHORE"
+default = false

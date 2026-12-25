@@ -1,0 +1,16 @@
+{
+ "description": "background tiles of the title screen: 'Mindscape presents', the M.U.L.E. logo, copyright lines. Run-length coded tile set; the pixels are bg_title_logo.png.",
+ "regions": [
+  {
+   "name": "bg_title_logo",
+   "bank": 3,
+   "address": "$97B1",
+   "size": 3245,
+   "rle_png": "bg_title_logo.png",
+   "length": 3888,
+   "tiles": 243,
+   "rle_ops": "r16 l16 r4 l4 r4 l9 r3 l5 r3 r4 l4 r4 l4 r4 l4 r4 l5 r3 l5 r3 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l1 r3 r4 l1 r3 r4 l4 r4 l4 r5 l3 r5 l4 r7 l1 r7 l2 r3 l5 r3 l2 r5 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l4 r4 l1 r3 r4 l1 r3 l16 r4 l4 r4 l9 r3 l5 r3 l5 r3 l5 r3 r4 l1 r3 r4 l1 r3 r4 l1 r3 r4 l1 r3 r3 l2 r3 r3 l2 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 r4 l4 r4 l9 r3 l5 r3 l5 r3 l5 r3 r4 l1 r3 r4 l1 r7 l1 r7 l1 r3 r4 l1 r3 r4 l1 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 r4 l1 r3 r4 l1 r3 l5 r3 l5 r3 l5 r3 l5 r7 l4 r4 r3 l1 r4 l4 r4 r3 l1 r4 l4 r4 l4 r4 l4 r4 l4 r4 r3 l1 r4 r3 l1 r4 l4 r4 r3 l1 r4 l4 r4 r3 l1 r4 r3 l1 r4 r3 l1 r4 l4 r4 r3 l1 r4 l4 r4 r3 l1 r4 l1 r7 r4 r4 l4 r4 r3 l1 r4 r3 l1 r4 r3 l1 r4 l4 r4 r3 l1 r4 r3 l1 r4 r3 l1 r4 r4 r4 r3 r5 l4 r4 l6 r6 l2 r6 l10 r3 l19 r7 l1 r7 l35 r6 l2 r6 l3 r5 l2 r6 l2 r4 l3 r5 l4 r6 l2 r6 l2 r6 l2 r6 l11 r3 l4 r6 l2 r6 l10 r6 l2 r3 l5 r3 l5 r6 l2 r6 l10 r7 l11 r4 l13 r3 l16 r13 r3 l3 r4 l4 r4 l5 r3 l5 r3 l14 r3 l28 r4 l24 r8 l7 r9 l10 r6 l1 r7 l1 r7 l9 r7 l8 r8 l2 r3 l3 r8 l8 r6 l6 r4 l3 r3 r3 l8 r5 l3 r15 l1 r15 l8 r4 l4 r8 l11 r3 l2 r4 l4 r4 l20 r5 l3 r7 l1 r7 l1 r8 r6 r3 l7 r5 l11 r5 l3 r5 l3 r5 l10 r6 l3 r7 l1 r7 l1 r7 l1 r7 l1 r4 l3 r5 l12 r3 l28 r3 r4 l2 r7 l1 r7 l20 r3 l5 r6 l13 r4 l18 r6 r3 l3 r7 l1 r7 l10 r3 l17 r4 l2 r3 l4 r4 l1 r9 l28 r3 l5 r5 l24 r3 l3 r11 r3 r3 l10 r6 l13 r3 l13 r3 l10 r6 l10 r3 l16 r3 l20 r3 l5 r5 r6 l2 r3 r4 l8 r4 l2 r10 l17 r3 l24 r3 l5 r4 l2 r5 l2 r3 r4 l1 r6 l2 r3 r4 l8 r3 l9 r4 l2 r3 l18 r8 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l15 r3 l1 r3 l5 r3 l25 r3 l5 r3 l17 r3 l5 r3 l1 r3 l1 r3 l1 r3 l1 r3 l20 r4 l4 r4 l35 r4 l4 r4 l3 r5 l2 r6 l52 r5 l3 r5 l17 r3 l5 r3 l21 r3 l5 r3 l25 r3 l5 r3 l5 r3 l5 r3 l1 r3 l5 r3 l5 r3 l5 r3 l5 r3 l1 r3 l5 r3 l9 r3 l5 r9 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l3 r3 l5 r3 l1 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l5 r3 l9 r3 l5 r3 l5 r4 l4 r4 r3 l5 r3 l5 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r4 r3 l1 r4 l32 r3 l5 r3 l21 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l5 r3 l53 r3 l5 r3 l5 r9 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l1 r7 l3 r3 l5 r3 l1 r3 l17 r4 l4 r4 l16 r3 l1 r4 r3 l1 r4 l16 r3 l5 r3 l9 r3 l5 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l1 r3 l5 r4 l4 r4 l16 r3 l1 r4 r3 l1 r4 r3 l5 r3 l5 r3 l1 r3 l1 r3 l1 r3 l1 r3 l5 r3 l5 r3 l5 r3 l9 r3 l5 r3 l1 r3 l5 r3 l5 r6 l2 r6 l4",
+   "tail": []
+  }
+ ]
+}

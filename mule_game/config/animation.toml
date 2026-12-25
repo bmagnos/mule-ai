@@ -1,0 +1,161 @@
+# Sprite animations: which graphic frames the characters show.
+#
+# Every value is the original game's. A graphic is a metasprite region in
+# mule_game/data/rom/assets/graphics/metasprites.json (e.g. "gfx_title_screen"); the
+# numbers are its frames, counted from 0 in the order they are stored.
+# The original keeps these as tables of addresses ("ROM b:XXXX").
+
+# ------------------------------------------------------------ the map
+# A player on the map, by species. Facing right is the sideways frame flipped.
+#   standing_sideways  ROM 6:B1E2
+#   standing_updown    ROM 6:B1F2
+#   walking_updown / walking_sideways: 4 steps each, ROM 6:B326
+
+[map.mechtron]
+graphic = "gfx_radiation"
+standing_sideways = 37
+standing_updown = 34
+walking_updown = [35, 36, 35, 36]
+walking_sideways = [38, 39, 38, 39]
+
+[map.gollumer]
+graphic = "gfx_radiation"
+standing_sideways = 19
+standing_updown = 16
+walking_updown = [17, 18, 17, 18]
+walking_sideways = [20, 21, 20, 21]
+
+[map.packer]
+graphic = "gfx_map_walk_b"
+standing_sideways = 5
+standing_updown = 2
+walking_updown = [3, 4, 3, 4]
+walking_sideways = [6, 7, 6, 7]
+
+[map.bonzoid]
+graphic = "gfx_radiation"
+standing_sideways = 4
+standing_updown = 1
+walking_updown = [2, 3, 2, 3]
+walking_sideways = [5, 6, 5, 6]
+
+[map.spheroid]
+graphic = "gfx_map_walk_b"
+standing_sideways = 11
+standing_updown = 8
+walking_updown = [9, 10, 9, 10]
+walking_sideways = [10, 12, 10, 12]
+
+[map.flapper]
+graphic = "gfx_radiation"
+standing_sideways = 12
+standing_updown = 9
+walking_updown = [10, 11, 10, 11]
+walking_sideways = [13, 14, 13, 14]
+
+[map.leggite]
+graphic = "gfx_radiation"
+standing_sideways = 31
+standing_updown = 28
+walking_updown = [29, 30, 29, 30]
+walking_sideways = [32, 33, 32, 33]
+
+[map.humanoid]
+graphic = "gfx_radiation"
+standing_sideways = 25
+standing_updown = 22
+walking_updown = [23, 24, 23, 24]
+walking_sideways = [26, 27, 26, 27]
+
+# A M.U.L.E. led across the map: 4 steps walking up/down, then 4 sideways. ROM 6:BCAC
+# (standing, it shows frame 0 of the same graphics.)
+[map.mule]
+updown_graphic = "gfx_map_walk_b"
+walking_updown = [0, 1, 0, 1]
+sideways_graphic = "gfx_map_walk"
+walking_sideways = [1, 2, 3, 4]
+
+# ------------------------------------------------------------ the town
+# A character walking in town (and on the title and species screens): 8 steps
+# for each direction it faces, one step every 4 frames; facing right is
+# facing left flipped. The original's list for each character is pointed
+# to from the table at ROM 7:DB7A (one per species, then the M.U.L.E.).
+
+[town.mechtron]
+# ROM 7:DCAC
+graphic = "gfx_title_screen"
+down = [61, 70, 62, 70, 61, 71, 63, 71]
+left = [64, 72, 65, 72, 64, 73, 66, 73]
+up = [67, 74, 68, 74, 67, 75, 69, 75]
+
+[town.gollumer]
+# ROM 7:DC1C
+graphic = "gfx_title_screen"
+down = [16, 25, 17, 25, 16, 26, 18, 26]
+left = [19, 27, 20, 27, 19, 28, 21, 28]
+up = [22, 29, 23, 29, 22, 30, 24, 30]
+
+[town.packer]
+# ROM 7:DCDC
+graphic = "gfx_title_screen"
+down = [85, 94, 86, 94, 85, 95, 87, 95]
+left = [88, 96, 89, 96, 88, 97, 90, 97]
+up = [91, 98, 92, 98, 91, 99, 93, 99]
+
+[town.bonzoid]
+# ROM 7:DBBC
+graphic = "gfx_bonzoid_town"
+down = [0, 0, 7, 7, 1, 1, 8, 8]
+left = [2, 2, 9, 9, 3, 3, 10, 10]
+up = [5, 5, 11, 11, 6, 6, 12, 12]
+
+[town.spheroid]
+# ROM 7:DB8C
+graphic = "gfx_title_screen"
+down = [100, 109, 101, 109, 100, 110, 102, 110]
+left = [103, 111, 104, 111, 103, 112, 105, 112]
+up = [106, 113, 107, 113, 106, 114, 108, 114]
+
+[town.flapper]
+# ROM 7:DBEC
+graphic = "gfx_title_screen"
+down = [1, 10, 2, 10, 1, 11, 3, 11]
+left = [4, 12, 5, 12, 4, 13, 6, 13]
+up = [7, 14, 8, 14, 7, 15, 9, 15]
+
+[town.leggite]
+# ROM 7:DC7C
+graphic = "gfx_title_screen"
+down = [46, 55, 47, 55, 46, 56, 48, 56]
+left = [49, 57, 50, 57, 49, 58, 51, 58]
+up = [52, 59, 53, 59, 52, 60, 54, 60]
+
+[town.humanoid]
+# ROM 7:DC4C
+graphic = "gfx_title_screen"
+down = [31, 40, 32, 40, 31, 41, 33, 41]
+left = [34, 34, 35, 42, 34, 34, 36, 43]
+up = [37, 44, 38, 44, 37, 45, 39, 45]
+
+[town.mule]
+# ROM 7:DD0C
+graphic = "gfx_title_screen"
+down = [76, 76, 77, 77, 76, 76, 78, 78]
+left = [79, 79, 80, 80, 79, 79, 81, 81]
+up = [82, 82, 83, 83, 82, 82, 84, 84]
+
+# The sign over a M.U.L.E. in town showing its outfit: food, energy, smithore, crystite. ROM 4:85E2
+[town.outfit_signs]
+graphic = "gfx_title_screen"
+frames = [117, 116, 118, 115]
+
+# ------------------------------------------------------------ the clock
+# The clock bar at the right of the screen is drawn from 8x8 sprite tiles:
+# [tile, attribute] by how many pixels (0-7) the top tile shows; a full
+# tile is entry 0. Attribute: bits 0-1 palette, 2-3 which quarter of the
+# sprite sheet, $20 behind the background, $40 flip x, $80 flip y.
+[clock]
+# In town. ROM 7:F4CE
+town_tiles = [[0xB6, 0x0B], [0xB7, 0x0B], [0xB8, 0x0B], [0xB9, 0x0B], [0xBA, 0x0B], [0x45, 0x83], [0xBB, 0x0B], [0xBC, 0x0B]]
+# On the map. ROM 7:F4E6
+map_tiles = [[0x0E, 0x00], [0x0F, 0x00], [0x10, 0x00], [0x11, 0x00], [0x12, 0x00], [0x13, 0x00], [0x14, 0x00], [0x15, 0x00]]

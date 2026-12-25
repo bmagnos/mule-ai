@@ -1,0 +1,106 @@
+# The rules of the game: money, goods, prices and timings.
+#
+# Every value here is the original NES game's. Change one and the game changes
+# with it (see "Configuration" in README.md). "ROM b:XXXX" notes where the
+# original keeps the value (bank b, address $XXXX); "code" means it is a number
+# written into the original's program rather than kept in a table.
+#
+# Goods are always given as food, energy, smithore, crystite.
+# Species: mechtron, gollumer, packer, bonzoid, spheroid, flapper, leggite, humanoid.
+# Difficulties: beginner, standard, tournament.
+
+
+[start]
+# Money each player starts with. (code)
+money = 1000
+# Humanoids start with $400 less: "they are too smart". (code)
+humanoid_money = 600
+# Flappers get an extra $600 in their nest egg. (code)
+flapper_money = 1600
+# Computer players' money on Tournament. (code)
+tournament_computer_money = 1200
+# Units of food each player starts with (doubled on Beginner). (code)
+food = 4
+# Units of energy each player starts with (doubled on Beginner). (code)
+energy = 2
+# Units of food a player needs in the first round. (code)
+food_need = 3
+# The last round, by difficulty. (code)
+last_round = { beginner = 6, standard = 12, tournament = 12 }
+
+
+[store]
+# Units of food, energy and smithore in the store at the start (food and energy doubled on Beginner). (code)
+start_stock = 8
+# M.U.L.E.s in the store at the start. (code)
+start_mules = 14
+# Most M.U.L.E.s the store can hold. (code)
+mule_capacity = 14
+# Price of a M.U.L.E. at the start. (code)
+start_mule_price = 100
+# The store's price of each good at the start. Food ROM 7:C015, energy ROM 7:C017, smithore code 6:862A.
+start_price = { food = 25, energy = 25, smithore = 50, crystite = 0 }
+# The lowest each price may fall to at the start. (code)
+start_price_floor = { food = 30, energy = 25, smithore = 35, crystite = 0 }
+# Cost of outfitting a M.U.L.E. for each good. (code)
+outfit_price = { food = 25, energy = 50, smithore = 75, crystite = 100 }
+# No store price goes above this. (code)
+price_cap = 250
+
+
+[production]
+# Most units one M.U.L.E. can make in a round. (code)
+max_output = 8
+# Smithore and crystite a player holds above this are lost before the auction. (code)
+spoiled_stockpile = 50
+
+[production.base_yield]
+# What one M.U.L.E. makes on each kind of land before bonuses (crystite: the
+# plot's hidden crystite level). On the NES mountains are scenery: they make
+# what plains make, whatever their number of peaks. The town's column counts
+# as river. (code)
+plains = { food = 2, energy = 3, smithore = 1 }
+river = { food = 4, energy = 2, smithore = 1 }
+mountain_1 = { food = 2, energy = 3, smithore = 1 }
+mountain_2 = { food = 2, energy = 3, smithore = 1 }
+mountain_3 = { food = 2, energy = 3, smithore = 1 }
+
+
+[auction]
+# Frames per tick of the auction clock, by difficulty (doubled in Beginner's first round). ROM 6:8759
+time = { beginner = 38, standard = 23, tournament = 19 }
+# Dollars the price moves per step on the auction board: food, energy, smithore, crystite, (unused), land, assay. ROM 5:B4B1
+price_steps = [1, 1, 1, 4, 1, 4, 4]
+# First asking price of a plot in a land auction. ROM 5:B4AD
+land_price = 160
+# The bottom of the land auction's price scale. ROM 5:B4AE
+land_price_base = 112
+# Computer players sell smithore / crystite when the store pays this much (smithore: plus a level). ROM 5:85D4
+ai_sell_level = [50, 100]
+# ... and buy smithore / crystite only below this price. ROM 5:85D6
+ai_price_level = [46, 86]
+
+
+[land_grant]
+# Land grant cursor speed by difficulty: it stays 4x this many frames on each plot (8x after a claim). ROM 6:875C
+speed = { beginner = 8, standard = 4, tournament = 3 }
+
+
+[events]
+# How often each round event may happen in one game: pest attack, pirate ship, acid rain,
+# planetquake, sunspot, meteorite, radiation, store fire. ROM 6:A30D
+round_event_quota = [3, 2, 3, 3, 3, 2, 2, 2]
+# Size of each of the 22 personal events, in units of $25 x (round // 4 + 1);
+# negative = a bad event. ROM 7:C742 (stored as signed bytes)
+personal_event_amounts = [1, 1, -1, 2, -3, 4, -2, -1, 2, 4, 8, 2, 3, 6, 4, 2, -6, -4, -4, -4, -1, 1]
+# Gambling in the pub: the bonus by round // 4 (rounds 1-3, 4-7, 8-11, 12). ROM 6:8F61
+pub_round_bonus = [50, 100, 150, 200]
+# Money for catching the wampus, by round // 4. ROM 7:C532
+wampus_reward = [100, 200, 300, 400]
+
+
+[scoring]
+# Score value of a M.U.L.E. (the original's 5th price entry, $6103). ROM 7:C01D
+mule_value = 35
+# Score value of each plot of land. (code)
+land_value = 500

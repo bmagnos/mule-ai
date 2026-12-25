@@ -1,0 +1,13 @@
+{
+ "description": "sprite tiles used on the planet map (load_sprite_chr_set 4): good icons, the M.U.L.E., the Wampus, ships, meteorite, pests, sun spots, flag; load_chr copies 4K from here, so the last 192 tiles it loads are the first bytes of bg_auction. Uncompressed tile set; the pixels are sprites_map_objects.png.",
+ "regions": [
+  {
+   "name": "sprites_map_objects",
+   "bank": 3,
+   "address": "$A45E",
+   "size": 3904,
+   "chr_png": "sprites_map_objects.png",
+   "tiles": 244
+  }
+ ]
+}

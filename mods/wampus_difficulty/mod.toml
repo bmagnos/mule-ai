@@ -1,0 +1,50 @@
+title = "Wampus difficulty"
+description = "The wampus is easier or harder to catch: how long it shows, where it hides."
+version = "1.0"
+default = false
+
+[settings.preset]
+type = "choice"
+label = "DIFFICULTY"
+help = "NORMAL: THE ORIGINAL. EACH SETTING BELOW CAN DIFFER"
+choices = ["easy", "normal", "hard", "very hard"]
+default = "normal"
+
+[settings.shows]
+type = "choice"
+label = "SHOWS FOR"
+help = "TIME IN SIGHT EACH BLINK. 100%: THE ORIGINAL"
+choices = ["preset", 25, 50, 75, 100, 150, 200, 300]
+default = "preset"
+format = "{}%"
+
+[settings.hides]
+type = "choice"
+label = "HIDES FOR"
+help = "TIME HIDDEN BETWEEN BLINKS. 100%: THE ORIGINAL"
+choices = ["preset", 25, 50, 75, 100, 150, 200, 300]
+default = "preset"
+format = "{}%"
+
+[settings.catch]
+type = "choice"
+label = "CATCH AREA"
+help = "HOW NEAR TO GET TO CATCH IT. 100%: THE ORIGINAL"
+choices = ["preset", 50, 75, 100, 150, 200]
+default = "preset"
+format = "{}%"
+
+[settings.where]
+type = "choice"
+label = "HIDES WHERE"
+help = "MOUNTAINS IT HIDES IN. ANYWHERE: THE ORIGINAL"
+choices = ["preset", "anywhere", "near", "far"]
+default = "preset"
+
+[settings.slips]
+type = "choice"
+label = "SLIPS AWAY"
+help = "IT RUNS OFF AS YOU COME NEAR. 0%: THE ORIGINAL"
+choices = ["preset", 0, 10, 25, 50, 75, 100]
+default = "preset"
+format = "{}%"

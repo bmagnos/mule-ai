@@ -1,0 +1,31 @@
+title = "Factories"
+description = "Start on your M.U.L.E. plot builds a factory: more output."
+version = "1.0"
+default = false
+
+[settings.cost]
+type = "int"
+label = "COST"
+help = "PRICE OF A FACTORY"
+default = 300
+min = 100
+max = 2000
+step = 50
+format = "${}"
+
+[settings.multiplier]
+type = "int"
+label = "OUTPUT"
+help = "A FACTORY MULTIPLIES ITS PLOT'S OUTPUT BY"
+default = 2
+min = 2
+max = 4
+format = "X{}"
+
+[settings.cap]
+type = "int"
+label = "MOST UNITS"
+help = "MOST UNITS ONE M.U.L.E. MAKES (NES: 8)"
+default = 20
+min = 8
+max = 40

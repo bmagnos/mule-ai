@@ -1,0 +1,5 @@
+# The original's planet: 9 x 5, the river down the middle, the town in it,
+# two mountains a row, three crystite peaks - exactly the NES's maps.
+# (Preset maps: every .toml here or in a mod's maps/ folder; the format is
+# in mule_game/world/maps.py.)
+generator = "original"

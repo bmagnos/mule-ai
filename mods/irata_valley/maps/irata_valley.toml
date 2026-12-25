@@ -1,0 +1,31 @@
+# A hand-made planet for M.U.L.E. (format: mule_game/world/maps.py).
+# Letters: . plains, R river, T the town, 1-5 a mountain (its picture: 3 is one
+# peak, 4 three peaks, the others two). A river runs down a whole even column
+# (0, 2, 4, ...).
+# (Every .toml in a mod's maps/ folder, or in mule_game/config/maps/, is also
+# offered by the big_colony mod's MAP setting.)
+name = "IRATA VALLEY"
+label = "VALLEY"
+order = 50
+description = "RIDGES EAST AND WEST, A CRYSTITE VEIN IN THE NORTH."
+town = [4, 3]
+terrain = [
+    "..2.R...3..",
+    ".4..R.5....",
+    "3...R...1..",
+    ".2..T..4...",
+    "....R..2..5",
+    ".1..R.3..5.",
+    "4...R....1.",
+]
+# Crystite levels 0-3 (a river's are always 0). Leave this out for the
+# original's three random peaks (3 for every 45 plots).
+crystite = [
+    "12320000000",
+    "01210001100",
+    "00100012100",
+    "00000001000",
+    "00000000000",
+    "10000000121",
+    "00000000010",
+]

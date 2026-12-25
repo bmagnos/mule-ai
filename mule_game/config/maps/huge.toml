@@ -1,0 +1,6 @@
+# The original's generator, about twice as wide and tall as the NES's planet.
+name = "HUGE"
+description = "ABOUT TWICE AS WIDE AND TALL AS THE ORIGINAL."
+order = 20
+columns = 17
+rows = 9

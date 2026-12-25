@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# the mods chosen on the mods screen (per player)
+mods_enabled.toml
+
+# the computer league's raw games and logs (summaries and the search archive are kept)
+tools/league_results/*.jsonl
+tools/league_results/*.log
+tools/league_results/*.tmp
+
+# C engine build outputs (tools/build_c_engine.ps1 makes them)
+mule_game/sim/c_engine/*.dll
+mule_game/sim/c_engine/*.so
+mule_game/sim/c_engine/*.dylib
+*.o
+
+# screenshots from headless test runs (tools, agents)
+screenshots/
+tools/central/ckpt/
+
+# the Windows installer build (packaging/, .github/workflows/release.yml)
+/build/
+/dist/
+/installer/
+/build_out/
+/.venv_pkg/
+packaging/Output/

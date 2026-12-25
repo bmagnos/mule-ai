@@ -1,0 +1,103 @@
+# Builds "Install MULE.exe" (README, "Download and play"): the C engine, a quick
+# test run, PyInstaller (packaging/mule.spec), then Inno Setup (packaging/mule.iss).
+# Every run uploads the installer as an artifact. A run on main (by hand, or a
+# push that changes packaging/ or this file) also commits it to the top of the
+# repo, so a clone has an up-to-date installer. That commit can't start this
+# workflow again: it changes neither path, says [skip ci], and is pushed with
+# the workflow's own token. A pushed v* tag puts it on a Release.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+    # a change to the packaging itself rebuilds the installer too (the bot's
+    # own commit only touches "Install MULE.exe", so it can't start this again)
+    branches: [main]
+    paths: ["packaging/**", ".github/workflows/release.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows-installer:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt cffi pytest pyinstaller
+
+      - name: Build the C engine
+        run: |
+          $gcc = @("C:\mingw64\bin\gcc.exe", "C:\ProgramData\mingw64\mingw64\bin\gcc.exe") |
+                 Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $gcc) { $gcc = (Get-Command gcc).Source }
+          & $gcc --version
+          ./tools/build_c_engine.ps1 -Gcc $gcc
+
+      - name: Quick tests
+        run: |
+          python -m pytest -q tests/test_modding.py tests/test_mod_settings.py tests/test_c_engine.py tests/test_title.py
+          python tools/check_fastsim.py --games 2 --workers 2 --engine c
+
+      - name: PyInstaller
+        run: |
+          pyinstaller --noconfirm --distpath dist --workpath build packaging/mule.spec
+          $p = Start-Process dist/MULE/MULE.exe -ArgumentList "--self-test" -Wait -PassThru -NoNewWindow
+          if ($p.ExitCode -ne 0) { throw "self-test failed" }
+          $p = Start-Process dist/MULE/MULE.exe -ArgumentList "--headless","--frames","600" -Wait -PassThru -NoNewWindow
+          if ($p.ExitCode -ne 0) { throw "headless smoke failed" }
+
+      - name: Inno Setup
+        run: |
+          if ("${{ github.ref_type }}" -eq "tag") { $version = "${{ github.ref_name }}".TrimStart("v") }
+          else { $version = "0.0.${{ github.run_number }}" }
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) {
+            choco install innosetup -y --no-progress
+          }
+          & $iscc "/DMyAppVersion=$version" "/DDistDir=$PWD\dist\MULE" "/O$PWD\installer" packaging/mule.iss
+          if ($LASTEXITCODE -ne 0) { throw "iscc failed" }
+          Get-Item "installer/Install MULE.exe" | Format-List Name, Length
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Install-MULE
+          path: installer/Install MULE.exe
+
+      - name: Commit the installer to the repo (runs on main)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for ($i = 0; $i -lt 5; $i++) {
+            git fetch origin main
+            git reset --hard origin/main
+            Copy-Item "installer/Install MULE.exe" "Install MULE.exe" -Force
+            git add "Install MULE.exe"
+            git diff --cached --quiet
+            if ($LASTEXITCODE -eq 0) { Write-Host "installer unchanged"; exit 0 }
+            git commit -m "Install MULE.exe: rebuilt from ${{ github.sha }} [skip ci]"
+            git push origin HEAD:main
+            if ($LASTEXITCODE -eq 0) { exit 0 }
+            Start-Sleep 10
+          }
+          throw "could not push the installer"
+
+      - name: GitHub Release (tags only)
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${{ github.ref_name }}" "installer/Install MULE.exe" --title "M.U.L.E. ${{ github.ref_name }}" --generate-notes

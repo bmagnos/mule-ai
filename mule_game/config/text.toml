@@ -1,0 +1,257 @@
+# Text: the messages the game prints, as the original stores them.
+#
+# Every string is the original's; edit them to change what the game says.
+# The game's font has capitals, digits and punctuation only. '^' starts a
+# new line; {XX} writes the font tile XX directly. Lists printed by message
+# number keep their order. column/row: where a fixed text is printed (in
+# 8x8 tiles). "ROM b:XXXX" is where the original keeps it.
+
+[species_descriptions]
+# The species screen's descriptions: 5 lines per species, in the screen's order. ROM 2:B76C
+strings = [
+    "    FROM THE ROLLDOE SYSTEM,   ",
+    "    SPHEROIDS ARE WELL         ",
+    "    ROUNDED PIONEERS THAT      ",
+    "    HATE SQUARE CORNERS AND    ",
+    "    STRAIGHT LINES.            ",
+    "    FROM THE ARMPULL GALAXY.   ",
+    "    BONZOIDS LOVE CLIMBING     ",
+    "    AND ARE OFTEN FOUND        ",
+    "    HANGING AROUND THE         ",
+    "    MOUNTAINS.                 ",
+    "     FROM THE AFCANY PLAINS.   ",
+    "     LEGGITES HAVE THEIR       ",
+    "     FEET ON THE GROUND,       ",
+    "     HEADS IN THE CLOUDS       ",
+    "     AND LEGS EVERYWHERE.      ",
+    "     FROM THE EARTH SYSTEMS.   ",
+    "     START WITH $400 LESS      ",
+    "     BECAUSE THEY ARE TOO      ",
+    "     SMART.                    ",
+    "                               ",
+    "      FROM THE BOIRD-DROP      ",
+    "      GALAXY.  ALL FLAPPERS    ",
+    "      RECEIVE AN EXTRA $600    ",
+    "      IN THEIR NEST EGG!       ",
+    "                               ",
+    "     FROM THE NEKITE GALAXY.   ",
+    "     GOLLUMERS LOVE LAND.      ",
+    "     TO GET IT THEY ARE        ",
+    "     WILLING TO STICK THEIR    ",
+    "     NECK OUT.                 ",
+    "    FROM THE SILICON SYSTEM.   ",
+    "    THEY LOVE FOOD, AND        ",
+    "    MAKE EXCELLENT FARMERS     ",
+    "    WHEN THEY DON'T GOBBLE     ",
+    "    THEIR CROP.                ",
+    "     EVOLVED FROM A ROBOTIC    ",
+    "     MUTATION.  MECHTRONS      ",
+    "     ARE QUICK DECIPHERS AND   ",
+    "     EFFICIENT DOERS.          ",
+    "                               ",
+]
+
+[announcements]
+# Round and event announcements printed at the top of the map and in town (by message number). ROM 7:C06F
+strings = [
+    " YOU'RE LANDING ON^ THE PLANET IRATA.",
+    "AUCTION IS OVER",
+    " THE SHIP IS BACK!",
+    "ACID RAIN STORM",
+    "  FOOD OUTPUT UP,^  ENERGY REDUCED.",
+    "COMPUTER IS TAKING ITS TURN.",
+    " RADIATION",
+    "   MULE GOES CRAZY!",
+    "DEVELOPMENT #",
+    "FIRE IN STORE",
+    "ALL THE STOCK IN^THE STORE IS LOST!",
+    " LAND GRANT",
+    " PRESS YOUR BUTTON^ TO SELECT A PLOT.",
+    "LAND WILL BE SOLD AT NEXT AUCTION",
+    "LAND FOR SALE",
+    "METEORITE STRIKE",
+    " METEOR MAKES NEW^ CRYSTITE DEPOSIT.",
+    " MINING PRODUCTION^ HALF OF NORMAL.",
+    "NO NEW PLOTS FOR SALE.",
+    "  PLANETQUAKE",
+    " PIRATE SHIP",
+    " PIRATES TAKE ALL THE^",
+    " PRODUCTION #",
+    "PRESS ALL PLAYER BUTTONS^TO GO ON.",
+    " PRESS YOUR BUTTON TO START.",
+    "PRESS YOUR BUTTON TO RESUME.",
+    " THE SHIP WILL BE^ BACK IN ",
+    " MONTHS.",
+    "TRANSPORT SHIP",
+    "SUNSPOT ACTIVITY",
+    "ENERGY OUTPUT IS INCREASED",
+    " TO OUTFIT MULE FOR",
+    "NO",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "LOW",
+    "",
+    "",
+    "",
+    "",
+    "MEDIUM",
+    "",
+    "HIGH",
+    "",
+    "",
+    "",
+    " CRYSTITE FOUND IN PLOT.",
+    "       WON $",
+    " GAMBLING!",
+    "    PEST ATTACK",
+    "YOU CAUGHT THE MOUNTAIN WAMPUS!  HE GAVE YOU HIS TREASURE CHEST ($",
+    ") TO LET HIM GO FREE AGAIN. ",
+    " AND ",
+    "THE COLONY HAS A SHORTAGE OF ",
+    "THE COLONY FAILED BECAUSE OF A TOTAL LACK OF ",
+    "!    ",
+    "THE STORE HAS A SHORTAGE OF SMITHORE FOR MULES",
+    "     FOOD       ",
+    "    ENERGY      ",
+    "   SMITHORE     ",
+    "   CRYSTITE     ",
+    "     MULES      ",
+]
+
+[map_messages]
+# Messages on the map's top line, by message number (each takes one or more 17-byte slots). ROM 7:C53A
+strings = [
+    "    NEED A MULE ",
+    "NO MULES ALLOWED",
+    "NOT ENOUGH MONEY",
+    " NO MULES LEFT  ",
+    " MULE SET FOR:  ",
+    " NOT YOUR PLOT  ",
+    "ALREADY GOT MULE",
+    "NEED SOIL SAMPLE",
+    "NO PLOT MARKED  ",
+    "TIME HAS RUN OUT",
+    "NO MULE STEALING",
+    "GO TO BLDG FIRST",
+    "MARK PLOT TO SEL",
+    "GET SOIL SAMPLE ",
+    " THEN COME BACK.",
+    "MARKED FOR SALE.",
+    "SAMPLE READY TO ",
+    "RETURN TO OFFICE",
+    "TRANSFERING MULE",
+    "OUTFITTING MULE ",
+    "    GO TO JAIL! ",
+    " FOOD SHORTAGE ^  DECREASES TIME.",
+    "YOU OWN IT NOW! ",
+    "1 PLOT PER TRIP ",
+    "MULE INSTALLED. ",
+    "NO MINING IN THE",
+    " RIVER VALLEY.  ",
+]
+
+[store_messages]
+# The store's pop-up messages in town, by message number (17-byte slots). ROM 4:8940
+strings = [
+    "    NEED A MULE ",
+    "NO MULES ALLOWED",
+    "NOT ENOUGH MONEY",
+    " NO MULES LEFT  ",
+    " MULE SET FOR:  ",
+    " NOT YOUR PLOT  ",
+    "ALREADY GOT MULE",
+    "NEED SOIL SAMPLE",
+    "NO PLOT MARKED  ",
+    "TIME HAS RUN OUT",
+    "NO MULE STEALING",
+    "GO TO BLDG FIRST",
+    "MARK PLOT TO SEL",
+    "GET SOIL SAMPLE ",
+    " THEN COME BACK.",
+    "MARKED FOR SALE.",
+    "SAMPLE READY TO ",
+    "RETURN TO OFFICE",
+    "TRANSFERING MULE",
+    "OUTFITTING MULE ",
+    "    GO TO JAIL! ",
+    " FOOD SHORTAGE ^  DECREASES TIME.",
+    "YOU OWN IT NOW! ",
+    "1 PLOT PER TRIP ",
+    "MULE INSTALLED. ",
+    "NO MINING IN THE",
+    "RIVER VALLEY.   ",
+    "MUST OUTFIT MULE",
+    "     FOOD       ",
+    "    ENERGY      ",
+    "   SMITHORE     ",
+    "   CRYSTITE     ",
+    "     MULES      ",
+    " TO OUTFIT MULE FOR",
+    "LAND WILL BE SOLD ^         AT NEXT AUCTION",
+    "   NO  ",
+    "  LOW  ",
+    " MEDIUM",
+    "  HIGH ",
+    "CRYSTITE FOUND IN PLOT.",
+]
+
+[personal_events]
+# The 22 personal event texts, then the text that follows the amount. ROM 7:C758
+strings = [
+    "YOU JUST RECEIVED A PACKAGE FROM YOUR HOME-WORLD RELATIVES CONTAINING 3 FOOD AND 2 ENERGY UNITS.",
+    "A WANDERING SPACE TRAVELER REPAID YOUR HOSPITALITY BY LEAVING TWO BARS OF SMITHORE.",
+    "MISCHIEVOUS GLAC-ELVES BROKE INTO YOUR STORAGE SHED AND STOLE HALF YOUR FOOD.",
+    "YOUR MULE WAS JUDGED 'BEST BUILT' AT THE COLONY FAIR.  YOU WON $.",
+    "ONE OF YOUR MULES LOST A BOLT.  REPAIRS COST YOU $.",
+    "YOUR MULE WON THE COLONY TAP-DANCING CONTEST.  YOU COLLECTED $.",
+    "YOUR MINING MULES HAVE DETERIORATED FROM HEAVY USE AND COST $ EACH TO REPAIR.  THE TOTAL COST IS $$.",
+    "THE SOLAR COLLECTORS ON YOUR ENERGY MULES ARE DIRTY.  CLEANING COST YOU $ EACH FOR A TOTAL OF $$.",
+    "THE COLONY COUNCIL FOR AGRICULTURE AWARDED YOU $ FOR EACH FOOD PLOT YOU HAVE DEVELOPED.  THE TOTAL GRANT IS $$.",
+    "THE COLONY AWARDED YOU $ FOR STOPPING THE WART WORM INFESTATION.",
+    "THE MUSEUM BOUGHT YOUR ANTIQUE PERSONAL COMPUTER FOR $.",
+    "YOU WON THE COLONY SWAMP EEL EATING CONTEST AND COLLECTED $.  (YUCK!)",
+    "A CHARITY FROM YOUR HOME-WORLD TOOK PITY ON YOU AND SENT $.",
+    "YOUR OFFWORLD INVESTMENTS IN ARTIFICIAL DUMBNESS PAID $ IN DIVIDENDS.",
+    "A DISTANT RELATIVE DIED AND LEFT YOU A VAST FORTUNE.  BUT AFTER TAXES YOU ONLY GOT $.",
+    "YOU FOUND A DEAD MOOSE RAT AND SOLD THE HIDE FOR $.",
+    "YOUR SPACE GYPSY INLAWS MADE A MESS OF THE TOWN.  IT COST YOU $ TO CLEAN IT UP.",
+    "FLYING CAT-BUGS ATE THE ROOF OFF YOUR HOUSE.  REPAIRS COST $.",
+    "YOU LOST $ BETTING ON THE TWO-LEGGED KAZINGA RACES.",
+    "YOUR CHILD WAS BITTEN BY A BAT LIZARD AND THE HOSPITAL BILL COST YOU $.",
+    "YOU LOST A PLOT OF LAND BECAUSE THE CLAIM WAS NOT RECORDED.",
+    "YOU RECEIVED AN EXTRA PLOT OF LAND TO ENCOURAGE COLONY DEVELOPMENT.",
+    "   ***   ",
+]
+
+[corral_buy]
+# Corral pop-up: the buy choice. ROM 4:837C
+column = 11
+row = 25
+strings = ["BUY A MULE"]
+
+[corral_return]
+# Corral pop-up: the return choice. ROM 4:838F
+column = 11
+row = 25
+strings = ["RETURN A MULE"]
+
+[corral_exit]
+# Corral pop-up: the exit choice. ROM 4:83A2
+column = 11
+row = 27
+strings = ["EXIT"]
+
+[corral_money]
+# Corral pop-up: the player's money and the M.U.L.E. price line (numbers filled in). ROM 4:849C
+column = 2
+row = 23
+strings = ["HAVE $      MULE COSTS $"]
+
+[corral_blank_line]
+# Corral pop-up: a blank line that clears the money line. ROM 4:8463
+column = 2
+row = 23
+strings = ["                              "]

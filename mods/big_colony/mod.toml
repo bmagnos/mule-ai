@@ -1,0 +1,20 @@
+title = "Big colony"
+description = "Up to 8 players; bigger planets, more mountains or rivers."
+version = "1.1"
+default = false
+
+[settings.players]
+type = "int"
+label = "PLAYERS"
+help = "4-8 SEATS: HUMANS FIRST, COMPUTERS THE REST"
+default = 6
+min = 4
+max = 8
+
+# The preset maps: every .toml in mule_game/config/maps/ and in a mod's
+# maps/ folder (format: mule_game/world/maps.py). A on it: the map page.
+[settings.map]
+type = "map"
+label = "MAP"
+help = "THE PLANET TO SETTLE"
+default = "large"

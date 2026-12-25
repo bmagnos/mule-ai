@@ -1,0 +1,12 @@
+title = "Watch the computers"
+description = "0 PLAYERS only: the computers play each other, fast, while you watch."
+version = "1.0"
+default = false
+
+[settings.speed]
+type = "choice"
+label = "FIRST SPEED"
+help = "TIMES THE FAST GAME. THE PLUS AND MINUS KEYS"
+choices = [1, 2, 4, 8]
+default = 1
+format = "{}X"

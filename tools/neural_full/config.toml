@@ -1,0 +1,115 @@
+# The fully neural player's training settings (tools/neural_full/*.py read
+# this file; a run may override any key with --set section.key=value).
+
+[run]
+workers = 4                 # game processes (4-core laptop: 4 workers + 2 learner threads)
+torch_threads = 2
+priority = "below"          # "idle" or "below" normal
+max_tasks = 100             # games a worker plays before it is replaced (game workers grow ~4 MB a game)
+difficulty = "tournament"
+engine = "c"
+data_dir = "tools/neural_full/data"
+ckpt_dir = "tools/neural_full/ckpt"
+
+[model]
+d = 96                      # token width (the small net: distilled BC, 349k parameters)
+heads = 4
+layers = 2
+mlp = 256
+fv = 3                      # inputs version (3: + layout and learning-curve inputs; 2: + land worth; 1: BC1, small1)
+
+[teachers]
+# behaviour cloning: the strongest GenomeStrategy computers (their choices
+# in the network's action terms); the teacher id is an input, dropped out
+# so the net also learns a teacher-free policy (it plays with "adaptive")
+adaptive = 0.6
+contender = 0.15
+powerlord = 0.15
+champion = 0.1
+teacher_dropout = 0.3
+
+[opponents]
+# weights of the opponent pool (every personality, the cunning computer,
+# the originals, the net's own snapshots); "pfsp" re-weights by how often
+# each beats the net, never below "floor" x its weight
+"p:adaptive" = 3.0
+"p:contender" = 1.5
+"p:powerlord" = 1.5
+"p:champion" = 1.5
+cunning = 4.0
+"cunning:ruthless" = 2.5
+original = 1.5
+"p:lucky" = 0.6
+"p:shark" = 0.6
+"p:dynamo" = 0.6
+"p:grabber" = 0.5
+"p:gambler" = 0.4
+"p:hoarder" = 0.4
+"p:saver" = 0.4
+"p:erratic" = 0.5
+"p:trader" = 0.5
+"p:broker" = 0.5
+"p:grocer" = 0.5
+"p:baron" = 0.6
+"p:homestead" = 0.6
+"p:crystal" = 0.6
+"p:miner" = 0.4
+"p:careful" = 0.5
+"p:spoiler" = 0.15
+"p:helper" = 0.15
+self = 2.0                  # (RL) past snapshots of the net
+pfsp = true
+floor = 0.3
+
+[bc]
+games = 1500                # teacher games recorded (one teacher seat a game)
+dagger_games = 600          # each DAgger round: the net plays, the teacher labels
+dagger_rounds = 3
+dagger_beta = 0.5           # first DAgger round: this share of games the teacher still plays
+epochs = 6
+batch = 256
+lr = 3e-4
+weight_decay = 1e-4
+value_weight = 0.25         # auxiliary: final margin from every state
+aux_weight = 0.1            # auxiliary: next round's store prices
+label_smoothing = 0.02
+
+[rl]
+algo = "ppo"
+games_per_update = 48       # games per PPO update (1 net seat a game), played while the last batch learns
+self_seats = 1
+block = 0.0                 # potential-based layout shaping (rl.block_potential), annealed to 0 over block_updates
+block_updates = 60
+block_k = [0.1, 0.05, 0.02, 0.1]   # Phi = largest block, same-good pairs, expected $/round /100, threes of a good
+epochs = 2
+minibatch = 1024
+lr = 1e-4
+clip = 0.15
+gamma = 1.0
+gae_lambda = 0.95
+entropy = 0.003
+kl_bc = 0.05                # KL to the BC policy, annealed over kl_bc_updates
+kl_bc_updates = 60
+value_coef = 0.5
+reward_rank = 1.0           # final: (2.5 - rank) / 1.5  (1st +1, 4th -1)
+reward_margin = 0.5         # final: margin over the best rival / 10000
+shaping = 0.2               # per round: change of net worth relative to the rivals / 10000, annealed
+shaping_updates = 80
+temperature = 1.0           # sampling while learning
+snapshot_every = 10         # updates between snapshots for the league
+
+[eval]
+first_seed = 700000         # held out: no training game uses seeds >= 700000
+games = 300                 # paired games (the net vs the adaptive champion in the same seat)
+tables = [["p:adaptive", "cunning", "p:contender"], ["original", "original", "original"],
+          ["cunning", "cunning:ruthless", "p:powerlord"], ["p:adaptive", "p:adaptive", "p:champion"]]
+temperature = 0.0
+# (evaluate.py --hard) tables of strong nets: the shipped rl7 u125, v4 = rl4 u30
+hard_tables = [["net:tools/neural_full/ckpt/rl7_u125.npz", "net:tools/neural_full/ckpt/rl4_u30.npz", "p:champion"],
+               ["net:tools/neural_full/ckpt/rl7_u125.npz", "cunning:ruthless", "p:adaptive"],
+               ["net:tools/neural_full/ckpt/rl7_u125.npz", "net:tools/neural_full/ckpt/rl7_u125.npz", "net:tools/neural_full/ckpt/rl7_u125.npz"],
+               ["net:tools/neural_full/ckpt/rl4_u30.npz", "net:tools/neural_full/ckpt/rl4_u30.npz", "p:adaptive"]]
+
+[play]
+temperature = 0.0           # in the game (> 0: copies differ)
+teacher_id = "adaptive"

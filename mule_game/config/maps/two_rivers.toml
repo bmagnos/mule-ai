@@ -1,0 +1,9 @@
+# A second river: the town on the main river, another river to the west
+# (each river is drawn with another of the original's river shapes).
+name = "TWO RIVERS"
+label = "2 RIVERS"
+description = "A SECOND RIVER VALLEY: MORE FARMLAND, LESS MINING LAND."
+order = 40
+columns = 13
+rows = 7
+rivers = [6, 2]

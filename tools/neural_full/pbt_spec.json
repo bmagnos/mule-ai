@@ -1,0 +1,17 @@
+{"members": {
+  "rl7":  {"init": "tools/neural_full/ckpt/rl4_u30.pt", "widen": 0, "cls": "small3", "workers": 10, "first_seed": 21000000,
+           "hp": {"rl.lr": 1e-4, "rl.entropy": 0.003, "rl.temperature": 1.0, "rl.reward_margin": 0.5, "rl.clip": 0.15}},
+  "pa":   {"init": "tools/neural_full/ckpt/pbt_init_rl7.pt", "widen": 0, "cls": "small3", "workers": 8, "first_seed": 30000000,
+           "hp": {"rl.lr": 5e-5, "rl.entropy": 0.006, "rl.temperature": 1.2, "rl.reward_margin": 1.0, "rl.clip": 0.15}},
+  "pb":   {"init": "tools/neural_full/ckpt/pbt_init_rl7.pt", "widen": 0, "cls": "small3", "workers": 8, "first_seed": 31000000,
+           "hp": {"rl.lr": 1.5e-4, "rl.entropy": 0.002, "rl.temperature": 0.9, "rl.reward_margin": 0.25, "rl.clip": 0.15, "rl.kl_bc": 0.0}},
+  "pc4":  {"init": "tools/neural_full/ckpt/pbt_init_rl7.pt", "widen": 4, "cls": "small4", "workers": 8, "first_seed": 32000000,
+           "hp": {"rl.lr": 1e-4, "rl.entropy": 0.003, "rl.temperature": 1.0, "rl.reward_margin": 0.5, "rl.clip": 0.15}},
+  "rlb1": {"init": "tools/neural_full/ckpt/big1.pt", "widen": 4, "cls": "big4", "workers": 10, "first_seed": 22000000,
+           "hp": {"rl.lr": 1e-4, "rl.entropy": 0.003, "rl.temperature": 1.0, "rl.reward_margin": 0.5, "rl.clip": 0.15}}},
+ "common": ["run.max_tasks=40", "run.torch_threads=2", "run.priority=\"normal\"", "eval.first_seed=900000",
+            "rl.games_per_update=160", "rl.ema=0.95", "rl.snapshot_every=25", "rl.league=12", "rl.lr_updates=0",
+            "rl.shaping=0", "rl.kl_bc_updates=300"],
+ "member_weight": 1.0,
+ "fixed": {"net:tools/neural_full/ckpt/rl7_u125.npz": 1.5, "net:tools/neural_full/ckpt/keep_rl7_ema0200.npz": 1.0,
+           "net:tools/neural_full/ckpt/rl4_u30.npz": 0.5}}

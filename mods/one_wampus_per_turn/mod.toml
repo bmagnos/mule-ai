@@ -1,0 +1,4 @@
+title = "One wampus a turn"
+description = "Catch the wampus once a turn: after that it hides until the next turn."
+version = "1.0"
+default = false

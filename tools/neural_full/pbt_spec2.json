@@ -1,0 +1,122 @@
+{
+ "members": {
+  "d1a": {
+   "init": "tools/neural_full/ckpt/dist1.pt",
+   "widen": 0,
+   "cls": "small5",
+   "workers": 7,
+   "first_seed": 40000000,
+   "hp": {
+    "rl.lr": 5e-05,
+    "rl.entropy": 0.002,
+    "rl.temperature": 1.0,
+    "rl.reward_margin": 0.3,
+    "rl.clip": 0.12
+   }
+  },
+  "d1b": {
+   "init": "tools/neural_full/ckpt/dist1.pt",
+   "widen": 0,
+   "cls": "small5",
+   "workers": 7,
+   "first_seed": 41000000,
+   "hp": {
+    "rl.lr": 8e-05,
+    "rl.entropy": 0.003,
+    "rl.temperature": 1.1,
+    "rl.reward_margin": 0.2,
+    "rl.clip": 0.1
+   }
+  },
+  "d1c": {
+   "init": "tools/neural_full/ckpt/dist1.pt",
+   "widen": 0,
+   "cls": "small5",
+   "workers": 7,
+   "first_seed": 42000000,
+   "hp": {
+    "rl.lr": 3e-05,
+    "rl.entropy": 0.0015,
+    "rl.temperature": 0.9,
+    "rl.reward_margin": 0.4,
+    "rl.clip": 0.15
+   }
+  },
+  "m1a": {
+   "init": "tools/neural_full/ckpt/mem1.pt",
+   "widen": 0,
+   "cls": "mem6",
+   "workers": 7,
+   "first_seed": 43000000,
+   "hp": {
+    "rl.lr": 5e-05,
+    "rl.entropy": 0.002,
+    "rl.temperature": 1.0,
+    "rl.reward_margin": 0.3,
+    "rl.clip": 0.12,
+    "model.fv": 6
+   }
+  },
+  "m1b": {
+   "init": "tools/neural_full/ckpt/mem1.pt",
+   "widen": 0,
+   "cls": "mem6",
+   "workers": 7,
+   "first_seed": 44000000,
+   "hp": {
+    "rl.lr": 8e-05,
+    "rl.entropy": 0.003,
+    "rl.temperature": 1.1,
+    "rl.reward_margin": 0.2,
+    "rl.clip": 0.1,
+    "model.fv": 6
+   }
+  },
+  "m1c": {
+   "init": "tools/neural_full/ckpt/mem1.pt",
+   "widen": 0,
+   "cls": "mem6",
+   "workers": 7,
+   "first_seed": 45000000,
+   "hp": {
+    "rl.lr": 3e-05,
+    "rl.entropy": 0.0015,
+    "rl.temperature": 0.9,
+    "rl.reward_margin": 0.4,
+    "rl.clip": 0.15,
+    "model.fv": 6
+   }
+  }
+ },
+ "common": [
+  "run.max_tasks=40",
+  "run.torch_threads=2",
+  "run.priority=\"normal\"",
+  "eval.first_seed=900000",
+  "rl.games_per_update=160",
+  "rl.ema=0.95",
+  "rl.snapshot_every=25",
+  "rl.league=12",
+  "rl.lr_updates=0",
+  "rl.shaping=0",
+  "rl.kl_bc_updates=300",
+  "rl.players=\"4:6,5:1,6:1,7:1,8:1\"",
+  "rl.difficulties=\"tournament:3,standard:4,beginner:3\"",
+  "rl.mods_frac=0.07",
+  "rl.opp_weight=0.2"
+ ],
+ "member_weight": 3.0,
+ "fixed": {
+  "net:tools/neural_full/ckpt/cand_dist1.npz": 2.0,
+  "net:tools/neural_full/ckpt/mem1.npz": 1.0,
+  "net:tools/neural_full/ckpt/keep_rl7_ema0200.npz": 1.0,
+  "net:tools/neural_full/ckpt/cand_xl1.npz": 1.0,
+  "net:tools/neural_full/ckpt/keep_rl7_ema0300.npz": 0.5,
+  "net:tools/neural_full/ckpt/rlb1_snap0125.npz": 0.5
+ },
+ "ref": {
+  "beginner": 0.7,
+  "standard": 0.84,
+  "tournament": 0.94
+ }
+}
