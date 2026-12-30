@@ -27,3 +27,4 @@ tools/central/ckpt/
 /build_out/
 /.venv_pkg/
 packaging/Output/
+packaging/art/

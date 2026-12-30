@@ -44,6 +44,22 @@ def _message_box(text: str) -> None:
         pass
 
 
+_running = None
+
+
+def _mark_running() -> None:
+    """Tell the installer the game is open (AppMutex in packaging/mule.iss), so
+    an update or a removal asks to close it first instead of failing on files
+    in use. Windows drops the mark when the game ends."""
+    global _running
+    try:
+        import ctypes
+        _running = ctypes.windll.kernel32.CreateMutexW(
+            None, False, "MULE-5751122D-298C-4417-A25B-BFABC69CF658")
+    except Exception:                                   # noqa: BLE001 - not Windows
+        pass
+
+
 def self_test() -> int:
     """``MULE.exe --self-test``: check the bundle (used by the release build)."""
     from mule_game import modding
@@ -72,6 +88,8 @@ def run() -> None:
             sys.exit(self_test())
         import main
         if "--headless" not in sys.argv:
+            if getattr(sys, "frozen", False):
+                _mark_running()
             _set_window_icon()
         main.main()
     except SystemExit:

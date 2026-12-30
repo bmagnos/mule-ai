@@ -19,7 +19,10 @@ to 8 players, new maps and the rest are optional mods.
 
 1. **Code → Download ZIP** and extract it, or clone the repo.
 2. Run **`Install MULE.exe`**. No Python or admin rights needed.
-3. **Next → Finish.** The game launches and a desktop shortcut is created.
+3. **Install → Finish.** The game launches and a desktop shortcut is created.
+
+To update, run the new `Install MULE.exe` the same way: it says which version
+you have, updates it and keeps your settings.
 
 The installer is unsigned, so Windows SmartScreen may warn: **More info →
 Run anyway**.

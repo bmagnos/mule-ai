@@ -68,6 +68,7 @@ jobs:
           if (-not (Test-Path $iscc)) {
             choco install innosetup -y --no-progress
           }
+          python packaging/installer_art.py
           & $iscc "/DMyAppVersion=$version" "/DDistDir=$PWD\dist\MULE" "/O$PWD\installer" packaging/mule.iss
           if ($LASTEXITCODE -ne 0) { throw "iscc failed" }
           Get-Item "installer/Install MULE.exe" | Format-List Name, Length
